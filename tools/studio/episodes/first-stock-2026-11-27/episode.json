@@ -38,12 +38,19 @@
    "text": "وبعدين؟",
    "gain_db": 10
   },
-  "s34": {
+  "s3": {
    "speaker": "macro",
    "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
-   "audio": "src/fs/ep/05D.mp3",
-   "text": "الثالثة: تحوّل فلوس لحسابك عند الوسيط. والرابعة: تشتري من التطبيق: إما بسعر تحدده إنت، أو بسعر السوق. وإذا ما عرفت تستخدم التطبيق، الوسيط يعلمك عليه.",
-   "gain_db": 0
+   "audio": "src/fs/ep/05Da.mp3",
+   "text": "الثالثة: تحوّل فلوس لحسابك عند الوسيط.",
+   "gain_db": 2
+  },
+  "s4": {
+   "speaker": "macro",
+   "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
+   "audio": "src/fs/ep/05Db.mp3",
+   "text": "والرابعة: تشتري من التطبيق: إما بسعر تحدده إنت، أو بسعر السوق. وإذا ما عرفت تستخدم التطبيق، الوسيط يعلمك عليه.",
+   "gain_db": 2
   },
   "when": {
    "speaker": "haris",
@@ -85,7 +92,7 @@
    "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
    "audio": "src/fs/ep/11B.mp3",
    "text": "يتسجل باسمك بعد ثلاث أيام تداول. وأهم نصيحة: ابدأ بمبلغ صغير تتعلم فيه، وافهم الشركة قبل لا تشتريها.",
-   "gain_db": 0
+   "gain_db": 2
   },
   "cta": {
    "speaker": "haris",
@@ -336,19 +343,34 @@
    "delay": 0.2
   },
   {
-   "id": "s34",
-   "type": "lipsync",
-   "retimed": true,
-   "line": "s34",
-   "video": {
-    "draft": "src/fs/r_s34.mp4",
-    "final": "src/fs/r_s34.mp4"
-   },
+   "id": "s3",
+   "type": "still_vo",
+   "line": "s3",
+   "image": "src/fs/s5.png",
+   "duration": 3.6,
+   "delay": 0.05,
    "card": {
     "name": "s34",
-    "at": "cue",
-    "cue": "الثالثة"
+    "at": 0.0,
+    "fade": 0.2
    }
+  },
+  {
+   "id": "s4",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "s4",
+   "video": {
+    "draft": "src/fs/r_s4.mp4",
+    "final": "src/fs/r_s4.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "s34",
+     "cue": "بسعر",
+     "fade": 0.3
+    }
+   ]
   },
   {
    "id": "when",
@@ -496,6 +518,13 @@
    "gz_settle2": "64230578-920a-4088-ab69-15f65b766a0f (11B)",
    "cuts": "gzA2: s34 0-15.1 (05D), hours 15.1-24.05 (07), both word-retimed; gzS2 whole clip -> settle (11B) retimed. Old gzA (61420ab9) dropped: mouth closed."
   },
-  "draft720_media_v2": "0217e027-9129-43d6-b408-ed9c9b9942f9"
+  "draft720_media_v2": "0217e027-9129-43d6-b408-ed9c9b9942f9",
+  "v3": {
+   "horse2": "53825f69-fc59-4ddf-8d3b-d516668802cb (char=still3 -> waistcoat+cream shirt) cuts when 0-2.2 feeq 2.2-4.6 mine 4.6-7.45 cta 7.3-14.05",
+   "gz5": "e1b752e1-7e5a-44f8-b14a-d19afcfa41fe (four fingers ok, three shown as two)",
+   "gz5b": "8709ead6-6166-454a-9c88-89e95baf8205 (retry, still two fingers for three - unused)",
+   "fix": "line 05D split at 3.5s: s3 'الثالثة…الوسيط' over phone insert (still5), s4 from gz5 4.45s+ (four fingers) retimed"
+  },
+  "draft720_media_v3": "9b8a7f84-f9fc-4943-9b65-0bd9677065dc"
  }
 }

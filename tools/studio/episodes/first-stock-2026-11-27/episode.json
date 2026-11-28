@@ -376,12 +376,7 @@
     "final": "src/fs/three.mp4"
    },
    "duration": 3.6,
-   "delay": 0.05,
-   "card": {
-    "name": "s34",
-    "at": 1.0,
-    "fade": 0.3
-   }
+   "delay": 0.05
   },
   {
    "id": "s4",
@@ -560,6 +555,7 @@
    "three_vid": "e7a92f59 seedance 5s start=three_img audio=05Da",
    "cta_cam": "247c2bd4 intone close-up still4 e19b0fe1 facing camera",
    "s2_split": "03 split at 5.9s: s2a over walk_d, s2b over phone"
-  }
+  },
+  "draft720_media_v4": "7c631c7f-2a5c-46fe-87b2-d457d76e120f"
  }
 }

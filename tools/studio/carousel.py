@@ -24,6 +24,8 @@
   profiles title, items[{who,id,line}] (3)                         — أنت أي نوع مستثمر؟
   verdict  meter, votes{buy,wait,sell}, option, confidence, why[]  — حكم القاضي وعلى أي أساس
   decide   title, questions[], cta, disclaimer                     — القرار قرارك
+  picks    title, sub, items[{name, ticker, when, line, price, tone}] (≤3), note — «خريطة الأسبوع» (بدر 2026-11-28):
+           أسهم ممكن تصعد (tone=pos) أو تنزل (tone=neg)، كل سهم معاه الموعد والسبب والسعر. بدون وجوه.
 tone: pos / neg / mid. vote: شراء / انتظار / بيع (اللون يتبعها).
 """
 import argparse, json, os, re, sys, urllib.request
@@ -502,6 +504,32 @@ def s_decide(img, d, sl, meta):
         para(d, W - PAD, H - 200 * S, sl['disclaimer'], font('med', 26), C['muted'], W - 2 * PAD, center=W / 2)
 
 
+def s_picks(img, d, sl, meta):
+    y = title(d, sl['title'])
+    if sl.get('sub'):
+        y = para(d, W - PAD, y, sl['sub'], font('med', 30), C['muted'], W - 2 * PAD) + 16 * S
+    items = sl['items']
+    note_h = 110 * S if sl.get('note') else 0
+    ch = min(330 * S, (H - y - 130 * S - note_h) / max(1, len(items)))
+    for it in items:
+        col = C[it.get('tone', 'mid')]
+        d.rounded_rectangle((PAD, y, W - PAD, y + ch - 22 * S), radius=30 * S, fill=C['card'])
+        d.rounded_rectangle((W - PAD - 14 * S, y + 26 * S, W - PAD, y + ch - 48 * S), radius=7 * S, fill=col)
+        xr = W - PAD - 44 * S
+        fn = font('bold', 44)
+        rtext(d, xr, y + 28 * S, it['name'], fn, C['ink'])
+        if it.get('ticker'):
+            rtext(d, xr - tw(d, it['name'], fn) - 20 * S, y + 40 * S, it['ticker'], font('med', 30), C['muted'])
+        if it.get('when'):
+            badge(d, PAD + 30 * S, y + 30 * S, it['when'], col, font('bold', 28))
+        yy = para(d, xr, y + 104 * S, it['line'], font('med', 32), C['ink'], xr - PAD - 30 * S, gap=1.3)
+        if it.get('price'):
+            rtext(d, xr, min(yy + 6 * S, y + ch - 80 * S), it['price'], font('med', 28), C['gold'])
+        y += ch
+    if sl.get('note'):
+        para(d, W - PAD, y + 6 * S, sl['note'], font('med', 30), C['muted'], W - 2 * PAD)
+
+
 def s_bold(img, d, sl, meta):
     from cover import render                 # نفس رسام غلاف الريل
     spec = dict(sl)
@@ -510,7 +538,7 @@ def s_bold(img, d, sl, meta):
 
 
 RENDER = {'cover': s_cover, 'hook': s_hook, 'bold': s_bold, 'facts': s_facts, 'duel': s_duel, 'voices': s_voices, 'board': s_board,
-          'profiles': s_profiles, 'verdict': s_verdict, 'decide': s_decide}
+          'profiles': s_profiles, 'verdict': s_verdict, 'decide': s_decide, 'picks': s_picks}
 
 
 def main(argv=None):

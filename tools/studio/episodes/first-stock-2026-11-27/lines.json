@@ -175,6 +175,30 @@
       "job": "b75b0402-c8f8-41b9-b60f-8a3c7b1fe934",
       "note": "[strong Kuwaiti accent]",
       "audio": "lines/11B.mp3"
+    },
+    "02B": {
+      "speaker": "macro",
+      "job": "5d1f58d8-d660-4143-9392-ce5101d5778b",
+      "note": "tag, الخطوة الأولى, تطلّعه",
+      "audio": "lines/02B.mp3"
+    },
+    "02C": {
+      "speaker": "macro",
+      "job": "b614ad80-178b-41c4-8432-1b38614a1fb1",
+      "note": "tag, أول شي, تطلّعه",
+      "audio": "lines/02C.mp3"
+    },
+    "02D": {
+      "speaker": "macro",
+      "job": "cd17748d-dac5-4167-b6c2-57b0b116a793",
+      "note": "tag, أول شي, تاخذه (picked)",
+      "audio": "lines/02D.mp3"
+    },
+    "02E": {
+      "speaker": "macro",
+      "job": "fbe26059-37d1-49d4-a820-b3bb494b9764",
+      "note": "tag, أول شي, تطَلِّعْه",
+      "audio": "lines/02E.mp3"
     }
   },
   "_review_1": "Bader 27 Nov: horse voice not nice -> use the Avenues (Nike ep10) horse voice = ElevenLabs Mohamed; line 01 'بشتري' not 'أبي أشتري'. Horse takes B replace 01/04/06/08/10/12 (Horse Deep 2).",
@@ -195,5 +219,6 @@
     "12": "12B"
   },
   "_review_4": "Bader 28 Nov: 'أيوه كذي صح' on 08E/08F -> 08F (the quicker one) picked. Audio gate approved.",
-  "_review_5": "Bader 28 Nov (draft v1): lipsync not moving mid-video (gazelle clip A 61420ab9, mouth closed throughout); gazelle at the end sounded fusha; she said الشرا/الشراء -> retakes 05C/05D/11B."
+  "_review_5": "Bader 28 Nov (draft v1): lipsync not moving mid-video (gazelle clip A 61420ab9, mouth closed throughout); gazelle at the end sounded fusha; she said الشرا/الشراء -> retakes 05C/05D/11B.",
+  "_review_6": "Bader 28 Nov (v3): line 02 'الخطوة الأولى' not Kuwaiti + تطلعه said as تطلعها -> 02D; phone too long; want gazelle on camera with 3 fingers on step 3; horse must face camera for the whole closing question."
 }

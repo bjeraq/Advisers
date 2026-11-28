@@ -1,0 +1,121 @@
+<title>بنك المواضيع</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a planning ledger for one creator, scanned weekly
+   IDEA a newsroom story budget: rows of story slugs, struck when they run
+   PICTURE the tally strip: one bar per drawer showing ran / in work / waiting
+   COLOUR white ground, ink, deep teal lead, amber for waiting, grey for ran
+   TYPE IBM Plex Sans Arabic only, weights 400/500/700
+   LAYOUT title + tally strip on top; three drawers below, one column of rows each; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5d6670,#93a1a8);--rule:light-dark(#e3e7ea,#24313a);--teal:light-dark(#0b5d63,#5cc2c9);--amber:light-dark(#b86e00,#f2b340);--done:light-dark(#9aa3ab,#5b6a72);--soft:light-dark(#eef5f5,#13262a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 6px;font-weight:700}
+.sub{color:var(--mute);margin:0 0 22px}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.t{border-top:3px solid var(--teal);padding-top:10px}
+.t b{display:block;font-size:17px}
+.t .n{font-size:40px;font-weight:700;line-height:1.1;color:var(--teal)}
+.t .n small{font-size:15px;color:var(--mute);font-weight:500}
+.bar{display:flex;height:12px;border-radius:2px;overflow:hidden;background:var(--rule);margin:8px 0 6px}
+.bar i{display:block;height:100%}
+.leg{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
+.leg span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-left:5px;background:var(--c)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px}
+.tools button{font:inherit;font-size:15px;padding:8px 14px;min-height:40px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:20px;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.tools input{font:inherit;font-size:16px;padding:8px 12px;min-height:40px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);flex:1 1 220px}
+.drawers{display:grid;gap:34px}
+section h2{font-size:24px;margin:0 0 4px}
+section .hint{color:var(--mute);margin:0 0 10px;font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.row h3{font-size:17px;margin:0;font-weight:700}
+.row p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.meta{font-size:13px;color:var(--mute);margin-top:4px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.chip{align-self:start;font-size:13px;font-weight:500;padding:3px 10px;border-radius:12px;white-space:nowrap;background:var(--soft);color:var(--teal)}
+.chip.wait{background:color-mix(in srgb,var(--amber) 14%,transparent);color:var(--amber)}
+.chip.ran{background:transparent;color:var(--done);border:1px solid var(--rule)}
+.row.ran h3{text-decoration:line-through;text-decoration-thickness:2px;color:var(--done)}
+.row.ran p{color:var(--done)}
+.empty{color:var(--mute);padding:12px 0}
+.foot{color:var(--mute);font-size:13px;border-top:1px solid var(--rule);padding-top:14px;margin-top:30px}
+@media(min-width:900px){.drawers{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.tally{grid-template-columns:minmax(0,1fr)}.t .n{font-size:32px}}
+</style>
+<div dir="rtl" lang="ar">
+<header class="band"><div class="wrap">
+<h1>بنك المواضيع</h1>
+<p class="sub">كل موضوع انطرح بالتخطيط الأسبوعي، ومتى انطرح، ووين وصل. اللي نزل ينشطب ويظل موجود. آخر تحديث: السبت 28 نوفمبر 2026 (تخطيط الأسبوع الثالث).</p>
+<div class="tally" id="tally"></div>
+<div class="tools">
+<button data-f="all" aria-pressed="true">الكل</button>
+<button data-f="open" aria-pressed="false">متاح للاستخدام</button>
+<button data-f="work" aria-pressed="false">بالإنتاج</button>
+<button data-f="ran" aria-pressed="false">نزل</button>
+<input id="q" type="search" placeholder="دوّر على موضوع أو سهم…" aria-label="بحث">
+</div>
+</div></header>
+<main class="band" style="padding-top:0"><div class="wrap">
+<div class="drawers" id="drawers"></div>
+<p class="foot">🔵 نزل • 🟢 جاهز ينطر النشر • 🟠 بالإنتاج • ⏸️ ستاند باي (بدر يقرر متى) • 💡 مقترح • ⌛ فات وقته. المواضيع المربوطة بتاريخ تفوت إذا ما نزلت قبل الحدث.</p>
+</div></main>
+</div>
+<script>
+{
+const D=[
+{k:"gulf",t:"الكويتي والخليجي (عامة)",h:"مواضيع ما تنتهي صلاحيتها، تنزل أي أسبوع."},
+{k:"usg",t:"الأمريكي والعالمي (عامة)",h:"دروس وقصص عامة، مو مربوطة بأخبار الأسبوع."},
+{k:"usw",t:"أسهم الأسبوع الأمريكية",h:"مربوطة بتاريخ (نتايج أو خبر أو حدث)، ولازم تنزل قبل الحدث."}
+];
+const T=[
+["gulf","أرامكو: أكبر اكتتاب بالتاريخ… شصار باللي اكتتب؟","سعر الاكتتاب 32 ريال سنة 2019، شلون صار السعر والتوزيعات، والربح مو بس بالسعر.","بالسيارة على شارع الخليج","الأسبوع 3","hold"],
+["gulf","شلون الكويتي يشتري سهم بالسوق السعودي؟","الخطوات من الصفر: الحساب والوسيط والعملة والرسوم، والفرق عن بورصة الكويت.","مقهى بين صديقين","الأسبوع 3","hold"],
+["gulf","سهم بـ20 فلس: السعر نازل ولا فخ؟","ليش أسهم الفلوس تصعد وتنزل بيوم، والفرق بين الشركة الزينة واللي يحركها الكلام.","الديوانية","الأسبوع 3","hold"],
+["gulf","مكرر الربحية: شلون تعرف السهم غالي ولا لا؟","أهم رقم للمبتدئ بكلمتين، بأمثلة من شركات كويتية.","فصل وسبورة","الأسبوع 3","hold"],
+["gulf","مو وديعة! صكوك بيتك","","قاعة المجلس","الأسبوع 1","ran",5],
+["gulf","نزلت 22%! الوطنية العقارية","","كشتة بالبر","الأسبوع 1","ran",8],
+["gulf","ديجتس: شركة كويتية تشتغل ويا قوقل","","بالسيارة على شارع الخليج","الأسبوع 2","ran",11],
+["gulf","السوق الأول والرئيسي: شنو الفرق؟","","مقهى بين صديقين","الأسبوع 2","ran",12],
+["gulf","التوزيعات: متى تشتري عشان تاخذها؟","","الديوانية","الأسبوع 2","ready",13],
+["gulf","شلون تشتري أول سهم بالبورصة الكويتية؟","","تمشية بمول","الأسبوع 2","work",14],
+["gulf","الذهب: سبيكة ولا مشغولات؟ المصنعية تاكل ربحك","","محل ذهب بالمباركية","الأسبوع 2","ready",17],
+["usg","الفيدرالي يرفع الفايدة… ليش قسطك بالكويت يتأثر؟","شلون قرار بأمريكا يوصل لقرضك ووديعتك وأسهمك.","شاليه بالويكند","الأسبوع 3","idea"],
+["usg","كوكاكولا: السهم اللي ما باعه بافيت من 1988","قصة ماركة يعرفها الكل، ودرس عن الصبر.","تمشية بمول قدام محل","الأسبوع 3","idea"],
+["usg","فقاعة الإنترنت 2000: درس للي يشتري أسهم الذكاء الاصطناعي","سيسكو كانت أغلى شركة بالعالم وللحين ما رجعت لقمتها.","قاعة المجلس","الأسبوع 3","idea"],
+["usg","تشتري سهم أمريكي من الكويت؟ الرسوم اللي محد يقول لك عنها","تحويل العملة والعمولة والضريبة على التوزيعات بمثال واحد.","مكالمة فيديو الكويت ونيويورك","الأسبوع 3","idea"],
+["usg","التصحيح والانهيار: شنو الفرق؟","انطرح بالأسبوع 2 وتأجل لما صارت الحلقة 18 عن الفضة.","—","الأسبوع 2","idea"],
+["usg","شريت ذهب وقت الحرب؟","","—","الأسبوع 1","ran",6],
+["usg","آلاف الموظفين صاروا مليونيرية: أسهم الموظفين","","استوديو أخبار","الأسبوع 1","ran",9],
+["usg","صناديق المؤشرات: أسهل طريقة للموظف","","مكالمة فيديو الكويت ونيويورك","الأسبوع 2","ready",15],
+["usg","قاعدة 72: متى فلوسك تتضاعف؟","","شاليه بالخيران","الأسبوع 2","work",16],
+["usg","الفضة: نزلت 60%… فرصة ولا فخ؟","طلب متابع.","فصل وسبورة","الأسبوع 2","work",19],
+["usw","خريطة الأسبوع (كل أحد): 3 أسهم ممكن تصعد و3 ممكن تنزل","فقرة ثابتة بالكاروسيل. أول وحدة الأحد 29 نوفمبر.","كاروسيل","الأسبوع 3","work"],
+["usw","مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي","النتايج الثلاثاء 1 ديسمبر بعد الإغلاق.","مكالمة فيديو الكويت ونيويورك","الأسبوع 3","work",20],
+["usw","تقرير الوظائف الجمعة 4 ديسمبر: ليش السوق كله ينطره؟","تنزل الثلاثاء 1 ديسمبر، قبل اجتماع الفيدرالي 8 و9 ديسمبر.","نشرة أخبار والصقر مذيع","الأسبوع 3","work",21],
+["usw","سيلزفورس نازلة 26% هالسنة… نتايج الأربعاء تقلب الصورة؟","النتايج الأربعاء 2 ديسمبر بعد الإغلاق، ومعاها سنوفليك.","مقهى بين صديقين","الأسبوع 3","work",22],
+["usw","أسهم الذاكرة صعدت بقوة يوم الجمعة: مايكرون وسانديسك… ارتداد ولا فخ؟","قادت ارتداد 27 نوفمبر بعد نزول نوفمبر.","بالسيارة على شارع الخليج","الأسبوع 3","work",23],
+["usw","إنفيديا بعد خبر التحقيق: نزلت 48% من القمة… شنو تغيّر؟","تقرير رويترز 20 نوفمبر، وما تأكد رسمياً.","قاعة المجلس","الأسبوع 3","work",24],
+["usw","البداية: إنفيديا بعد خروج هوانغ","","قاعة المجلس","الأسبوع 1","ran",1],
+["usw","AMD بعد صدمة إنفيديا","","ديوانية","الأسبوع 1","ran",2],
+["usw","الملاذ الآمن؟ تسلا","","قاعة المجلس","الأسبوع 1","ran",3],
+["usw","سبع أضعاف؟! موديرنا","","يخت قدام أبراج الكويت","الأسبوع 1","ran",4],
+["usw","آخر التطورات: إنفيديا وAMD بعد النتايج","","قاعة المجلس","الأسبوع 1","ran",7],
+["usw","نايكي: راح تنهار ولا راح ترجع؟","","مول الأفنيوز","الأسبوع 1","ran",10]
+];
+const S={ran:["🔵 نزل","ran"],ready:["🟢 جاهز","work"],work:["🟠 بالإنتاج","work"],hold:["⏸️ ستاند باي","open"],idea:["💡 مقترح","open"],late:["⌛ فات وقته","ran"]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let F="all";
+const tally=document.getElementById("tally"),dr=document.getElementById("drawers"),q=document.getElementById("q");
+tally.innerHTML=D.map(d=>{const r=T.filter(x=>x[0]===d.k),n=r.length,c=g=>r.filter(x=>S[x[5]][1]===g).length,o=c("open"),w=c("work"),ra=c("ran");return `<div class="t"><b>${esc(d.t)}</b><div class="n">${o} <small>متاح من ${n}</small></div><div class="bar"><i style="width:${ra/n*100}%;background:var(--done)"></i><i style="width:${w/n*100}%;background:var(--teal)"></i><i style="width:${o/n*100}%;background:var(--amber)"></i></div><div class="leg"><span style="--c:var(--done)">نزل ${ra}</span><span style="--c:var(--teal)">بالإنتاج أو جاهز ${w}</span><span style="--c:var(--amber)">متاح ${o}</span></div></div>`}).join("");
+function draw(){const s=q.value.trim();dr.innerHTML=D.map(d=>{const r=T.filter(x=>x[0]===d.k&&(F==="all"||S[x[5]][1]===F)&&(!s||(x[1]+x[2]).includes(s)));const ord={open:0,work:1,ran:2};r.sort((a,b)=>ord[S[a[5]][1]]-ord[S[b[5]][1]]);return `<section><h2>${esc(d.t)}</h2><p class="hint">${esc(d.h)}</p>${r.length?r.map(x=>{const st=S[x[5]],cls=st[1]==="open"?"wait":st[1]==="ran"?"ran":"";return `<div class="row ${x[5]==="ran"?"ran":""}"><div><h3>${esc(x[1])}</h3>${x[2]?`<p>${esc(x[2])}</p>`:""}<div class="meta"><span>انطرح: ${esc(x[4])}</span>${x[3]!=="—"?`<span>${esc(x[3])}</span>`:""}${x[6]?`<span>الحلقة ${x[6]}</span>`:""}</div></div><span class="chip ${cls}">${st[0]}</span></div>`}).join(""):`<p class="empty">ما فيه مواضيع بهالفلتر.</p>`}</section>`}).join("")}
+document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{F=b.dataset.f;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));
+q.addEventListener("input",draw);
+draw();
+}
+</script>

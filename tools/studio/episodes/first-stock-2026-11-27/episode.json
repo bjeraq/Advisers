@@ -290,19 +290,43 @@
   "disc": {
    "kind": "disclaimer",
    "text": "معلومة عامة مو توصية • الرسوم والخطوات تتغير، تأكد من وسيطك"
+  },
+  "s2low": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.62,
+   "lines": [
+    [
+     "2) حساب عند وسيط مرخص + حساب بنكي",
+     26,
+     "bold",
+     "white"
+    ],
+    [
+     "دور عليهم بالإنترنت",
+     22,
+     "med",
+     "light_teal"
+    ],
+    [
+     "بعضهم أونلاين عن طريق هويتي",
+     22,
+     "med",
+     "light_teal"
+    ]
+   ]
   }
  },
  "scenes": [
   {
    "id": "hook",
-   "type": "vo_clip",
+   "type": "lipsync",
+   "retimed": true,
    "line": "hook",
    "video": {
-    "draft": "src/fs/walk_a.mp4",
-    "final": "src/fs/walk_a.mp4"
+    "draft": "src/fs/r_hook.mp4",
+    "final": "src/fs/r_hook.mp4"
    },
-   "duration": 4.2,
-   "delay": 0.1,
    "card": {
     "name": "hook",
     "at": 0.0,
@@ -311,14 +335,13 @@
   },
   {
    "id": "s1",
-   "type": "vo_clip",
+   "type": "lipsync",
+   "retimed": true,
    "line": "s1",
    "video": {
-    "draft": "src/fs/walk_b.mp4",
-    "final": "src/fs/walk_b.mp4"
+    "draft": "src/fs/r_s1.mp4",
+    "final": "src/fs/r_s1.mp4"
    },
-   "duration": 9.95,
-   "delay": 0.2,
    "card": {
     "name": "s1",
     "at": "cue",
@@ -327,16 +350,15 @@
   },
   {
    "id": "s2a",
-   "type": "vo_clip",
+   "type": "lipsync",
+   "retimed": true,
    "line": "s2a",
    "video": {
-    "draft": "src/fs/walk_d.mp4",
-    "final": "src/fs/walk_d.mp4"
+    "draft": "src/fs/r_s2a.mp4",
+    "final": "src/fs/r_s2a.mp4"
    },
-   "duration": 6.1,
-   "delay": 0.1,
    "card": {
-    "name": "s2",
+    "name": "s2low",
     "at": "cue",
     "cue": "تفتح"
    }
@@ -358,14 +380,13 @@
   },
   {
    "id": "next",
-   "type": "vo_clip",
+   "type": "lipsync",
+   "retimed": false,
    "line": "next",
    "video": {
-    "draft": "src/fs/walk_c.mp4",
-    "final": "src/fs/walk_c.mp4"
-   },
-   "duration": 1.9,
-   "delay": 0.2
+    "draft": "src/fs/c5_next.mp4",
+    "final": "src/fs/c5_next.mp4"
+   }
   },
   {
    "id": "s3",
@@ -556,6 +577,11 @@
    "cta_cam": "247c2bd4 intone close-up still4 e19b0fe1 facing camera",
    "s2_split": "03 split at 5.9s: s2a over walk_d, s2b over phone"
   },
-  "draft720_media_v4": "7c631c7f-2a5c-46fe-87b2-d457d76e120f"
+  "draft720_media_v4": "7c631c7f-2a5c-46fe-87b2-d457d76e120f",
+  "v5": {
+   "walktalk": "332e74fd-3343-4536-8127-dce9cb1df844 intone 2 chars (gazelle d77cbde9 + horse still3) loc still1, audio 01B/02D/03a/04B",
+   "cuts": "hook 0-4.85, s1 4.85-16.1, s2a 16.1-22.45 (retimed), next 22.45-24.05 (uniform)"
+  },
+  "draft720_media_v5": "3f397966-2909-49d5-89e2-8271e86abb9f"
  }
 }

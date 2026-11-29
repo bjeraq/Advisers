@@ -133,7 +133,13 @@
       "mcp__e3636971-fef6-4939-ad07-e4a8642d7c8b",
       "mcp__e3636971-fef6-4939-ad07-e4a8642d7c8b__*",
       "mcp__Metricool_Social_Media_Management",
-      "mcp__Metricool_Social_Media_Management__*"
+      "mcp__Metricool_Social_Media_Management__*",
+      "mcp__claude_ai_Metricool_Social_Media_Management",
+      "mcp__claude_ai_Metricool_Social_Media_Management__*",
+      "mcp__metricool_social_media_management",
+      "mcp__metricool_social_media_management__*",
+      "mcp__claude_ai_metricool_social_media_management",
+      "mcp__claude_ai_metricool_social_media_management__*"
     ],
     "ask": [
       "Bash(git push --force *)",

@@ -103,7 +103,7 @@
         "fade": 0.15
       },
       "duration": 4.6,
-      "delay": 0.1
+      "delay": 0.0
     },
     {
       "id": "ext",
@@ -118,51 +118,69 @@
     },
     {
       "id": "price",
-      "type": "still_vo",
+      "type": "vo_clip",
       "line": "l03",
-      "image": "src/ar/board_03.png",
-      "duration": 4.8,
-      "delay": 0.2
+      "duration": 4.76,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m03.mp4",
+        "final": "src/ar/m03.mp4"
+      }
     },
     {
       "id": "bonus",
-      "type": "still_vo",
+      "type": "vo_clip",
       "line": "l04",
-      "image": "src/ar/board_04.png",
       "duration": 10.2,
-      "delay": 0.2
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m04.mp4",
+        "final": "src/ar/m04.mp4"
+      }
     },
     {
       "id": "same",
-      "type": "still_vo",
+      "type": "vo_clip",
       "line": "l05",
-      "image": "src/ar/board_05.png",
-      "duration": 7.5,
-      "delay": 0.2
+      "duration": 7.48,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m05.mp4",
+        "final": "src/ar/m05.mp4"
+      }
     },
     {
       "id": "divs",
-      "type": "still_vo",
+      "type": "vo_clip",
       "line": "l06",
-      "image": "src/ar/board_06.png",
-      "duration": 8.4,
-      "delay": 0.2
+      "duration": 8.37,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m06.mp4",
+        "final": "src/ar/m06.mp4"
+      }
     },
     {
       "id": "sum",
-      "type": "still_vo",
+      "type": "vo_clip",
       "line": "l07",
-      "image": "src/ar/board_07.png",
       "duration": 6.0,
-      "delay": 0.2
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m07.mp4",
+        "final": "src/ar/m07.mp4"
+      }
     },
     {
       "id": "notfixed",
-      "type": "still_vo",
+      "type": "vo_clip",
       "line": "l08",
-      "image": "src/ar/board_08.png",
-      "duration": 9.3,
-      "delay": 0.2
+      "duration": 9.31,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m08.mp4",
+        "final": "src/ar/m08.mp4"
+      }
     },
     {
       "id": "cta",
@@ -178,7 +196,7 @@
         "cue": "اكتب"
       },
       "duration": 6.9,
-      "delay": 0.1,
+      "delay": 0.0,
       "captions_until_cue": "اكتب"
     }
   ],
@@ -219,7 +237,8 @@
       ],
       "model": "grok_video_v15_lite 480p 4s each",
       "montage": "3 x 2.5s with 0.25s fades = 7.0s (ext.mp4)",
-      "superseded_kuwait_job": "099e442e-7d15-4bdf-878e-69248ffd0ab9"
+      "superseded_kuwait_job": "099e442e-7d15-4bdf-878e-69248ffd0ab9",
+      "direction_fix": "Bader 29 Nov: car+metro moved backwards in Kingdom and metro clips -> both reversed (ffmpeg reverse); Faisaliah was correct"
     },
     "boards": "infographic.py -> ov/board_03..08.png",
     "setting": "Riyadh at night (Bader 29 Nov): Kingdom Centre, Al Faisaliah, metro, KAFD",
@@ -239,6 +258,24 @@
       "duration_s": 64.2,
       "verify_min": 0.72
     },
-    "credits": "~150 Higgsfield (images ~13 x ~1-8, seedance 15+15, grok 6x4, intone gazelle Kuwait 21 + Riyadh 30 not used; refused intone jobs refunded)"
+    "credits": "~150 Higgsfield (images ~13 x ~1-8, seedance 15+15, grok 6x4, intone gazelle Kuwait 21 + Riyadh 30 not used; refused intone jobs refunded)",
+    "mixed_talk_board": {
+      "note": "Bader 29 Nov: characters on screen, then board (compose_mixed.py). Talk clips seedance 4s 480p ~12 each, audio = first sentence of the line (07: last sentence, board first).",
+      "jobs": {
+        "03": "2605832c-6018-4b6a-90fb-998906262700",
+        "04": "bc7b5b03-9c34-4511-8c27-6ba458ce504f",
+        "05": "50058fc8-ea8d-41cb-b985-688dfd748fa8",
+        "06": "2fd28b16-404b-43b4-af6b-9957fbaa1819",
+        "07": "bce48d44-8602-4ee5-b7aa-90136dc1fb23",
+        "08": "cb5b7286-d554-4147-b342-494abd3d0a9d"
+      }
+    },
+    "draft720_v2": {
+      "media_id": "1f23302c-b2c0-4ce2-a335-cad7239f181f",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1f23302c-b2c0-4ce2-a335-cad7239f181f.mp4",
+      "duration_s": 64.2,
+      "verify_min": 0.72,
+      "changes": "b-roll reversed where backwards, static boards (no zoom), characters talk before boards"
+    }
   }
 }

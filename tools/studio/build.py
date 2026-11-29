@@ -141,8 +141,8 @@ def render_scene(sc, ep, wpaths, a, B, geo):
         else:
             iv = add(f"-loop 1 -i {sc['image']}")
             N = int(sc['duration'] * FPS)
-            chain.append(f"[{iv}:v]scale={2 * W}:{2 * H},zoompan=z='1.12-0.10*on/{N}':d={N}:"
-                         f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS},format=yuv420p[b]")
+            # بدر 29 نوفمبر (أرامكو): الزووم البطيء يطلع رجفة بالشاشة — الصورة ثابتة دايماً (rules.no_zoom_shake)
+            chain.append(f"[{iv}:v]scale={W}:{H},fps={FPS},trim=duration={sc['duration']},format=yuv420p[b]")
         ia = add(f"-i {audio}")
         g_db = ep['lines'][sc['line']].get('gain_db')
         chain.append(f"[{ia}:a]volume={g_db if g_db is not None else gain_db(audio):.1f}dB,aresample=44100,"

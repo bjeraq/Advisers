@@ -146,12 +146,14 @@
       "use": "board insert + graphics 04/08"
     },
     "5": {
-      "job": "05a79095-9cf5-49f2-9b27-31bf7cb79e83",
-      "use": "owl explains, horse listens, 11"
+      "job": "aafef5c0-b392-4588-bea7-91cb64009be6",
+      "use": "owl explains (hands only, no wings), horse listens, 11",
+      "rejected": "05a79095 (owl had wings + hands)"
     },
     "6": {
-      "job": "91165cf9-362f-4023-b818-f00b6ed0c67f",
-      "use": "horse to camera, closing 12 (lipsync)"
+      "job": "3fc0cf02-6bd2-49f8-ab6b-4c73a6964b76",
+      "use": "closing 12: both in place, owl turns to horse, horse speaks (lipsync)",
+      "rejected": "91165cf9 (horse facing camera - Bader: not nice)"
     },
     "board": "stills_board.jpg"
   }

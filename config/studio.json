@@ -89,7 +89,8 @@
     "infographic_fullscreen": "بدر 2026-11-28 (حلقة 15، رسمة المدراء): أي رسمة كبيرة تشرح معلومة (إنفوغرافيك) تاخذ الشاشة كلها لحالها — نشيل الشخصية المتكلمة وما نخلي أي شي يتحرك ورا الرسمة، والكلام يكمل صوت فوقها، عشان المشاهد يركز على الرسمة. بالبناء: مشهد still_vo على صورة الرسمة كاملة (أو precomp ثابت)، مو بطاقة فوق مقطع متحرك. البطاقات الصغيرة (أرقام بسطر أو سطرين) تظل على الصدر مثل ما هي.",
     "finger_count": "2026-11-28 (بدر، حلقة 14): لما الشخصية تعد خطوات بأصابعها، العدد لازم يطابق الكلام (الثالثة = 3 أصابع، الرابعة = 4). intone ما يقدر يسوي 3 أصابع (يطلع علامة V مرتين) — غطي الرقم اللي يغلط فيه بلقطة إدخال، والبطاقة ما تغطي الإيد وقت العد. | الحل اللي زبط (حلقة 14 v4): نعدّل إطار بـ gpt_image (العدد الصح بالإيد) ونحركه بـ seedance 480 بـ start_image + audio_references (~15 كريدت/5ث).",
     "cost_saving": "2026-11-28 (بدر، بعد حلقة 14 اللي وصلت ~460 كريدت بدل 200): هدف الحلقة 120–150 كريدت. (1) شفاه intone تنحسب بالثانية (~3 كريدت/ث): الشفاه بس للأسطر القصيرة واللحظات المهمة (الهوك، الأسئلة، الختام)، والشرح الطويل صوت فوق صور بزووم (ببلاش) أو لقطات إدخال بدون وجوه عليها الكلام بخط كبير أو حركة رخيصة (grok_video_v15_lite 480 ≈ 1 كريدت/ث). (2) السكريبت ~60 ثانية بالضبط (كل 10ث شفاه أقل = ~30 كريدت). (3) character_images بمشاهد الشفاه = صورة الشخصية من لوحة الصور المعتمدة لنفس الحلقة (مو ورقة شخصية قديمة) عشان اللبس ما يتغير. (4) لا نطلب حركات إيد دقيقة (عد أصابع، أرقام بالإيد): الأرقام ببطاقة على الشاشة. (5) الكلام يتسكّر نهائياً ببوابة الأصوات قبل أي مشهد شفاه، لأن أي تعديل بعدها = إعادة المشهد كله. (6) كل مقطع شفاه يتفحص أول ما يوصل (الفم يتحرك؟ اللبس صح؟) قبل التركيب. الدقة تظل 480 للمشاهد والصور جودة medium.",
-    "walk_lipsync": "2026-11-29 (بدر، حلقة 14): لا تحط كلام شخصية فوق لقطة تبين فيها وحلجها مسكر (صوت فوق مشي = غلط). لو الشخصية بالكادر وتتكلم لازم شفاه: intone يقدر يسوي شخصيتين يمشون ويتكلمون بمقطع واحد (character_images ×2 + location + الأسطر بالترتيب). الصوت فوق الصورة بس للقطات بدون وجوه (تلفون، ورقة، سبورة)."
+    "walk_lipsync": "2026-11-29 (بدر، حلقة 14): لا تحط كلام شخصية فوق لقطة تبين فيها وحلجها مسكر (صوت فوق مشي = غلط). لو الشخصية بالكادر وتتكلم لازم شفاه: intone يقدر يسوي شخصيتين يمشون ويتكلمون بمقطع واحد (character_images ×2 + location + الأسطر بالترتيب). الصوت فوق الصورة بس للقطات بدون وجوه (تلفون، ورقة، سبورة).",
+    "audio_lexicon": "2026-11-29 (بدر، حلقة 20): «مرحلة الأوديو أسوأ مرحلة، تعلّم من اللي سويناه ولا تغير الكلمات اللي صلحناها». كل تصحيحات الصوت بملف واحد: .claude/skills/studio/audio_lexicon.md (كلمات تتبدل، كتابة صوتية معتمدة، أرقام، أصوات). كل جلسة تقراه قبل أي سطر وتطبقه. بالإعادة نغير الكلمة اللي أشّر عليها بدر بس والباقي ينسخ حرفياً من آخر نسخة. أي تصحيح يديد ينضاف للقاموس بنفس الـcommit."
   },
   "toolkit": {
     "_comment": "خط الإنتاج محفوظ بالمستودع (الساندبوكس يُمسح بعد ~24 ساعة): انقل الأدوات للساندبوكس وطابق md5 ثم شغّل البناء من مجلد العمل. التفاصيل في .claude/skills/studio و .claude/skills/story",
@@ -901,7 +902,7 @@
     },
     {
       "number": 20,
-      "status": "🟠 script v2 (hook C, 3 questions) — Bader notes on v2 applied, waiting final approval — no credits spent",
+      "status": "🟠 script v2 approved by Bader 29 Nov — audio gate in progress",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -912,7 +913,9 @@
       "dossier": "plans/2026-12-W49/20-marvell-earnings/dossier.md",
       "cast": "الجربوع (شفاه) • الهدهد (صوت فوق الحركة) — الأصوات تنتظر بوابة الأصوات",
       "cost_target": 180,
-      "notes": "29 Nov: Bader picked hook C. Feedback: good info but no goal, it doesn't help the viewer decide. Rewrite: Marvell = signal of big-tech AI spending (hook C) + 3 questions for holders before Tuesday (why did you buy / can you take a big overnight move / which number to watch: Q4 guide vs ~3.74B)."
+      "notes": "29 Nov: Bader picked hook C. Feedback: good info but no goal, it doesn't help the viewer decide. Rewrite: Marvell = signal of big-tech AI spending (hook C) + 3 questions for holders before Tuesday (why did you buy / can you take a big overnight move / which number to watch: Q4 guide vs ~3.74B).",
+      "approved_script_at": "2026-11-29",
+      "price_check": "2026-11-29: MRVL 140.54 (unchanged since Fri close, weekend); compliance compliant (universe asof 2026-11-06)"
     },
     {
       "number": 21,

@@ -126,5 +126,20 @@
       "take": 3,
       "note": "Bader 29 Nov: تبطّي -> تبطّئ (hamza at end); 09B accepted implicitly"
     }
+  },
+  "approved": {
+    "date": "2026-11-29",
+    "use": [
+      "01",
+      "02",
+      "03C",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09B",
+      "10"
+    ]
   }
 }

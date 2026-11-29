@@ -64,6 +64,35 @@
       "job": "e46fdae9-429f-4297-a40c-ffd9b05dda7a",
       "dur": 8.59,
       "audio": "lines/09.mp3"
+    },
+    "05A": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "c2750271-322f-4307-82af-47ca5eda5f2a",
+      "stability": null,
+      "audio": "lines/05A.mp3"
+    },
+    "05B": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "068ee239-9bd5-43d7-be29-7702d2aa7947",
+      "stability": 0.6,
+      "audio": "lines/05B.mp3"
+    },
+    "07A": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "5a1034d3-ea97-481f-afe9-bff0ad16a5f5",
+      "stability": null,
+      "audio": "lines/07A.mp3"
+    },
+    "07B": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "b6cfa730-7646-45cf-8ac3-189d32f23dc1",
+      "stability": 0.6,
+      "audio": "lines/07B.mp3"
     }
-  }
+  },
+  "_review_1": "Bader 29 Nov: 05 sounded Iraqi not Kuwaiti; 07 say «إي» (like the letter E) not «إيه», and «مبجّر» with ج (Kuwaiti ك->ج); 07 had several mispronounced words. Retakes A (default) / B (stability 0.6), same words; 05 also «ثنين» instead of «اثنين». Other lines approved."
 }

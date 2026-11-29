@@ -1,0 +1,110 @@
+{
+  "_comment": "Episode 20 Marvell - audio gate takes v1. Jerboa=Ian 472a562a, Hoopoe=Raina 1c3a4775 (locked voices, rules.voices_locked). Text from script v2 with .claude/skills/studio/audio_lexicon.md applied. Whisper medium matches the script; Bader's ear decides. Full set ~103 s (over the 90 s cap) -> short options for 03/08 and line 10 can drop (~89 s).",
+  "data_date": "2026-11-27",
+  "lines": {
+    "01": {
+      "speaker": "whales",
+      "voice": "Ian",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "bfa28679-2242-4101-b7b0-2e434134e343",
+      "dur": 5.56,
+      "audio": "lines/01.mp3"
+    },
+    "02": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "318c5195-198e-4622-a057-0849024d4051",
+      "dur": 6.69,
+      "audio": "lines/02.mp3"
+    },
+    "03": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "f7f9ab9f-1bf5-4f99-a354-eca513e7f1ba",
+      "dur": 24.69,
+      "audio": "lines/03.mp3"
+    },
+    "04": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "a03f6a8a-a9b3-44ed-9f27-cc709c118e9f",
+      "dur": 7.55,
+      "audio": "lines/04.mp3"
+    },
+    "05": {
+      "speaker": "whales",
+      "voice": "Ian",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "ac36a5e1-2b20-4d5a-ad26-0d4c934ce626",
+      "dur": 4.36,
+      "audio": "lines/05.mp3"
+    },
+    "06": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "1bcc8f24-65a5-43f2-b301-f457ee8806b2",
+      "dur": 4.83,
+      "audio": "lines/06.mp3"
+    },
+    "07": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "fc82ca2e-d661-4fc5-a4bb-150fc0c41a53",
+      "dur": 12.67,
+      "audio": "lines/07.mp3"
+    },
+    "08": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "0c1b047c-2f0d-41dc-bc3d-01cbf2c7a2d9",
+      "dur": 11.89,
+      "audio": "lines/08.mp3"
+    },
+    "09": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "805443dc-2678-4e40-8115-c16c5fef18cd",
+      "dur": 14.11,
+      "audio": "lines/09.mp3"
+    },
+    "10": {
+      "speaker": "whales",
+      "voice": "Ian",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "033b76fb-3098-4dec-9f5a-3648d54510e5",
+      "dur": 3.87,
+      "audio": "lines/10.mp3"
+    },
+    "11": {
+      "speaker": "whales",
+      "voice": "Ian",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "16b4f5a9-cdab-434f-aab2-441f50d0bef8",
+      "dur": 6.84,
+      "audio": "lines/11.mp3"
+    },
+    "03_short": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "from": "03",
+      "cut": "0-17.90 s at the natural pause before the light-chips sentence (no re-generation)",
+      "dur": 17.95,
+      "audio": "lines/03_short.mp3"
+    },
+    "08_short": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "from": "08",
+      "cut": "0-8.45 s at the natural pause before the June sentence (no re-generation)",
+      "dur": 8.49,
+      "audio": "lines/08_short.mp3"
+    }
+  }
+}

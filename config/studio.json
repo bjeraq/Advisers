@@ -902,7 +902,7 @@
     },
     {
       "number": 20,
-      "status": "🟠 script v2 approved by Bader 29 Nov — audio gate in progress",
+      "status": "🟠 audio gate v1 sent to Bader (11 lines Ian/Raina + 2 short options) — waiting picks",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -915,7 +915,8 @@
       "cost_target": 180,
       "notes": "29 Nov: Bader picked hook C. Feedback: good info but no goal, it doesn't help the viewer decide. Rewrite: Marvell = signal of big-tech AI spending (hook C) + 3 questions for holders before Tuesday (why did you buy / can you take a big overnight move / which number to watch: Q4 guide vs ~3.74B).",
       "approved_script_at": "2026-11-29",
-      "price_check": "2026-11-29: MRVL 140.54 (unchanged since Fri close, weekend); compliance compliant (universe asof 2026-11-06)"
+      "price_check": "2026-11-29: MRVL 140.54 (unchanged since Fri close, weekend); compliance compliant (universe asof 2026-11-06)",
+      "episode_dir": "tools/studio/episodes/marvell-2026-11-27/"
     },
     {
       "number": 21,
@@ -931,8 +932,9 @@
       "format": "نشرة أخبار — الصقر مذيع والغزالة ضيفة بالاستوديو",
       "notes": "بدون سعر سهم: حبة «معلومة عامة مو توصية» بس، بدون شارة شرعية ولا شريط أسعار. سطر 7 رسمة تاخذ الشاشة كلها (still_vo). ما نربط بالمركزي الكويتي (بسبتمبر ثبّت على 3.50% والفيدرالي رفع)، وما نقول سبب رفع الفايدة. يوم التسجيل: تأكد من التوقعات (90 ألف) ونسبة FedWatch. هدف الكلفة ~180 كريدت.",
       "session": "https://claude.ai/code/session_01NUHirZkDzfdrHj5aDMvHiL",
-      "status": "🟠 script shown to Bader 29 Nov — waiting hook pick + notes (no credits spent)",
-      "ready": false
+      "status": "🟠 Bader picked hook A, script approved with edits to lines 7 and 9 — confirming line 9 wording, then audio gate (no credits spent)",
+      "ready": false,
+      "hook": "A"
     },
     {
       "number": 22,

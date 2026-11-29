@@ -52,24 +52,33 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700
 .card h4 a:hover,.done a:hover s{color:var(--ink);text-decoration-line:underline}
 .card h4 a:focus-visible,.btn:focus-visible,.done a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
 .go{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.btn{font-size:14px;font-weight:500;text-decoration:none;color:var(--bg);background:var(--ink);border:1px solid var(--ink);border-radius:10px;padding:7px 12px;min-height:38px;display:inline-flex;align-items:center}
-.btn.alt{color:var(--ink);background:transparent;border-color:var(--line)}
-.btn:hover{opacity:.85}
+.btn{font-size:14px;font-weight:500;text-decoration:none;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:5px 11px;min-height:36px;display:inline-flex;align-items:center}
+.btn.alt{color:var(--mute)}
+.btn:hover{border-color:var(--ink);color:var(--ink)}
 .done a{flex:1;text-decoration:none}
 .empty{color:var(--mute);padding:6px 0;font-size:15px;margin:0}
 @media(min-width:900px){.cols,.lane{grid-template-columns:repeat(3,minmax(0,1fr))}.done{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:600px) and (max-width:899px){.lane{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cols{display:grid;gap:26px;margin-top:clamp(22px,3vw,34px)}
+.col>h2{font-size:21px;margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.grp{margin-top:18px}
+.gh{font-size:15px;font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px;color:var(--c)}
+.gh i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.gh small{font-size:13px;font-weight:500;color:var(--mute);background:var(--tint);border-radius:10px;padding:0 8px}
+.col .done{grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <div dir="rtl" lang="ar">
 <header class="band" style="padding-bottom:0"><div class="wrap">
 <h1>بنك المواضيع</h1>
-<p class="sub">فوق المواضيع اللي ما استخدمتها بعد، كل خانة بروحها. وتحتها اللي جاهز للنشر، واللي بالمونتاج، واللي نزل. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الأحد 29 نوفمبر 2026.</p>
+<p class="sub">كل خانة مواضيعها كلها مع بعض: اللي ما استخدمتها، والجاهزة، واللي بالمونتاج، واللي نزلت. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الأحد 29 نوفمبر 2026.</p>
 <div class="tools">
 <input id="q" type="search" placeholder="دوّر على موضوع أو سهم…" aria-label="بحث">
-<button data-c="all" aria-pressed="true">كل الخانات</button>
-<button data-c="gulf" aria-pressed="false">كويتي وخليجي</button>
-<button data-c="usg" aria-pressed="false">أمريكي عام</button>
-<button data-c="usw" aria-pressed="false">أسهم الأسبوع</button>
+<button data-f="all" aria-pressed="true">الكل</button>
+<button data-f="open" aria-pressed="false">ما استخدمتها</button>
+<button data-f="ready" aria-pressed="false">جاهزة للنشر</button>
+<button data-f="work" aria-pressed="false">بالمونتاج</button>
+<button data-f="ran" aria-pressed="false">نزلت</button>
 </div>
 </div></header>
 <main class="band" style="padding-top:0"><div class="wrap" id="board"></div></main>
@@ -115,29 +124,26 @@ const T=[
 ["gulf","السوق الأول والرئيسي: شنو الفرق؟","","","الأسبوع 2","ran",12,""]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let cat="all";
+let F="all";
 const board=document.getElementById("board"),q=document.getElementById("q");
 // روابط كل موضوع: جلسته (مكانه الأصلي للتعديل) والفيديو للتنزيل. الجلسة الرئيسية للأسبوع = اللي انطرح فيها الموضوع.
 const SES={"12": "session_01NUHirVuPnZ9Hb96qZ3yeQb", "13": "session_01NUHirZt71brpEddnzoyvoT", "14": "session_01NUHirXFCgm1oGTZuM1UGkZ", "15": "session_01NUHirYv6J6Jm6jcsFagTXu", "16": "session_01NUHirXVcc3imtiFSN42AHw", "17": "session_01NUHirXV6MQ2piHp7T4mwDF", "19": "session_01NUHirYn855P3H7VQ1LKWwB"};
 const VID={"17": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/d93806f8-af14-4091-9c0b-3e2c193d6f9b.mp4", "1": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/5d8f85c4-8866-418f-bd09-af079c2512d4.mp4", "2": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1249c2a3-6854-400c-9006-a9c5283d71ad.mp4", "3": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/9be5b994-2086-4ffa-8a99-7125f68e35f1.mp4", "4": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a97493cd-aaa4-40d4-b1c6-c3e7b20f1b8e.mp4", "5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/0ef8de58-ace8-4e47-8c7c-a94498f13b0f.mp4", "7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/8d494601-3f42-417a-8d7d-d6b037eb5cdc.mp4", "6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/f18d1f12-bdd8-424d-a0fc-01e3ea68d55f.mp4", "8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a0f40dd4-04bf-4719-b235-a344566437a1.mp4", "9": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ba9431bb-708a-4b7e-a445-0bdc9863a318.mp4", "10": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/e8a7c544-f271-4b31-83d0-e416504774d4.mp4", "12": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1248d441-4dca-4766-b316-ea6386353208.mp4", "11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/30a7ddac-0c97-4700-9235-a809363f84e9.mp4", "14": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/7c631c7f-2a5c-46fe-87b2-d457d76e120f.mp4", "15": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ea930eda-2e65-436d-beac-530d78160da9.mp4"};
 const PLAN={"الأسبوع 3":"session_01NUHirYosViRMwVFCXSq4Tj","الأسبوع 2":"session_01NUHirVwqdBMUEUB9nKM7Uw"};
 const U=id=>"https://claude.ai/code/"+id;
-const home=x=>SES[x[6]]?[U(SES[x[6]]),"افتح جلسة الحلقة وعدّل"]:x[5]!=="ran"&&PLAN[x[4]]?[U(PLAN[x[4]]),x[6]?"افتح السكريبت بجلسة التخطيط وعدّل":"افتح جلسة التخطيط اللي انطرح فيها"]:null;
+const home=x=>SES[x[6]]?[U(SES[x[6]]),"افتح جلسة الحلقة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(PLAN[x[4]]),x[6]?"افتح السكريبت بجلسة التخطيط":"افتح جلسة التخطيط"]:null;
 const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);
-const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}" target="_blank" rel="noopener">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${x[7]&&x[5]!=="open"?`<div class="step"><span>${esc(x[7])}</span>${mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}" target="_blank" rel="noopener">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}" target="_blank" rel="noopener">الفيديو (شوفه أو نزّله)</a>`:""}</div>`:""}</div>`};
+const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}" target="_blank" rel="noopener">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${x[7]&&x[5]!=="open"?`<div class="step"><span>${esc(x[7])}</span>${mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}" target="_blank" rel="noopener">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}" target="_blank" rel="noopener">الفيديو</a>`:""}</div>`:""}</div>`};
+const ST=[["open","ما استخدمتها بعد","idle"],["ready","جاهزة للنشر","green"],["work","بالمونتاج","orange"],["ran","نزلت","blue"]];
 function draw(){
 const s=q.value.trim();
-const pick=st=>T.filter(x=>x[5]===st&&(cat==="all"||x[0]===cat)&&(!s||(x[1]+" "+x[2]).includes(s)));
-const open=pick("open"),keys=Object.keys(CAT).filter(k=>cat==="all"||k===cat),ran=pick("ran");
-const head=(name,n,hint)=>`<h2><i></i>${name} <small>${n}</small></h2><p class="hint">${hint}</p>`;
-const lane=(st,name,colour,hint)=>{const r=pick(st);return `<section class="stage" style="--c:var(--${colour})">${head(name,r.length,hint)}${r.length?`<div class="grid lane">${r.map(x=>card(x,true)).join("")}</div>`:`<p class="empty">ما فيه شي هني الحين.</p>`}</section>`};
-board.innerHTML=
-`<section class="stage" style="--c:var(--idle)">${head("ما استخدمتها بعد",open.length,"اختار منها لأي أسبوع. الكويتي والخليجي ستاند باي لين تقول.")}<div class="cols">${keys.map(k=>{const r=open.filter(x=>x[0]===k);return `<div class="col"><h3>${esc(CAT[k])}</h3><div class="grid">${r.length?r.map(x=>card(x,false)).join(""):`<p class="empty">${k==="usw"?"مواضيع هالأسبوع كلها بالشغل. الخانة تتعبى كل تخطيط أسبوعي.":"ما فيه مواضيع هني الحين."}</p>`}</div></div>`}).join("")}</div></section>`
-+lane("ready","جاهزة للنشر","green","خالصة وتنطرك تنزلها.")
-+lane("work","بالمونتاج","orange","شغالين عليها. المكتوب عليها «دورك» تنطر ردك.")
-+`<section class="stage" style="--c:var(--blue)">${head("نزلت",ran.length,"انشطبت وباقية هني عشان ما نكررها. اضغط على الحلقة تفتح جلستها أو فيديوها.")}${ran.length?`<ul class="done">${ran.map(x=>{const l=SES[x[6]]?U(SES[x[6]]):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}" target="_blank" rel="noopener"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}<em>${esc(CATS[x[0]])}</em></li>`}).join("")}</ul>`:`<p class="empty">ما فيه شي هني الحين.</p>`}</section>`;
+board.innerHTML=`<div class="cols">${Object.keys(CAT).map(k=>{
+const all=T.filter(x=>x[0]===k&&(!s||(x[1]+" "+x[2]).includes(s)));
+const groups=ST.filter(g=>F==="all"||g[0]===F).map(g=>{const r=all.filter(x=>x[5]===g[0]);if(!r.length)return"";
+return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?`<ul class="done">${r.map(x=>{const l=SES[x[6]]?U(SES[x[6]]):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}" target="_blank" rel="noopener"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}</li>`}).join("")}</ul>`:`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
+return `<section class="col"><h2>${esc(CAT[k])}</h2>${groups||`<p class="empty">ما فيه شي هني بهالفلتر.</p>`}</section>`}).join("")}</div>`;
 }
-document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{cat=b.dataset.c;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));
+document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{F=b.dataset.f;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));
 q.addEventListener("input",draw);
 draw();
 }

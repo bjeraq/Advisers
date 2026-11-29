@@ -901,7 +901,7 @@
     },
     {
       "number": 20,
-      "status": "🟠 script waiting for Bader (hook + notes) — no credits spent",
+      "status": "🟠 hook C picked — rewriting the script around a decision (3 questions for holders); waiting Bader approval — no credits spent",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -911,7 +911,8 @@
       "script": "plans/2026-12-W49/scripts.md (section 20)",
       "dossier": "plans/2026-12-W49/20-marvell-earnings/dossier.md",
       "cast": "الجربوع (شفاه) • الهدهد (صوت فوق الحركة) — الأصوات تنتظر بوابة الأصوات",
-      "cost_target": 180
+      "cost_target": 180,
+      "notes": "29 Nov: Bader picked hook C. Feedback: good info but no goal, it doesn't help the viewer decide. Rewrite: Marvell = signal of big-tech AI spending (hook C) + 3 questions for holders before Tuesday (why did you buy / can you take a big overnight move / which number to watch: Q4 guide vs ~3.74B)."
     },
     {
       "number": 21,

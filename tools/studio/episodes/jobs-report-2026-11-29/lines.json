@@ -1,0 +1,97 @@
+{
+  "_comment": "Episode 21 jobs report - audio gate take 1. Falcon=rassad (Mohamed), Gazelle=macro (Maryam Essa), ElevenLabs direct eleven_v4, one take per line, audio_lexicon applied. Hook A. Line 9 simplified (about 4%) per Bader 29 Nov. Whisper not installed yet in this container; Bader's ear decides. Total ~79 s.",
+  "data_date": "2026-11-28",
+  "flow": "ucCIVOpc0JaunbfzOTtF",
+  "lines": {
+    "01": {
+      "speaker": "rassad",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "oxUwBOh4KO4bhkbmxC1B",
+      "dur": 3.76,
+      "text": "[strong Kuwaiti accent] رقم واحد يوم الجمعة… يحرّك أسهمك كلها!",
+      "audio": "lines/01.mp3"
+    },
+    "02": {
+      "speaker": "rassad",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "for5EeAXWcR5zK2Y6PkO",
+      "dur": 9.92,
+      "text": "[strong Kuwaiti accent] يوم الجمعة، الساعة أربع ونص العصر بتوقيت الكويت، يطلع تقرير الوظايف الأمريكي. يا غزالة، إنتي اللي تتابعين الصورة الكبيرة… شِنُو هالتقرير؟",
+      "audio": "lines/02.mp3"
+    },
+    "03": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "KIuLENZ0hWLRGAz2KCCy",
+      "dur": 9.84,
+      "text": "[strong Kuwaiti accent] كل شهر، أمريكا تعدّ كم وظيفة يديدة انفتحت. رقم كبير يعني الاقتصاد ماشي، ورقم صغير يعني الشركات قاعدة تبطّي بالتوظيف.",
+      "audio": "lines/03.mp3"
+    },
+    "04": {
+      "speaker": "rassad",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "MyyfnDWDKFkRJ4DtWbf2",
+      "dur": 2.16,
+      "text": "[strong Kuwaiti accent] وهالشهر شِنُو المتوقع؟",
+      "audio": "lines/04.mp3"
+    },
+    "05": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "XYtdQiCEpW08Uu4gER9C",
+      "dur": 7.52,
+      "text": "[strong Kuwaiti accent] حوالي تسعين ألف وظيفة. الشهر اللي طاف كان مية وخمسة وستين ألف، وكان مفاجأة للكل.",
+      "audio": "lines/05.mp3"
+    },
+    "06": {
+      "speaker": "rassad",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "4HLPaU8DFfhW4jRV3EyX",
+      "dur": 4.56,
+      "text": "[strong Kuwaiti accent] زين، وظايف أكثر يعني خَبَر حلو. ليش السوق يخاف منه؟",
+      "audio": "lines/06.mp3"
+    },
+    "07": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "PU18FJlx5Y47EmJafTvI",
+      "dur": 19.44,
+      "text": "[strong Kuwaiti accent] لأن بعده بأيام، البنك المركزي الأمريكي، الفيدرالي، يجتمع ويقرر الفايدة. إذا الوظايف وايد، الناس تصرف والأسعار تزيد، فالفيدرالي يرفع الفايدة أكثر… والأسهم ما تحب الفايدة العالية. وإذا الرقم ضعيف، ممكن الفيدرالي يهدّي، والأسهم ترتاح.",
+      "audio": "lines/07.mp3"
+    },
+    "08": {
+      "speaker": "rassad",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "VmxYO0m7KHbAoFauS7hV",
+      "dur": 2.24,
+      "text": "[strong Kuwaiti accent] والسوق شِنُو متوقع من الفيدرالي؟",
+      "audio": "lines/08.mp3"
+    },
+    "09": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "2QnkRSl16P6pVQJbyGA3",
+      "dur": 13.68,
+      "text": "[strong Kuwaiti accent] الفايدة الحين حوالي أربعة بالمِيّة، والسوق شبه متأكد إن الفيدرالي بيرفعها رُبْع نقطة. فالسؤال مو بيرفع ولا لا… السؤال: بيرفع مرة ثانية بيناير؟ وهذا اللي رقم الجمعة يجاوب عليه.",
+      "audio": "lines/09.mp3"
+    },
+    "10": {
+      "speaker": "rassad",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "NmYnxzAx5e5gjkqhsr7w",
+      "dur": 6.24,
+      "text": "[strong Kuwaiti accent] وإنت، قبل تقرير الجمعة: تخلّي أسهمك مثل ما هي، ولا تخفّف؟ اكتب لنا بالكومنتات.",
+      "audio": "lines/10.mp3"
+    }
+  }
+}

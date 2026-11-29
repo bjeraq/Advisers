@@ -6,15 +6,17 @@
 /* VOICE work: one creator's planning board, opened weekly, easy on the eyes
    IDEA a production wall: unused topics up top by drawer, then the pipeline in stages
    PICTURE the board itself: three drawers of topic cards, then ready / in edit / published lanes
-   COLOUR black ground, soft white ink; green = ready, orange = in edit, blue = published (the studio's own status colours)
+   COLOUR soft grey ground (never pure white or pure black), calm ink; green = ready, orange = in edit, blue = published
    TYPE IBM Plex Sans Arabic 400/500/700
    LAYOUT title + search; three drawer columns; then full-width stage lanes; phone stacks to one column */
-:root{color-scheme:dark;--bg:#000;--card:#0e1012;--line:#1f2327;--ink:#f1f3f4;--mute:#8d949c;--green:#3ddc97;--orange:#ff9f43;--blue:#4da3ff;--idle:#c9ced4}
+:root{color-scheme:light dark;--bg:light-dark(#e9ecee,#15181b);--card:light-dark(#f6f7f8,#1d2125);--line:light-dark(#d5dade,#2b3136);--ink:light-dark(#20262b,#dde2e6);--mute:light-dark(#5f6a73,#929ca5);--green:light-dark(#157a55,#55cfa0);--orange:light-dark(#b05a00,#eda35c);--blue:light-dark(#1f6bb8,#6fb0f2);--idle:light-dark(#7b858e,#aab3bb);--tint:light-dark(#e3e7ea,#262b30)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;margin:0}
 .band{padding-block:clamp(22px,3.5vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 6px;font-weight:700}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700}
 .sub{color:var(--mute);margin:0 0 20px;max-width:60ch}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .tools input{font:inherit;font-size:16px;padding:9px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);flex:1 1 240px;max-width:420px}
@@ -22,32 +24,46 @@ h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 6px;font-weight:700
 .tools button{font:inherit;font-size:15px;padding:8px 16px;min-height:44px;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:22px;cursor:pointer}
 .tools button:hover{color:var(--ink);border-color:var(--mute)}
 .tools button:focus-visible,.tools input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#000;font-weight:500}
-.stage{margin-top:clamp(30px,4vw,48px)}
-.stage>h2{font-size:24px;margin:0;display:flex;align-items:center;gap:10px}
+.tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:500}
+.stage{margin-top:clamp(30px,4vw,46px)}
+.stage>h2{font-size:23px;margin:0;display:flex;align-items:center;gap:10px}
 .stage>h2 i{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
-.stage>h2 small{font-size:15px;font-weight:400;color:var(--mute)}
+.stage>h2 small{font-size:14px;font-weight:500;color:var(--mute);background:var(--tint);border-radius:10px;padding:0 9px}
 .stage>.hint{color:var(--mute);margin:2px 0 14px;font-size:15px}
 .cols{display:grid;gap:22px}
-.col h3{font-size:16px;font-weight:500;color:var(--mute);margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.grid{display:grid;gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;border-inline-start:3px solid var(--c)}
+.col h3{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.grid{display:grid;gap:12px;align-content:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.top{display:flex;gap:10px;align-items:flex-start}
+.num{flex:none;font-size:13px;font-weight:700;color:var(--bg);background:var(--c);border-radius:8px;padding:1px 8px;margin-top:3px;white-space:nowrap}
 .card h4{font-size:17px;line-height:1.45;margin:0;font-weight:700}
-.card p{margin:4px 0 0;color:var(--mute);font-size:15px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:10px;font-size:13px}
-.meta span{color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:1px 9px}
-.meta .ep{color:var(--ink)}
-.step{margin-top:8px;font-size:14px;color:var(--c)}
-.ran .card{border-inline-start-color:var(--blue);padding:10px 14px}
-.ran h4{font-weight:500;color:var(--mute);text-decoration:line-through;text-decoration-color:var(--blue);text-decoration-thickness:2px}
-.empty{color:var(--mute);padding:6px 0;font-size:15px}
-@media(min-width:900px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}.lane{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.step{font-size:14px;font-weight:500;color:var(--c);display:flex;gap:7px;align-items:baseline}
+.step::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-1px)}
+.you{font-size:12px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:8px;padding:0 7px;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;font-size:13px;color:var(--mute)}
+.meta span{background:var(--tint);border-radius:8px;padding:1px 9px}
+.done{list-style:none;margin:0;padding:0;display:grid;gap:0 28px}
+.done li{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}
+.done b{flex:none;width:2ch;text-align:center;color:var(--blue);font-size:14px}
+.done s{color:var(--mute);text-decoration-color:var(--blue);text-decoration-thickness:2px;flex:1}
+.done em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}
+.card h4 a{color:inherit;text-decoration:none}
+.card h4 a:hover,.done a:hover s{color:var(--ink);text-decoration-line:underline}
+.card h4 a:focus-visible,.btn:focus-visible,.done a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btn{font-size:14px;font-weight:500;text-decoration:none;color:var(--bg);background:var(--ink);border:1px solid var(--ink);border-radius:10px;padding:7px 12px;min-height:38px;display:inline-flex;align-items:center}
+.btn.alt{color:var(--ink);background:transparent;border-color:var(--line)}
+.btn:hover{opacity:.85}
+.done a{flex:1;text-decoration:none}
+.empty{color:var(--mute);padding:6px 0;font-size:15px;margin:0}
+@media(min-width:900px){.cols,.lane{grid-template-columns:repeat(3,minmax(0,1fr))}.done{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:600px) and (max-width:899px){.lane{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <div dir="rtl" lang="ar">
 <header class="band" style="padding-bottom:0"><div class="wrap">
 <h1>بنك المواضيع</h1>
-<p class="sub">فوق المواضيع اللي ما استخدمتها بعد، كل خانة بروحها. وتحتها اللي جاهز للنشر، واللي بالمونتاج، واللي نزل. آخر تحديث: الأحد 29 نوفمبر 2026.</p>
+<p class="sub">فوق المواضيع اللي ما استخدمتها بعد، كل خانة بروحها. وتحتها اللي جاهز للنشر، واللي بالمونتاج، واللي نزل. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الأحد 29 نوفمبر 2026.</p>
 <div class="tools">
 <input id="q" type="search" placeholder="دوّر على موضوع أو سهم…" aria-label="بحث">
 <button data-c="all" aria-pressed="true">كل الخانات</button>
@@ -101,17 +117,25 @@ const T=[
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let cat="all";
 const board=document.getElementById("board"),q=document.getElementById("q");
-const card=(x,showCat)=>`<div class="card"><h4>${esc(x[1])}</h4>${x[2]&&x[5]!=="ran"?`<p>${esc(x[2])}</p>`:""}${x[7]&&x[5]!=="open"?`<div class="step">${esc(x[7])}</div>`:""}<div class="meta">${x[6]?`<span class="ep">الحلقة ${x[6]}</span>`:""}${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div></div>`;
+// روابط كل موضوع: جلسته (مكانه الأصلي للتعديل) والفيديو للتنزيل. الجلسة الرئيسية للأسبوع = اللي انطرح فيها الموضوع.
+const SES={"12": "session_01NUHirVuPnZ9Hb96qZ3yeQb", "13": "session_01NUHirZt71brpEddnzoyvoT", "14": "session_01NUHirXFCgm1oGTZuM1UGkZ", "15": "session_01NUHirYv6J6Jm6jcsFagTXu", "16": "session_01NUHirXVcc3imtiFSN42AHw", "17": "session_01NUHirXV6MQ2piHp7T4mwDF", "19": "session_01NUHirYn855P3H7VQ1LKWwB"};
+const VID={"17": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/d93806f8-af14-4091-9c0b-3e2c193d6f9b.mp4", "1": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/5d8f85c4-8866-418f-bd09-af079c2512d4.mp4", "2": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1249c2a3-6854-400c-9006-a9c5283d71ad.mp4", "3": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/9be5b994-2086-4ffa-8a99-7125f68e35f1.mp4", "4": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a97493cd-aaa4-40d4-b1c6-c3e7b20f1b8e.mp4", "5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/0ef8de58-ace8-4e47-8c7c-a94498f13b0f.mp4", "7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/8d494601-3f42-417a-8d7d-d6b037eb5cdc.mp4", "6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/f18d1f12-bdd8-424d-a0fc-01e3ea68d55f.mp4", "8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a0f40dd4-04bf-4719-b235-a344566437a1.mp4", "9": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ba9431bb-708a-4b7e-a445-0bdc9863a318.mp4", "10": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/e8a7c544-f271-4b31-83d0-e416504774d4.mp4", "12": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1248d441-4dca-4766-b316-ea6386353208.mp4", "11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/30a7ddac-0c97-4700-9235-a809363f84e9.mp4", "14": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/7c631c7f-2a5c-46fe-87b2-d457d76e120f.mp4", "15": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ea930eda-2e65-436d-beac-530d78160da9.mp4"};
+const PLAN={"الأسبوع 3":"session_01NUHirYosViRMwVFCXSq4Tj","الأسبوع 2":"session_01NUHirVwqdBMUEUB9nKM7Uw"};
+const U=id=>"https://claude.ai/code/"+id;
+const home=x=>SES[x[6]]?[U(SES[x[6]]),"افتح جلسة الحلقة وعدّل"]:x[5]!=="ran"&&PLAN[x[4]]?[U(PLAN[x[4]]),x[6]?"افتح السكريبت بجلسة التخطيط وعدّل":"افتح جلسة التخطيط اللي انطرح فيها"]:null;
+const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);
+const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}" target="_blank" rel="noopener">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${x[7]&&x[5]!=="open"?`<div class="step"><span>${esc(x[7])}</span>${mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}" target="_blank" rel="noopener">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}" target="_blank" rel="noopener">الفيديو (شوفه أو نزّله)</a>`:""}</div>`:""}</div>`};
 function draw(){
 const s=q.value.trim();
 const pick=st=>T.filter(x=>x[5]===st&&(cat==="all"||x[0]===cat)&&(!s||(x[1]+" "+x[2]).includes(s)));
-const open=pick("open"),keys=Object.keys(CAT).filter(k=>cat==="all"||k===cat);
-const lane=(st,name,colour,hint,cls)=>{const r=pick(st);return `<section class="stage ${cls||""}" style="--c:var(--${colour})"><h2><i></i>${name} <small>${r.length}</small></h2><p class="hint">${hint}</p>${r.length?`<div class="grid lane">${r.map(x=>card(x,true)).join("")}</div>`:`<p class="empty">ما فيه شي هني الحين.</p>`}</section>`};
+const open=pick("open"),keys=Object.keys(CAT).filter(k=>cat==="all"||k===cat),ran=pick("ran");
+const head=(name,n,hint)=>`<h2><i></i>${name} <small>${n}</small></h2><p class="hint">${hint}</p>`;
+const lane=(st,name,colour,hint)=>{const r=pick(st);return `<section class="stage" style="--c:var(--${colour})">${head(name,r.length,hint)}${r.length?`<div class="grid lane">${r.map(x=>card(x,true)).join("")}</div>`:`<p class="empty">ما فيه شي هني الحين.</p>`}</section>`};
 board.innerHTML=
-`<section class="stage" style="--c:var(--idle)"><h2><i></i>ما استخدمتها بعد <small>${open.length}</small></h2><p class="hint">اختار منها لأي أسبوع. الكويتي والخليجي ستاند باي لين تقول.</p><div class="cols">${keys.map(k=>{const r=open.filter(x=>x[0]===k);return `<div class="col"><h3>${esc(CAT[k])}</h3><div class="grid">${r.length?r.map(x=>card(x,false)).join(""):`<p class="empty">${k==="usw"?"مواضيع هالأسبوع كلها بالشغل. الخانة تتعبى كل تخطيط أسبوعي.":"ما فيه مواضيع هني الحين."}</p>`}</div></div>`}).join("")}</div></section>`
+`<section class="stage" style="--c:var(--idle)">${head("ما استخدمتها بعد",open.length,"اختار منها لأي أسبوع. الكويتي والخليجي ستاند باي لين تقول.")}<div class="cols">${keys.map(k=>{const r=open.filter(x=>x[0]===k);return `<div class="col"><h3>${esc(CAT[k])}</h3><div class="grid">${r.length?r.map(x=>card(x,false)).join(""):`<p class="empty">${k==="usw"?"مواضيع هالأسبوع كلها بالشغل. الخانة تتعبى كل تخطيط أسبوعي.":"ما فيه مواضيع هني الحين."}</p>`}</div></div>`}).join("")}</div></section>`
 +lane("ready","جاهزة للنشر","green","خالصة وتنطرك تنزلها.")
-+lane("work","بالمونتاج","orange","شغالين عليها، وتحت كل وحدة وين واقفة.")
-+lane("ran","نزلت","blue","انشطبت وباقية هني عشان ما نكررها.","ran");
++lane("work","بالمونتاج","orange","شغالين عليها. المكتوب عليها «دورك» تنطر ردك.")
++`<section class="stage" style="--c:var(--blue)">${head("نزلت",ran.length,"انشطبت وباقية هني عشان ما نكررها. اضغط على الحلقة تفتح جلستها أو فيديوها.")}${ran.length?`<ul class="done">${ran.map(x=>{const l=SES[x[6]]?U(SES[x[6]]):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}" target="_blank" rel="noopener"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}<em>${esc(CATS[x[0]])}</em></li>`}).join("")}</ul>`:`<p class="empty">ما فيه شي هني الحين.</p>`}</section>`;
 }
 document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{cat=b.dataset.c;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));
 q.addEventListener("input",draw);

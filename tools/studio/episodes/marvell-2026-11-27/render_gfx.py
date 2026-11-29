@@ -1,7 +1,7 @@
 import sys
 from PIL import Image, ImageDraw, ImageFont
 F='/home/user/Advisers/tools/studio/fonts/'
-LG='/tmp/claude-0/-home-user-Advisers/893e582d-7005-59d7-a227-42cad2289bfe/scratchpad/logos/'
+LG=(sys.argv[2] if len(sys.argv)>2 else 'logos')+'/'  # PNGs from npm @iconify-json/logos (nvidia, microsoft) + @iconify-json/fa6-brands (amazon)
 OUT=sys.argv[1]
 W,H=720,1280
 BG=(0,0,0); PANEL=(12,22,27); TEAL=(47,211,192); GOLD=(217,169,64); WHITE=(240,240,240); GREY=(150,165,180)
@@ -80,3 +80,11 @@ d.rounded_rectangle((72,760,556,860),radius=20,fill=(70,22,22))
 txt(d,(314,810),'أقل منه = ضغط على السهم',36,fill=RED)
 im.save(OUT+'/g4_q3.png')
 print('done')
+
+# fit each panel inside the IG safe band (y 198-806, right edge <= 596), Bader-approved layout scaled down
+spans={'g1_chips':(176,884),'g2_q1':(176,804),'g3_q2':(176,804),'g4_q3':(176,884)}
+for n,(y0,y1) in spans.items():
+    im=Image.open(OUT+'/'+n+'.png').convert('RGB')
+    crop=im.crop((28,y0-4,600,y1)); top,bot=198,806; s=min(1.0,(bot-top)/crop.height)
+    c2=crop.resize((int(crop.width*s),int(crop.height*s)),Image.LANCZOS)
+    out=Image.new('RGB',(720,1280),(0,0,0)); out.paste(c2,(int(314-c2.width/2),top)); out.save(OUT+'/'+n+'.png')

@@ -919,7 +919,7 @@
     },
     {
       "number": 20,
-      "status": "🟠 audio gate round 2: retakes 01B/04B/09B/09C sent — waiting Bader",
+      "status": "🟠 audio approved 29 Nov (~93 s) — image gate in progress",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -1169,6 +1169,18 @@
       "name": "ميزان — الجمل (كويتي، أربعينات)",
       "voice_id": "eAiJZP0UobVgg9DJ03rc",
       "note": "الجمل — صوت مصمم (عينة I، جولة «الأربعينات وفيه حكمة»). اختاره بدر 2026-11-29 بجلسة أرامكو بعد ما رفض أصوات الخمسينات كلها. أول ظهور: حلقة أرامكو (ستاند باي)."
+    },
+    "whales": {
+      "name": "Ian",
+      "voice_id": "472a562a-4c33-5114-8210-d6ffa1e4e2c5",
+      "engine": "elevenlabs_v4 via Higgsfield (voice_type preset)",
+      "note": "الجربوع — بدر اعتمده 29 نوفمبر (حلقة 20)، نفس صوته بالحلقة 12. وسم [strong Kuwaiti accent]، stability افتراضي"
+    },
+    "congress": {
+      "name": "Raina",
+      "voice_id": "1c3a4775-9afb-52c1-a2bf-b6543231a9a1",
+      "engine": "elevenlabs_v4 via Higgsfield (voice_type preset)",
+      "note": "الهدهد — بدر اعتمدها 29 نوفمبر (حلقة 20)، نفس صوتها بالحلقة 15. وسم [strong Kuwaiti accent]، stability افتراضي"
     }
   }
 }

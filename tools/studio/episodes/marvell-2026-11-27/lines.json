@@ -150,18 +150,22 @@
       "note": "Bader 29 Nov: word swap تطالع -> تتابع (screen text follows if picked)"
     }
   },
-  "picks_so_far": {
-    "01": "01B pending",
-    "02": "02",
-    "03": "03_short",
-    "04": "04B pending",
-    "05": "05",
-    "06": "06",
-    "07": "07",
-    "08": "08_short",
-    "09": "09B or 09C pending",
-    "10": "10 (drop? asked)",
-    "11": "11",
-    "logos_line03": "Nvidia, Marvell, Amazon, Microsoft logos on screen with each name (Bader 29 Nov)"
+  "approved": {
+    "date": "2026-11-29",
+    "picks": {
+      "01": "01B",
+      "02": "02",
+      "03": "03_short",
+      "04": "04B",
+      "05": "05",
+      "06": "06",
+      "07": "07",
+      "08": "08_short",
+      "09": "09B",
+      "10": "10",
+      "11": "11"
+    },
+    "total_s": 92.8,
+    "note": "Bader 29 Nov: 09B over 09C, keep line 10 (~93 s)"
   }
 }

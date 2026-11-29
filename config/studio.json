@@ -947,6 +947,21 @@
       "ready": false
     },
     {
+      "number": 23,
+      "title": "أسهم الذاكرة صعدت بقوة يوم الجمعة: ارتداد ولا فخ؟",
+      "ticker": "MU, SNDK",
+      "session_date": "2026-11-29",
+      "data_date": "2026-11-27",
+      "publish_target": "2026-12-03",
+      "script": "plans/2026-12-W49/scripts.md (section 23)",
+      "dossier": "plans/2026-12-W49/23-memory-stocks/dossier.md",
+      "cast": "السلحفاة الشايب (RAED، شفاه، +3 إلى +5 dB) • الفلامنغو (صوت فوق الحركة، الصوت ينعتمد ببوابة الأصوات)",
+      "format": "بالسيارة على شارع الخليج بالليل",
+      "notes": "MU وSNDK متوافقين (universe_us.csv 2026-11-06). أسعار سانديسك بعد تجزئة 8 إلى 1. «تجربة» كيوكسيا–إنفيديا مو «صفقة». لا «طارت». قبل التسجيل نحدّث الأسعار ونسب الشهر. ميزانية ~180 كريدت.",
+      "status": "🟠 script waiting for Bader (hook + notes) — no credits spent",
+      "ready": false
+    },
+    {
       "number": 24,
       "title": "إنفيديا: الرئيس طلع ورجع… والأسئلة باقية. شنو تغيّر؟",
       "ticker": "NVDA",

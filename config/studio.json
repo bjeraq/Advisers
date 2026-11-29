@@ -932,8 +932,9 @@
       "format": "نشرة أخبار — الصقر مذيع والغزالة ضيفة بالاستوديو",
       "notes": "بدون سعر سهم: حبة «معلومة عامة مو توصية» بس، بدون شارة شرعية ولا شريط أسعار. سطر 7 رسمة تاخذ الشاشة كلها (still_vo). ما نربط بالمركزي الكويتي (بسبتمبر ثبّت على 3.50% والفيدرالي رفع)، وما نقول سبب رفع الفايدة. يوم التسجيل: تأكد من التوقعات (90 ألف) ونسبة FedWatch. هدف الكلفة ~180 كريدت.",
       "session": "https://claude.ai/code/session_01NUHirZkDzfdrHj5aDMvHiL",
-      "status": "🟠 script shown to Bader 29 Nov — waiting hook pick + notes (no credits spent)",
-      "ready": false
+      "status": "🟠 Bader picked hook A, script approved with edits to lines 7 and 9 — confirming line 9 wording, then audio gate (no credits spent)",
+      "ready": false,
+      "hook": "A"
     },
     {
       "number": 22,

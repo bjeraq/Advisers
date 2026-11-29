@@ -116,8 +116,37 @@
       "voice": "Fraser",
       "job": "21816c84-eff4-41f3-b78a-bbe6061c68f2",
       "audio": "lines/07D.mp3"
+    },
+    "05E": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Abu Saqr KylrHp6ZWnFm3rme6tlU",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "en44XQVWjZrUhHXo62qj",
+      "audio": "lines/05E.mp3"
+    },
+    "07E": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Abu Saqr KylrHp6ZWnFm3rme6tlU",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "KGzaddzwEGHgmPvk19wV",
+      "audio": "lines/07E.mp3"
+    },
+    "05F": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "oGs1dzcoJ10PyI7XwYhL",
+      "audio": "lines/05F.mp3"
+    },
+    "07F": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "CV28AT4M3tR5jMm0wb46",
+      "audio": "lines/07F.mp3"
     }
   },
   "_review_1": "Bader 29 Nov: 05 sounded Iraqi not Kuwaiti; 07 say «إي» (like the letter E) not «إيه», and «مبجّر» with ج (Kuwaiti ك->ج); 07 had several mispronounced words. Retakes A (default) / B (stability 0.6), same words; 05 also «ثنين» instead of «اثنين». Other lines approved.",
-  "_review_2": "Bader 29 Nov: 05A preferred over 05B; 07A good for مبجّر; 18 still said with ط in 05A and 07A. Retakes: C = spelling ثَمَنْتَعَش (05 on 05A settings, 07 on 07A settings); D = word swap per tts_word_swap (05: «وبعد تسع سنين ثانية», 07: «تحتاجين ضعف المدة»), screen keeps 18. 07D says «إي» twice at the start (whisper word timestamps 0.0/0.9 s)."
+  "_review_2": "Bader 29 Nov: 05A preferred over 05B; 07A good for مبجّر; 18 still said with ط in 05A and 07A. Retakes: C = spelling ثَمَنْتَعَش (05 on 05A settings, 07 on 07A settings); D = word swap per tts_word_swap (05: «وبعد تسع سنين ثانية», 07: «تحتاجين ضعف المدة»), screen keeps 18. 07D says «إي» twice at the start (whisper word timestamps 0.0/0.9 s).",
+  "_review_3": "Bader 29 Nov: C/D same errors. Also 8 (ثمانية), ألف and بالمية said wrong - wants Gulf/Kuwaiti pronunciation. Fraser keeps the same accent errors, so per voice_kuwaiti_check tested camel lines 05/07 on native Kuwaiti ElevenLabs voices (direct eleven_v4, flow kDJKb8Mhtj2JXK0NxPco): E = Abu Saqr KylrHp6ZWnFm3rme6tlU, F = Jassim Almathkour lB6K69u17Gb2FSiT9pVV. Both are already used by other characters (dhub, fox) - Bader to choose. Searched repo + git history for an earlier correct «مبكّر»: not found."
 }

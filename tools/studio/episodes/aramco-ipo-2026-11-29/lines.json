@@ -64,7 +64,8 @@
       "generation": "eQuzT2fLmoAIb74hXVtm",
       "dur": 5.41,
       "text": "[strong Kuwaiti accent] يعني الألف صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!",
-      "audio": "lines/07.mp3"
+      "audio": "lines/07.mp3",
+      "bader": "29 Nov: «الألف» انقالت بطريقة عراقية، نبيها خليجية"
     },
     "08": {
       "speaker": "saboor",
@@ -83,6 +84,26 @@
       "dur": 6.61,
       "text": "[strong Kuwaiti accent] يا اللي عندك سهم أرامكو: تشوف السعر بس، ولا تحسب التوزيعات بعد؟ اكْتِب لنا بالكومنتات.",
       "audio": "lines/09.mp3"
+    },
+    "07B": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "soesO9PGQj5XmR9cwnFB",
+      "dur": 5.44,
+      "text": "[strong Kuwaiti accent] يعني الأَلْف صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!",
+      "audio": "lines/07B.mp3",
+      "fix": "تشكيل: الأَلْف (فتحة على الهمزة وسكون على اللام)"
+    },
+    "07C": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "6FNBYfyRDS34pioNvW1W",
+      "dur": 5.6,
+      "text": "[strong Kuwaiti accent] يعني الألف ريال صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!",
+      "audio": "lines/07C.mp3",
+      "fix": "كلمة: «الألف ريال» بدل «الألف»"
     }
   }
 }

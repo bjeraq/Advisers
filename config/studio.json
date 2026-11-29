@@ -949,7 +949,7 @@
       "format": "نشرة أخبار — الصقر مذيع والغزالة ضيفة بالاستوديو",
       "notes": "بدون سعر سهم: حبة «معلومة عامة مو توصية» بس، بدون شارة شرعية ولا شريط أسعار. سطر 7 رسمة تاخذ الشاشة كلها (still_vo). ما نربط بالمركزي الكويتي (بسبتمبر ثبّت على 3.50% والفيدرالي رفع)، وما نقول سبب رفع الفايدة. يوم التسجيل: تأكد من التوقعات (90 ألف) ونسبة FedWatch. هدف الكلفة ~180 كريدت.",
       "session": "https://claude.ai/code/session_01NUHirZkDzfdrHj5aDMvHiL",
-      "status": "🔵 published (Bader marked blue 29 Nov; scheduled on Metricool Tue 1 Dec 2026: reel 18:00, carousel 21:00 Kuwait)",
+      "status": "🔵 published (Bader marked blue 29 Nov; scheduled on Metricool Tue 1 Dec 2026: reel 18:00, carousel 20:00 Kuwait)",
       "ready": true,
       "hook": "A",
       "lines": "tools/studio/episodes/jobs-report-2026-11-29/lines.json",
@@ -969,8 +969,9 @@
           "at": "2026-12-01T18:00+03:00"
         },
         "carousel": {
-          "id": 446780046,
-          "at": "2026-12-01T21:00+03:00"
+          "id": 446782745,
+          "uuid": "-8711360262395442965",
+          "at": "2026-12-01T20:00+03:00"
         }
       }
     },

@@ -410,6 +410,19 @@
     "disc": {
       "kind": "disclaimer",
       "text": "معلومة عامة لا توصية • أسعار 27 نوفمبر 2026 وتتغير يومياً"
+    },
+    "silver_t": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.165,
+      "lines": [
+        [
+          "الفضة",
+          34,
+          "bold",
+          "white"
+        ]
+      ]
     }
   },
   "scenes": [
@@ -532,7 +545,12 @@
           "name": "deficit",
           "cue": "الطلب"
         }
-      ]
+      ],
+      "card": {
+        "name": "silver_t",
+        "at": 0.0,
+        "fade": 0.2
+      }
     },
     {
       "id": "q4",
@@ -597,8 +615,8 @@
       "type": "lipsync",
       "line": "cta",
       "video": {
-        "draft": "src/e19/s12.mp4",
-        "final": "src/e19/s12.mp4"
+        "draft": "src/e19/s12b.mp4",
+        "final": "src/e19/s12b.mp4"
       },
       "card": {
         "name": "cta",
@@ -655,6 +673,16 @@
       "i10": "a2ee9033-9f22-4a37-bb36-28302944ffc7"
     },
     "draft720": "121.8 s, verify min similarity 0.80 (ways: whisper), all scenes ✅",
-    "credits_estimate": "~180 (audio ~30, images ~10, video ~140)"
+    "credits_estimate": "~180 (audio ~30, images ~10, video ~140)",
+    "v2": {
+      "note": "Bader notes 29 Nov: 'الفضة' title over the arrows insert; line 03 retake صَعِدَتْ (q1 clip reused, align1 F 0.89); closing redone: horse alone facing camera (old two-shot: the owl moved its beak to the horse's voice)",
+      "intone_cta2": {
+        "job": "b7cc1ea1-442d-4c93-a3e9-30bf89569696",
+        "character": "still 91165cf9 (crop 8c4985db refused: face check)",
+        "location": "still 91165cf9"
+      },
+      "refused": "a46b76f6 (refunded)",
+      "draft720": "122.0 s"
+    }
   }
 }

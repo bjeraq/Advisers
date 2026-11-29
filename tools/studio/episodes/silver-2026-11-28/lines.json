@@ -37,11 +37,11 @@
       "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
       "engine": "elevenlabs direct eleven_v4",
       "flow": "wkheisMQxYgIPy0uz0Eb",
-      "generation": "kDmNwVRKZ8Qq2Sip5Ilg",
-      "dur": 3.24,
+      "generation": "F8qTHU0S9Ph0ihJFoFP9",
+      "dur": 3.4,
       "audio": "lines/03.mp3",
-      "take": 2,
-      "note": "Bader 29 Nov: صعدَت (fatha on dal) in TTS text"
+      "take": 3,
+      "note": "Bader 29 Nov (2nd): صَعِدَتْ (ص fatha, ع kasra, د fatha, ت sukun) in TTS text"
     },
     "04": {
       "speaker": "fanni",

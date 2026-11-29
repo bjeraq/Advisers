@@ -897,6 +897,23 @@
       "notes": "الهوك ج. بدر 27 نوفمبر: القنفذ بدل الثعلب (الثعلب خبير)، سطر 4 مثال شخصين، سطر 9 نسبة مو مبلغ، قليلة بقاف عادية (04G)، يَعطي (07C)، التشكيل للصوت بس (rules.no_diacritics_on_screen). لوحة الصور: صورة 5 تابلت فيه رسم بدل الإشارة على المدينة. بدر 28 نوفمبر: منقار الهدهد سيء بالمسودة الأولى (مقاطع معادة) → أعدنا كل سطورها بصوتها كمرجع (192 كريدت)، ورسمة المدراء 9 أحمر/1 أخضر بسطر 4. اعتمدها بدر بس قال الرسمات الكبيرة بالمستقبل تاخذ الشاشة كلها (rules.infographic_fullscreen). الكلفة ~390 كريدت (وافق على الزيادة).",
       "status": "🟢 carousel done — finished",
       "ready": true
+    },
+    {
+      "number": 22,
+      "title": "سيلزفورس نازلة 25% هالسنة… نتايج الأربعاء تقلب الصورة؟",
+      "ticker": "CRM (NYSE) — compliant, universe_us.csv asof 2026-11-06",
+      "session": "https://claude.ai/code/session_01NUHirZuPAUewaMWmPsdFQe",
+      "session_date": "2026-11-29",
+      "data_date": "2026-11-27",
+      "publish_by": "2026-12-02 morning (before CRM earnings after US close = 01:00 Kuwait Thu 3 Dec)",
+      "script": "plans/2026-12-W49/scripts.md (section 22)",
+      "dossier": "plans/2026-12-W49/22-salesforce-earnings/dossier.md",
+      "format": "مقهى بين صديقين",
+      "cast": "القنفذ (voices_elevenlabs.mazloum، شفاه) • الجمل (ما له صوت بإلفن لابز — يتقرر ببوابة الأصوات)",
+      "cost_target": "~190",
+      "notes": "29 نوفمبر: السكريبت انعرض على بدر بالشات وينطر اختيار الهوك والملاحظات. سطر 7 «إيه» → «نعم» (rules.kuwaiti_spelling_tts). لا كريدت قبل الموافقة.",
+      "status": "🟠 script sent — waiting Bader hook + notes",
+      "ready": false
     }
   ],
   "cast_retired": {

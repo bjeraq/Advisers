@@ -166,7 +166,7 @@
     },
     {
       "id": "cta",
-      "type": "lipsync",
+      "type": "vo_clip",
       "line": "l09",
       "video": {
         "draft": "src/ar/g09.mp4",
@@ -176,7 +176,10 @@
         "name": "cta",
         "at": "cue",
         "cue": "اكتب"
-      }
+      },
+      "duration": 6.9,
+      "delay": 0.1,
+      "captions_until_cue": "اكتب"
     }
   ],
   "generation": {
@@ -205,7 +208,8 @@
     "intone_gazelle_09": {
       "job": "56dffe67-1bb7-410c-b99c-02b48dde7130",
       "resolution": "480p",
-      "superseded_kuwait_job": "f00c260c-e30b-4331-8715-84e6417be5c4"
+      "superseded_kuwait_job": "f00c260c-e30b-4331-8715-84e6417be5c4",
+      "note": "came out 16:9 landscape (854x480) with her small in frame -> not used"
     },
     "exterior": {
       "jobs": [
@@ -224,6 +228,17 @@
       "model": "seedance_2_5 omni 480p 5s, start=camel frame, audio_ref=01",
       "cost": 15,
       "why": "intone refused the camel face 4 times (refunded)"
-    }
+    },
+    "seedance_gazelle_09": {
+      "job": "f5c13dd0-9003-4d79-8e96-895dc1b99c60",
+      "model": "seedance_2_5 omni 480p 7s, start=gazelle Riyadh frame, audio_ref=09"
+    },
+    "draft720_v1": {
+      "media_id": "fcbb52be-fd66-4832-96f7-89f7bc524515",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/fcbb52be-fd66-4832-96f7-89f7bc524515.mp4",
+      "duration_s": 64.2,
+      "verify_min": 0.72
+    },
+    "credits": "~150 Higgsfield (images ~13 x ~1-8, seedance 15+15, grok 6x4, intone gazelle Kuwait 21 + Riyadh 30 not used; refused intone jobs refunded)"
   }
 }

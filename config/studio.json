@@ -1049,6 +1049,29 @@
       "carousel": "tools/studio/episodes/silver-2026-11-28/carousel.json",
       "cover": "tools/studio/episodes/silver-2026-11-28/cover/cover_reel.png",
       "notes": "Hook C. Owl Caspian (seedance synced 01/11 + VO over whiteboard inserts), horse ElevenLabs Mohamed (intone). v2: الفضة on arrows, صَعِدَتْ, closing horse faces camera. Credits ~215."
+    },
+    {
+      "number": null,
+      "status": "🟢 ready — Bader approved draft v2 + carousel 29 Nov (number assigned when it airs)",
+      "ready": true,
+      "slug": "aramco-ipo-2026-11-29",
+      "title": "أرامكو: أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟",
+      "ticker": "2222 Tadawul (Saudi — no sharia badge)",
+      "session_date": "2026-11-29",
+      "data_date": "2026-11-29",
+      "format": "بالسيارة بشوارع الرياض بالليل",
+      "cast": [
+        "saboor",
+        "macro"
+      ],
+      "episode_file": "tools/studio/episodes/aramco-ipo-2026-11-29/episode.json",
+      "script": "plans/gulf-standby/aramco-ipo/script.md",
+      "dossier": "plans/gulf-standby/aramco-ipo/dossier.md",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1f23302c-b2c0-4ce2-a335-cad7239f181f.mp4",
+      "carousel": "tools/studio/episodes/aramco-ipo-2026-11-29/aramco_carousel.zip",
+      "cover": "tools/studio/episodes/aramco-ipo-2026-11-29/cover/cover_reel.png",
+      "publish_suggestion": "Sunday 6 Dec 2026 ~8:30pm Kuwait (not right after ep23 car format; first Saudi trading day of the week). Re-check Aramco price from two sources on the day.",
+      "credits": "~200 Higgsfield"
     }
   ],
   "cast_retired": {

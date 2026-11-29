@@ -114,6 +114,17 @@
       "audio": "lines/09B.mp3",
       "take": 2,
       "note": "Bader 29 Nov: رقم الجمعة -> تقرير يوم الجمعة"
+    },
+    "03C": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "NVhuM9PNptXglTdQwHxR",
+      "dur": 10.0,
+      "text": "[strong Kuwaiti accent] كل شهر، أمريكا تحسب كم وظيفة يديدة انفتحت. رقم كبير يعني الاقتصاد ماشي، ورقم صغير يعني الشركات قاعدة تبطّئ بالتوظيف.",
+      "audio": "lines/03C.mp3",
+      "take": 3,
+      "note": "Bader 29 Nov: تبطّي -> تبطّئ (hamza at end); 09B accepted implicitly"
     }
   }
 }

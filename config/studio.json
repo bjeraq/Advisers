@@ -1009,12 +1009,28 @@
       "number": 19,
       "title": "الفضة: طاحت 60%… فرصة ولا فخ؟",
       "slug": "silver-2026-11-28",
-      "status": "🟠 in production — draft 720 waiting for Bader",
+      "status": "🔵 published (Bader asked for blue 29 Nov 2026; scheduled on Metricool)",
       "episode_file": "tools/studio/episodes/silver-2026-11-28/episode.json",
       "script": "plans/2026-11-W48/scripts.md#19",
       "cast": "البوم (Caspian، seedance متزامن + صوت فوق السبورة) • الحصان (ElevenLabs Mohamed، شفاه intone)",
       "format": "فصل وسبورة",
-      "data_date": "2026-11-27"
+      "data_date": "2026-11-27",
+      "ready": true,
+      "published": true,
+      "approved": "2026-11-29",
+      "published_at": "2026-12-03 (Metricool: Instagram reel 18:00, carousel 21:00 Kuwait)",
+      "metricool": {
+        "reel_post_id": 446775471,
+        "carousel_post_id": 446775748,
+        "brand": 8280226
+      },
+      "video_media_id": "b09b6d7c-296c-4538-98e1-9fdce3e47269",
+      "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/b09b6d7c-296c-4538-98e1-9fdce3e47269.mp4",
+      "resolution": "720x1280 (intone + seedance 480p assembled at 720)",
+      "duration_s": 122.0,
+      "carousel": "tools/studio/episodes/silver-2026-11-28/carousel.json",
+      "cover": "tools/studio/episodes/silver-2026-11-28/cover/cover_reel.png",
+      "notes": "Hook C. Owl Caspian (seedance synced 01/11 + VO over whiteboard inserts), horse ElevenLabs Mohamed (intone). v2: الفضة on arrows, صَعِدَتْ, closing horse faces camera. Credits ~215."
     }
   ],
   "cast_retired": {

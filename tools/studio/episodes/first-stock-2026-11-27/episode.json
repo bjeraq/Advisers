@@ -20,15 +20,22 @@
   "s1": {
    "speaker": "macro",
    "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
-   "audio": "src/fs/ep/02.mp3",
-   "text": "سهلة! الخطوة الأولى: رقم المستثمر. تطلعه من الشركة الكويتية للمقاصة، تروح لهم بالبطاقة المدنية، أو من موقعهم أونلاين.",
+   "audio": "src/fs/ep/02D.mp3",
+   "text": "سهلة! أول شي: رقم المستثمر. تاخذه من الشركة الكويتية للمقاصة، تروح لهم بالبطاقة المدنية، أو من موقعهم أونلاين.",
    "gain_db": 0
   },
-  "s2": {
+  "s2a": {
    "speaker": "macro",
    "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
-   "audio": "src/fs/ep/03.mp3",
-   "text": "الثانية: تفتح حساب عند شركة وساطة مرخصة، وتربطه بحسابك بالبنك. وتقدر تدوّر عليهم بالإنترنت، وفيه شركات تفتح لك الحساب من التطبيق بهويتي.",
+   "audio": "src/fs/ep/03a.mp3",
+   "text": "الثانية: تفتح حساب عند شركة وساطة مرخصة، وتربطه بحسابك بالبنك.",
+   "gain_db": 0
+  },
+  "s2b": {
+   "speaker": "macro",
+   "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
+   "audio": "src/fs/ep/03b.mp3",
+   "text": "وتقدر تدوّر عليهم بالإنترنت، وفيه شركات تفتح لك الحساب من التطبيق بهويتي.",
    "gain_db": 0
   },
   "next": {
@@ -310,7 +317,7 @@
     "draft": "src/fs/walk_b.mp4",
     "final": "src/fs/walk_b.mp4"
    },
-   "duration": 11.3,
+   "duration": 9.95,
    "delay": 0.2,
    "card": {
     "name": "s1",
@@ -319,17 +326,35 @@
    }
   },
   {
-   "id": "s2",
-   "type": "still_vo",
-   "line": "s2",
-   "image": "src/fs/s5.png",
-   "duration": 13.0,
-   "delay": 0.2,
+   "id": "s2a",
+   "type": "vo_clip",
+   "line": "s2a",
+   "video": {
+    "draft": "src/fs/walk_d.mp4",
+    "final": "src/fs/walk_d.mp4"
+   },
+   "duration": 6.1,
+   "delay": 0.1,
    "card": {
     "name": "s2",
     "at": "cue",
     "cue": "تفتح"
    }
+  },
+  {
+   "id": "s2b",
+   "type": "still_vo",
+   "line": "s2b",
+   "image": "src/fs/s5.png",
+   "duration": 6.7,
+   "delay": 0.1,
+   "extra_cards": [
+    {
+     "name": "s2",
+     "at": 0.0,
+     "fade": 0.01
+    }
+   ]
   },
   {
    "id": "next",
@@ -344,16 +369,14 @@
   },
   {
    "id": "s3",
-   "type": "still_vo",
+   "type": "vo_clip",
    "line": "s3",
-   "image": "src/fs/s5.png",
+   "video": {
+    "draft": "src/fs/three.mp4",
+    "final": "src/fs/three.mp4"
+   },
    "duration": 3.6,
-   "delay": 0.05,
-   "card": {
-    "name": "s34",
-    "at": 0.0,
-    "fade": 0.2
-   }
+   "delay": 0.05
   },
   {
    "id": "s4",
@@ -525,6 +548,14 @@
    "gz5b": "8709ead6-6166-454a-9c88-89e95baf8205 (retry, still two fingers for three - unused)",
    "fix": "line 05D split at 3.5s: s3 'الثالثة…الوسيط' over phone insert (still5), s4 from gz5 4.45s+ (four fingers) retimed"
   },
-  "draft720_media_v3": "9b8a7f84-f9fc-4943-9b65-0bd9677065dc"
+  "draft720_media_v3": "9b8a7f84-f9fc-4943-9b65-0bd9677065dc",
+  "v4": {
+   "line02": "02D cd17748d (أول شي + تاخذه; 02B/02C/02E still said تطلعها)",
+   "three_img": "67675093 (gpt edit of gz5 frame, three fingers)",
+   "three_vid": "e7a92f59 seedance 5s start=three_img audio=05Da",
+   "cta_cam": "247c2bd4 intone close-up still4 e19b0fe1 facing camera",
+   "s2_split": "03 split at 5.9s: s2a over walk_d, s2b over phone"
+  },
+  "draft720_media_v4": "7c631c7f-2a5c-46fe-87b2-d457d76e120f"
  }
 }

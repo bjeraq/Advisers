@@ -2,10 +2,14 @@
   "_comment": "Episode 19 silver - audio gate takes. Owl=Caspian (Higgsfield elevenlabs_v4), Horse=ElevenLabs Mohamed (latest horse voice, ep14 27 Nov). Script approved by Bader 28 Nov (hook C, SLV/SIVR names kept on screen only). Whisper medium matches with a Kuwaiti initial prompt; Bader's ear decides.",
   "data_date": "2026-11-27",
   "keyframe": {
-    "job": "98273457-224c-4007-8037-1798b1352736",
+    "job": "f3d71902-57a0-4278-8237-b1f8904215f0",
     "model": "gpt_image_2_6 low",
     "file": "keyframe_classroom.png",
-    "alt": "50d67df3-0943-443c-96d5-1cabe863d256"
+    "note": "Bader 29 Nov: horse faces the board, camera shows both faces",
+    "rejected": [
+      "98273457-224c-4007-8037-1798b1352736",
+      "50d67df3-0943-443c-96d5-1cabe863d256"
+    ]
   },
   "lines": {
     "01": {
@@ -20,18 +24,22 @@
       "speaker": "fanni",
       "voice": "Caspian",
       "engine": "elevenlabs_v4 via Higgsfield",
-      "job": "ff001cfe-2b5c-4649-a1f5-b7f47519a568",
-      "dur": 15.07,
-      "audio": "lines/02.mp3"
+      "job": "51608759-5369-49c8-8b5b-74d0896100f3",
+      "dur": 15.57,
+      "audio": "lines/02.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: 'مو بس زينة' -> 'مو بس مجوهرات'"
     },
     "03": {
       "speaker": "haris",
       "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
       "engine": "elevenlabs direct eleven_v4",
       "flow": "wkheisMQxYgIPy0uz0Eb",
-      "generation": "l6VzJrZJ4Wg5saa9xrki",
-      "dur": 3.32,
-      "audio": "lines/03.mp3"
+      "generation": "kDmNwVRKZ8Qq2Sip5Ilg",
+      "dur": 3.24,
+      "audio": "lines/03.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: صعدَت (fatha on dal) in TTS text"
     },
     "04": {
       "speaker": "fanni",
@@ -54,10 +62,11 @@
       "speaker": "fanni",
       "voice": "Caspian",
       "engine": "elevenlabs_v4 via Higgsfield",
-      "job": "cb1846bb-9dcd-4c18-a84f-5be2d88e43c1",
-      "dur": 14.37,
+      "job": "2ffbb602-225d-43fa-92b2-e1d2541d0fae",
+      "dur": 14.99,
       "audio": "lines/06.mp3",
-      "note": "take 1 trimmed 0.52s: TTS said the first word twice (retake 7bb6129b did the same)"
+      "take": 2,
+      "note": "Bader 29 Nov: نعم instead of إيه"
     },
     "07": {
       "speaker": "haris",
@@ -72,9 +81,11 @@
       "speaker": "fanni",
       "voice": "Caspian",
       "engine": "elevenlabs_v4 via Higgsfield",
-      "job": "d3a22ba4-3f60-417c-b2b4-cfd6f327b0c0",
-      "dur": 17.01,
-      "audio": "lines/08.mp3"
+      "job": "0f0147b2-5719-4c2e-93f7-6a5e611e547b",
+      "dur": 17.24,
+      "audio": "lines/08.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: وأيضاً instead of برضو"
     },
     "09": {
       "speaker": "haris",
@@ -89,9 +100,11 @@
       "speaker": "fanni",
       "voice": "Caspian",
       "engine": "elevenlabs_v4 via Higgsfield",
-      "job": "9351a7ff-560a-459f-83e7-2d10aaa9f845",
-      "dur": 18.44,
-      "audio": "lines/10.mp3"
+      "job": "d6db97e5-cd0c-4025-95c1-31deeed98cb3",
+      "dur": 19.07,
+      "audio": "lines/10.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: سبايِك (kasra on ya) in TTS text"
     },
     "11": {
       "speaker": "fanni",
@@ -106,9 +119,11 @@
       "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
       "engine": "elevenlabs direct eleven_v4",
       "flow": "wkheisMQxYgIPy0uz0Eb",
-      "generation": "h76zb5kLEQ34u8YNKWNn",
-      "dur": 6.03,
-      "audio": "lines/12.mp3"
+      "generation": "XD7ID7SLn39LIhKa8sxZ",
+      "dur": 6.27,
+      "audio": "lines/12.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: نِزِلَت in TTS text"
     }
   }
 }

@@ -897,6 +897,17 @@
       "notes": "الهوك ج. بدر 27 نوفمبر: القنفذ بدل الثعلب (الثعلب خبير)، سطر 4 مثال شخصين، سطر 9 نسبة مو مبلغ، قليلة بقاف عادية (04G)، يَعطي (07C)، التشكيل للصوت بس (rules.no_diacritics_on_screen). لوحة الصور: صورة 5 تابلت فيه رسم بدل الإشارة على المدينة. بدر 28 نوفمبر: منقار الهدهد سيء بالمسودة الأولى (مقاطع معادة) → أعدنا كل سطورها بصوتها كمرجع (192 كريدت)، ورسمة المدراء 9 أحمر/1 أخضر بسطر 4. اعتمدها بدر بس قال الرسمات الكبيرة بالمستقبل تاخذ الشاشة كلها (rules.infographic_fullscreen). الكلفة ~390 كريدت (وافق على الزيادة).",
       "status": "🟢 carousel done — finished",
       "ready": true
+    },
+    {
+      "number": 24,
+      "title": "إنفيديا: الرئيس طلع ورجع… والأسئلة باقية. شنو تغيّر؟",
+      "ticker": "NVDA",
+      "session_date": "2026-11-29",
+      "data_date": "2026-11-27",
+      "publish_date": "2026-12-05",
+      "script": "plans/2026-12-W49/scripts.md (section 24)",
+      "dossier": "plans/2026-12-W49/24-nvidia-after-probe/dossier.md",
+      "status": "🟠 script sent 29 Nov — waiting Bader hook choice + notes (no credits spent)"
     }
   ],
   "cast_retired": {

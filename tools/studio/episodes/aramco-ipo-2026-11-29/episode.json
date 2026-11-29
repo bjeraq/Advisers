@@ -1,0 +1,210 @@
+{
+  "_comment": "Aramco IPO (gulf standby topic, number assigned when it airs). Script v2: hook B, graphics-led, 2 intone scenes. Audio approved 29 Nov (07C).",
+  "slug": "aramco-ipo-2026-11-29",
+  "number": null,
+  "title": "أرامكو: أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟",
+  "data_date": "2026-11-29",
+  "fonts": "fonts",
+  "lines": {
+    "l01": {
+      "audio": "src/ar/01.mp3",
+      "text": "أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟"
+    },
+    "l02": {
+      "audio": "src/ar/02.mp3",
+      "text": "أرامكو؟ اكتتبوا باثنين وثلاثين ريال، والحين السهم ستة وعشرين. يعني خسروا؟"
+    },
+    "l03": {
+      "audio": "src/ar/03.mp3",
+      "text": "على الشاشة نعم، السعر نازل. بس هذي مو القصة كلها."
+    },
+    "l04": {
+      "audio": "src/ar/04.mp3",
+      "text": "أرامكو عطت مساهمينها أسهم مجانية مرتين. كل عشر أسهم، سهم هدية. فاللي كان عنده مية سهم… صار عنده مية وواحد وعشرين."
+    },
+    "l05": {
+      "audio": "src/ar/05.mp3",
+      "text": "يعني صار عنده أسهم أكثر، كل سهم بسعر أقل. والمجموع؟ الألف ريال للحين ألف ريال."
+    },
+    "l06": {
+      "audio": "src/ar/06.mp3",
+      "text": "وفوقها، كل ثلاث شهور أرامكو توزع أرباح. سبع سنين… وصله فلوس نقد حوالي ثلاثمية وستين ريال."
+    },
+    "l07": {
+      "audio": "src/ar/07C.mp3",
+      "text": "يعني الألف ريال صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!"
+    },
+    "l08": {
+      "audio": "src/ar/08.mp3",
+      "text": "بالضبط. بس انتبهي: التوزيعات مو ثابتة. بألفين وخمسة وعشرين نزلت حوالي الثلث. تنحسب… بس ما تنضمن."
+    },
+    "l09": {
+      "audio": "src/ar/09.mp3",
+      "text": "يا اللي عندك سهم أرامكو: تشوف السعر بس، ولا تحسب التوزيعات بعد؟ اكتب لنا بالكومنتات."
+    }
+  },
+  "graphics": {},
+  "cards": {
+    "hook": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.7,
+      "lines": [
+        [
+          "أرامكو ⁦2019⁩",
+          36,
+          "bold",
+          "white"
+        ],
+        [
+          "ألف ريال… كم صارت؟",
+          30,
+          "bold",
+          "light_teal"
+        ]
+      ]
+    },
+    "cta": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.7,
+      "lines": [
+        [
+          "عندك أرامكو؟",
+          28,
+          "med",
+          "light_teal"
+        ],
+        [
+          "تحسب التوزيعات ولا السعر بس؟",
+          30,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "disc": {
+      "kind": "disclaimer",
+      "text": "معلومة عامة لا توصية • سعر أرامكو ⁦29⁩ نوفمبر ⁦2026⁩ ويتغير"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "lipsync",
+      "line": "l01",
+      "video": {
+        "draft": "src/ar/c01.mp4",
+        "final": "src/ar/c01.mp4"
+      },
+      "card": {
+        "name": "hook",
+        "at": 0.0,
+        "fade": 0.15
+      }
+    },
+    {
+      "id": "ext",
+      "type": "vo_clip",
+      "line": "l02",
+      "video": {
+        "draft": "src/ar/ext.mp4",
+        "final": "src/ar/ext.mp4"
+      },
+      "duration": 6.5,
+      "delay": 0.1
+    },
+    {
+      "id": "price",
+      "type": "still_vo",
+      "line": "l03",
+      "image": "src/ar/board_03.png",
+      "duration": 4.8,
+      "delay": 0.2
+    },
+    {
+      "id": "bonus",
+      "type": "still_vo",
+      "line": "l04",
+      "image": "src/ar/board_04.png",
+      "duration": 10.2,
+      "delay": 0.2
+    },
+    {
+      "id": "same",
+      "type": "still_vo",
+      "line": "l05",
+      "image": "src/ar/board_05.png",
+      "duration": 7.5,
+      "delay": 0.2
+    },
+    {
+      "id": "divs",
+      "type": "still_vo",
+      "line": "l06",
+      "image": "src/ar/board_06.png",
+      "duration": 8.4,
+      "delay": 0.2
+    },
+    {
+      "id": "sum",
+      "type": "still_vo",
+      "line": "l07",
+      "image": "src/ar/board_07.png",
+      "duration": 6.0,
+      "delay": 0.2
+    },
+    {
+      "id": "notfixed",
+      "type": "still_vo",
+      "line": "l08",
+      "image": "src/ar/board_08.png",
+      "duration": 9.3,
+      "delay": 0.2
+    },
+    {
+      "id": "cta",
+      "type": "lipsync",
+      "line": "l09",
+      "video": {
+        "draft": "src/ar/g09.mp4",
+        "final": "src/ar/g09.mp4"
+      },
+      "card": {
+        "name": "cta",
+        "at": "cue",
+        "cue": "اكتب"
+      }
+    }
+  ],
+  "generation": {
+    "keyframes": {
+      "camel": "816d695f-8912-4d8b-bd7a-325b31979dd0",
+      "gazelle": "a62e388f-9057-4aa9-b7fb-25f905d68699",
+      "exterior": "685c8363-dcee-474e-a1ad-c28b3fe2e517",
+      "rejected": [
+        "27902cba-b9e8-4c46-aa0b-1cdd4ac7b130",
+        "3a04a984-58a0-4854-9c40-f77894cdea23"
+      ]
+    },
+    "audio_media": {
+      "01": "48f79473-b6e1-42ad-8b9c-ead59b758bad",
+      "09": "42097bf1-acf1-467c-8a06-c90e97eabd69"
+    },
+    "intone_camel_01": {
+      "job": "fa8d3454-3c77-4973-b0d8-1713e9dd400a",
+      "resolution": "480p",
+      "cost": 21
+    },
+    "intone_gazelle_09": {
+      "job": "f00c260c-e30b-4331-8715-84e6417be5c4",
+      "resolution": "480p"
+    },
+    "exterior": {
+      "job": "099e442e-7d15-4bdf-878e-69248ffd0ab9",
+      "model": "grok_video_v15_lite 480p 6s",
+      "cost": 6
+    },
+    "boards": "infographic.py -> ov/board_03..08.png"
+  }
+}

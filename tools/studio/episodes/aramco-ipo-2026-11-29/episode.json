@@ -91,7 +91,7 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "lipsync",
+      "type": "vo_clip",
       "line": "l01",
       "video": {
         "draft": "src/ar/c01.mp4",
@@ -101,7 +101,9 @@
         "name": "hook",
         "at": 0.0,
         "fade": 0.15
-      }
+      },
+      "duration": 4.6,
+      "delay": 0.1
     },
     {
       "id": "ext",
@@ -179,12 +181,16 @@
   ],
   "generation": {
     "keyframes": {
-      "camel": "816d695f-8912-4d8b-bd7a-325b31979dd0",
-      "gazelle": "a62e388f-9057-4aa9-b7fb-25f905d68699",
-      "exterior": "685c8363-dcee-474e-a1ad-c28b3fe2e517",
-      "rejected": [
-        "27902cba-b9e8-4c46-aa0b-1cdd4ac7b130",
-        "3a04a984-58a0-4854-9c40-f77894cdea23"
+      "camel_riyadh_frontal_noglasses": "d0d7f748-5e0a-48f4-b6ee-85a684b763eb",
+      "gazelle_riyadh": "5feb1897-5bd0-4923-a9d5-f43437ea9378",
+      "broll_kingdom": "9ecd4fab-fbfd-44cb-967d-710bf633d1e1",
+      "broll_faisaliah": "cf67fb44-a0dd-4fae-b38a-59cfa133205c",
+      "broll_metro_kafd": "87fc6172-3bd2-4e7b-94ea-9c94530569c1",
+      "superseded_kuwait": [
+        "816d695f-8912-4d8b-bd7a-325b31979dd0",
+        "a62e388f-9057-4aa9-b7fb-25f905d68699",
+        "685c8363-dcee-474e-a1ad-c28b3fe2e517",
+        "e82e6356-454f-407d-9f12-a9b429224349"
       ]
     },
     "audio_media": {
@@ -192,19 +198,32 @@
       "09": "42097bf1-acf1-467c-8a06-c90e97eabd69"
     },
     "intone_camel_01": {
-      "job": "fa8d3454-3c77-4973-b0d8-1713e9dd400a",
       "resolution": "480p",
-      "cost": 21
+      "note": "3 earlier attempts refused (character photo: side face, glasses): fa8d3454, 3427ead6, 964430e5 — refunded. Fix: frontal dashboard frame without glasses.",
+      "job_failed": "1a65d115-66cf-4393-8393-eef621ef63d1"
     },
     "intone_gazelle_09": {
-      "job": "f00c260c-e30b-4331-8715-84e6417be5c4",
-      "resolution": "480p"
+      "job": "56dffe67-1bb7-410c-b99c-02b48dde7130",
+      "resolution": "480p",
+      "superseded_kuwait_job": "f00c260c-e30b-4331-8715-84e6417be5c4"
     },
     "exterior": {
-      "job": "099e442e-7d15-4bdf-878e-69248ffd0ab9",
-      "model": "grok_video_v15_lite 480p 6s",
-      "cost": 6
+      "jobs": [
+        "ea4f5ee5-d849-4106-a434-6750eb8e8902",
+        "77182242-97ce-44d1-b3b3-ab4004103405",
+        "5cad438d-30bf-4f79-a284-9c53fd3a6653"
+      ],
+      "model": "grok_video_v15_lite 480p 4s each",
+      "montage": "3 x 2.5s with 0.25s fades = 7.0s (ext.mp4)",
+      "superseded_kuwait_job": "099e442e-7d15-4bdf-878e-69248ffd0ab9"
     },
-    "boards": "infographic.py -> ov/board_03..08.png"
+    "boards": "infographic.py -> ov/board_03..08.png",
+    "setting": "Riyadh at night (Bader 29 Nov): Kingdom Centre, Al Faisaliah, metro, KAFD",
+    "seedance_camel_01": {
+      "job": "79f88131-d69c-4b9d-b54d-14ba62229e36",
+      "model": "seedance_2_5 omni 480p 5s, start=camel frame, audio_ref=01",
+      "cost": 15,
+      "why": "intone refused the camel face 4 times (refunded)"
+    }
   }
 }

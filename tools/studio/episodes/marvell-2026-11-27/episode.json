@@ -158,7 +158,8 @@
   "cta": {
    "kind": "card",
    "accent": "gold",
-   "y": 0.68,
+   "y": 0.76,
+   "bottom": 904,
    "lines": [
     [
      "عندك مارفل؟",
@@ -171,12 +172,6 @@
      28,
      "bold",
      "light_teal"
-    ],
-    [
-     "اكتب لنا بالكومنتات",
-     22,
-     "med",
-     "sub"
     ]
    ]
   },
@@ -319,6 +314,38 @@
    "cuts": "h02 0-7.35, h04 7.35-15.70, h06 15.70-end",
    "quote": 63
   },
-  "intone_refusals": "21d21952 (j1 as character), 4c338a23 (j2), 08e7285b (j2 face crop 0ddc0494): face check, refunded -> character_images = turnaround sheet 68f65514 + still as location"
+  "intone_refusals": "21d21952 (j1 as character), 4c338a23 (j2), 08e7285b (j2 face crop 0ddc0494): face check, refunded -> character_images = turnaround sheet 68f65514 + still as location",
+  "intone_jerboa_A": {
+   "job": "1621b1bc-cd99-49cd-abbb-55e1d3b5afd9",
+   "lines": [
+    "01B",
+    "05"
+   ],
+   "character": "turnaround 68f65514",
+   "location": "still j1 bea13f2a",
+   "audio": "9a24512f + 3714d752",
+   "cuts": "j01 0-7.60 (pre-sped video x0.85 so align F stays >=0.78 with audio tempo 1.0), j05 7.70-end",
+   "quote": 39
+  },
+  "intone_jerboa_B": {
+   "job": "0f7d647e-eaa3-4615-b0e4-8da618b8443e",
+   "lines": [
+    "10",
+    "11"
+   ],
+   "character": "turnaround 68f65514",
+   "location": "still j2 58a29bbe",
+   "audio": "c405db18 + af326d37",
+   "cuts": "j10 0-4.05, j11 4.10-end (pre-sped x0.85)",
+   "quote": 39
+  },
+  "draft720_v1": {
+   "media_id": "cae35c29-1d19-430a-b784-2db607dd5254",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/cae35c29-1d19-430a-b784-2db607dd5254.mp4",
+   "duration_s": 96.3,
+   "verify_min": 0.87,
+   "audio_tempo": "1.000 on every scene (no slowed audio)"
+  },
+  "credits": "~195 Higgsfield (audio ~45, images ~10, video 141; refused intone jobs refunded)"
  }
 }

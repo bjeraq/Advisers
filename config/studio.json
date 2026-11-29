@@ -923,7 +923,7 @@
     },
     {
       "number": 20,
-      "status": "🟠 image gate: stills board v1 sent to Bader — waiting notes",
+      "status": "🟠 draft 720 v1 sent to Bader 29 Nov (96 s) — waiting notes",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -932,12 +932,17 @@
       "event": "Marvell Q3 FY2027 earnings, Tue 1 Dec 2026 after US close",
       "script": "plans/2026-12-W49/scripts.md (section 20)",
       "dossier": "plans/2026-12-W49/20-marvell-earnings/dossier.md",
-      "cast": "الجربوع (شفاه) • الهدهد (صوت فوق الحركة) — الأصوات تنتظر بوابة الأصوات",
+      "cast": "الجربوع (Ian، شفاه intone بورقة الشخصية) • الهدهد (Raina، seedance والمنقار مع الصوت)",
       "cost_target": 180,
       "notes": "29 Nov: Bader picked hook C. Feedback: good info but no goal, it doesn't help the viewer decide. Rewrite: Marvell = signal of big-tech AI spending (hook C) + 3 questions for holders before Tuesday (why did you buy / can you take a big overnight move / which number to watch: Q4 guide vs ~3.74B).",
       "approved_script_at": "2026-11-29",
       "price_check": "2026-11-29: MRVL 140.54 (unchanged since Fri close, weekend); compliance compliant (universe asof 2026-11-06)",
-      "episode_dir": "tools/studio/episodes/marvell-2026-11-27/"
+      "episode_dir": "tools/studio/episodes/marvell-2026-11-27/",
+      "video_media_id": "cae35c29-1d19-430a-b784-2db607dd5254",
+      "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/cae35c29-1d19-430a-b784-2db607dd5254.mp4",
+      "resolution": "720x1280 (intone 480 + seedance 480 assembled at 720)",
+      "duration_s": 96.3,
+      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7)"
     },
     {
       "number": 21,

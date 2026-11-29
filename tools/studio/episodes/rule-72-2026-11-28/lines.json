@@ -92,7 +92,32 @@
       "job": "b6cfa730-7646-45cf-8ac3-189d32f23dc1",
       "stability": 0.6,
       "audio": "lines/07B.mp3"
+    },
+    "05C": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "5d424941-3971-40a7-863b-a8101f441679",
+      "audio": "lines/05C.mp3"
+    },
+    "05D": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "b93bd58d-f3d3-4fd0-a16c-576d558481e5",
+      "audio": "lines/05D.mp3"
+    },
+    "07C": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "3890970d-3ba1-4390-8f13-fe5d439622e5",
+      "audio": "lines/07C.mp3"
+    },
+    "07D": {
+      "speaker": "saboor",
+      "voice": "Fraser",
+      "job": "21816c84-eff4-41f3-b78a-bbe6061c68f2",
+      "audio": "lines/07D.mp3"
     }
   },
-  "_review_1": "Bader 29 Nov: 05 sounded Iraqi not Kuwaiti; 07 say «إي» (like the letter E) not «إيه», and «مبجّر» with ج (Kuwaiti ك->ج); 07 had several mispronounced words. Retakes A (default) / B (stability 0.6), same words; 05 also «ثنين» instead of «اثنين». Other lines approved."
+  "_review_1": "Bader 29 Nov: 05 sounded Iraqi not Kuwaiti; 07 say «إي» (like the letter E) not «إيه», and «مبجّر» with ج (Kuwaiti ك->ج); 07 had several mispronounced words. Retakes A (default) / B (stability 0.6), same words; 05 also «ثنين» instead of «اثنين». Other lines approved.",
+  "_review_2": "Bader 29 Nov: 05A preferred over 05B; 07A good for مبجّر; 18 still said with ط in 05A and 07A. Retakes: C = spelling ثَمَنْتَعَش (05 on 05A settings, 07 on 07A settings); D = word swap per tts_word_swap (05: «وبعد تسع سنين ثانية», 07: «تحتاجين ضعف المدة»), screen keeps 18. 07D says «إي» twice at the start (whisper word timestamps 0.0/0.9 s)."
 }

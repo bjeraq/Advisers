@@ -132,7 +132,7 @@ const VID={"17": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf
 const PLAN={"الأسبوع 3":"session_01NUHirYosViRMwVFCXSq4Tj","الأسبوع 2":"session_01NUHirVwqdBMUEUB9nKM7Uw"};
 const CUR="session_01NUHirYosViRMwVFCXSq4Tj"; // جلسة الخطة الحالية: كل أسبوع تتغير
 const U=id=>"https://claude.ai/code/"+id;
-const SEST={"خريطة الأسبوع 1":"session_01NUHirVzXrJrmoMvguajj54","أرامكو":"session_01NUHirViTiAdXKjwax2Bz9D"};
+const SEST={"خريطة الأسبوع 1": "session_01NUHirVzXrJrmoMvguajj54", "أرامكو": "session_01NUHirViTiAdXKjwax2Bz9D"};
 const sid=x=>SES[x[6]]||SEST[x[1].split(":")[0]];
 const home=x=>sid(x)?[U(sid(x)),"افتح الجلسة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(x[5]==="open"?CUR:PLAN[x[4]]),x[6]?"السكريبت بجلسة خطة "+x[4]:"تبيه؟ اطلب جلسته من جلسة الخطة"]:null;
 const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);

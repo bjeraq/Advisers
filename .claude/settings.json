@@ -131,7 +131,9 @@
       "mcp__36a2613b-a6c2-4202-9ceb-c6539a5c7b31__mcp-tv-run-screener",
       "mcp__36a2613b-a6c2-4202-9ceb-c6539a5c7b31__mcp-tv-get-screener-columns",
       "mcp__e3636971-fef6-4939-ad07-e4a8642d7c8b",
-      "mcp__e3636971-fef6-4939-ad07-e4a8642d7c8b__*"
+      "mcp__e3636971-fef6-4939-ad07-e4a8642d7c8b__*",
+      "mcp__Metricool_Social_Media_Management",
+      "mcp__Metricool_Social_Media_Management__*"
     ],
     "ask": [
       "Bash(git push --force *)",

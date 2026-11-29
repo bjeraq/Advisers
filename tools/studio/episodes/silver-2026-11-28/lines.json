@@ -2,13 +2,15 @@
   "_comment": "Episode 19 silver - audio gate takes. Owl=Caspian (Higgsfield elevenlabs_v4), Horse=ElevenLabs Mohamed (latest horse voice, ep14 27 Nov). Script approved by Bader 28 Nov (hook C, SLV/SIVR names kept on screen only). Whisper medium matches with a Kuwaiti initial prompt; Bader's ear decides.",
   "data_date": "2026-11-27",
   "keyframe": {
-    "job": "f3d71902-57a0-4278-8237-b1f8904215f0",
+    "job": "3face8fc-a58f-4941-854e-b58cba1843ed",
     "model": "gpt_image_2_6 low",
     "file": "keyframe_classroom.png",
-    "note": "Bader 29 Nov: horse faces the board, camera shows both faces",
+    "note": "Bader 29 Nov: skyline = Al Hamra (tallest) + Al Raya + NBK, no Kuwait Towers; horse faces the board",
     "rejected": [
       "98273457-224c-4007-8037-1798b1352736",
-      "50d67df3-0943-443c-96d5-1cabe863d256"
+      "50d67df3-0943-443c-96d5-1cabe863d256",
+      "f3d71902-57a0-4278-8237-b1f8904215f0",
+      "26d16dd4-9c14-432d-ac86-833e98bf9b81"
     ]
   },
   "lines": {
@@ -125,5 +127,32 @@
       "take": 2,
       "note": "Bader 29 Nov: نِزِلَت in TTS text"
     }
+  },
+  "stills": {
+    "1": {
+      "job": "3face8fc-a58f-4941-854e-b58cba1843ed",
+      "use": "wide, hook 01"
+    },
+    "2": {
+      "job": "df846294-b88b-4991-9f62-e18103a3d603",
+      "use": "owl at board, 02/06/10 (motion + VO)"
+    },
+    "3": {
+      "job": "3e7bac8b-a5d0-43a9-b31f-fde289296306",
+      "use": "horse lipsync 03/05/07/09"
+    },
+    "4": {
+      "job": "513fc18f-d446-4724-b00f-8f82b4fd9adf",
+      "use": "board insert + graphics 04/08"
+    },
+    "5": {
+      "job": "05a79095-9cf5-49f2-9b27-31bf7cb79e83",
+      "use": "owl explains, horse listens, 11"
+    },
+    "6": {
+      "job": "91165cf9-362f-4023-b818-f00b6ed0c67f",
+      "use": "horse to camera, closing 12 (lipsync)"
+    },
+    "board": "stills_board.jpg"
   }
 }

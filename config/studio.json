@@ -819,7 +819,7 @@
       "dossier": "plans/2026-11-W48/14-dividends-dates/dossier.md",
       "carousel": "tools/studio/episodes/dividends-2026-11-27/carousel.json",
       "cover": "tools/studio/episodes/dividends-2026-11-27/cover.json",
-      "status": "🟢 approved by Bader 27 Nov 2026 — ready to publish (720)",
+      "status": "🔵 published (Bader confirmed 29 Nov 2026) | approved 27 Nov, 720 v3",
       "hook": "A",
       "credits_higgsfield": 358.7,
       "note": "Tortoise RAED (ElevenLabs), dhub Holden; funnel water towers; four days written on the board + yellow highlight; budget ~190 exceeded (223) after board re-shoot per Bader's note",
@@ -828,7 +828,9 @@
         "video": "tools/studio/episodes/dividends-2026-11-27/deliver/dividends-2026-11-27_draft720_v3.mp4 (local only, gitignored)",
         "cover": "tools/studio/episodes/dividends-2026-11-27/cover/cover_reel.png",
         "carousel_zip": "tools/studio/episodes/dividends-2026-11-27/dividends_carousel.zip"
-      }
+      },
+      "published": true,
+      "published_at": "by 2026-11-29 (Bader confirmed)"
     },
     {
       "number": 14,

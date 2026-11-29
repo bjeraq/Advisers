@@ -16,7 +16,8 @@
       "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
       "job": "318c5195-198e-4622-a057-0849024d4051",
       "dur": 6.69,
-      "audio": "lines/02.mp3"
+      "audio": "lines/02.mp3",
+      "bader": "approved 29 Nov"
     },
     "03": {
       "speaker": "congress",
@@ -40,7 +41,8 @@
       "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
       "job": "ac36a5e1-2b20-4d5a-ad26-0d4c934ce626",
       "dur": 4.36,
-      "audio": "lines/05.mp3"
+      "audio": "lines/05.mp3",
+      "bader": "approved 29 Nov"
     },
     "06": {
       "speaker": "congress",
@@ -48,7 +50,8 @@
       "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
       "job": "1bcc8f24-65a5-43f2-b301-f457ee8806b2",
       "dur": 4.83,
-      "audio": "lines/06.mp3"
+      "audio": "lines/06.mp3",
+      "bader": "approved 29 Nov"
     },
     "07": {
       "speaker": "congress",
@@ -56,7 +59,8 @@
       "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
       "job": "fc82ca2e-d661-4fc5-a4bb-150fc0c41a53",
       "dur": 12.67,
-      "audio": "lines/07.mp3"
+      "audio": "lines/07.mp3",
+      "bader": "approved 29 Nov"
     },
     "08": {
       "speaker": "congress",
@@ -88,7 +92,8 @@
       "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
       "job": "16b4f5a9-cdab-434f-aab2-441f50d0bef8",
       "dur": 6.84,
-      "audio": "lines/11.mp3"
+      "audio": "lines/11.mp3",
+      "bader": "approved 29 Nov"
     },
     "03_short": {
       "speaker": "congress",
@@ -96,7 +101,8 @@
       "from": "03",
       "cut": "0-17.90 s at the natural pause before the light-chips sentence (no re-generation)",
       "dur": 17.95,
-      "audio": "lines/03_short.mp3"
+      "audio": "lines/03_short.mp3",
+      "bader": "picked over full take 29 Nov"
     },
     "08_short": {
       "speaker": "congress",
@@ -104,7 +110,58 @@
       "from": "08",
       "cut": "0-8.45 s at the natural pause before the June sentence (no re-generation)",
       "dur": 8.49,
-      "audio": "lines/08_short.mp3"
+      "audio": "lines/08_short.mp3",
+      "bader": "picked over full take 29 Nov"
+    },
+    "01B": {
+      "speaker": "whales",
+      "voice": "Ian",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "054260fa-3f66-4203-8c4f-3fbdf80fc7d9",
+      "dur": 5.56,
+      "audio": "lines/01B.mp3",
+      "note": "Bader 29 Nov: شَرْكَه with fatha on shin (not kasra); rest identical to 01"
+    },
+    "04B": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "ec29c7aa-2f97-4d2d-84e3-54328a169948",
+      "dur": 7.63,
+      "audio": "lines/04B.mp3",
+      "note": "Bader 29 Nov: companies publish reports, not talk -> فتقريرها; add هل so it reads as a question"
+    },
+    "09B": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "1a911c32-69f2-4306-b7be-e1a104857407",
+      "dur": 13.95,
+      "audio": "lines/09B.mp3",
+      "note": "Bader 29 Nov: تطالع sounded odd -> diacritics تْطالِع (one attempt, rules.tts_word_swap)"
+    },
+    "09C": {
+      "speaker": "congress",
+      "voice": "Raina",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "27705072-33ab-4393-b9b2-a05132caa8c2",
+      "dur": 13.95,
+      "audio": "lines/09C.mp3",
+      "note": "Bader 29 Nov: word swap تطالع -> تتابع (screen text follows if picked)"
     }
+  },
+  "picks_so_far": {
+    "01": "01B pending",
+    "02": "02",
+    "03": "03_short",
+    "04": "04B pending",
+    "05": "05",
+    "06": "06",
+    "07": "07",
+    "08": "08_short",
+    "09": "09B or 09C pending",
+    "10": "10 (drop? asked)",
+    "11": "11",
+    "logos_line03": "Nvidia, Marvell, Amazon, Microsoft logos on screen with each name (Bader 29 Nov)"
   }
 }

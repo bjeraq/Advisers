@@ -979,6 +979,17 @@
       "script": "plans/2026-12-W49/scripts.md (section 24)",
       "dossier": "plans/2026-12-W49/24-nvidia-after-probe/dossier.md",
       "status": "🟠 script sent 29 Nov — waiting Bader hook choice + notes (no credits spent)"
+    },
+    {
+      "number": 19,
+      "title": "الفضة: طاحت 60%… فرصة ولا فخ؟",
+      "slug": "silver-2026-11-28",
+      "status": "🟠 in production — draft 720 waiting for Bader",
+      "episode_file": "tools/studio/episodes/silver-2026-11-28/episode.json",
+      "script": "plans/2026-11-W48/scripts.md#19",
+      "cast": "البوم (Caspian، seedance متزامن + صوت فوق السبورة) • الحصان (ElevenLabs Mohamed، شفاه intone)",
+      "format": "فصل وسبورة",
+      "data_date": "2026-11-27"
     }
   ],
   "cast_retired": {

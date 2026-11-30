@@ -66,18 +66,22 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700
 .gh i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
 .gh small{font-size:13px;font-weight:500;color:var(--mute);background:var(--tint);border-radius:10px;padding:0 8px}
 .col .done{grid-template-columns:minmax(0,1fr)}
+.mc{background:light-dark(#e4eefa,#1c2a3a);border:1px solid var(--blue);border-radius:10px;padding:8px 11px;font-size:14px;line-height:1.6;color:var(--ink)}
+.mc b{color:var(--blue);display:block;font-size:14px}
+.mc span{display:block;color:var(--mute)}
 @media(min-width:900px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <div dir="rtl" lang="ar">
 <header class="band" style="padding-bottom:0"><div class="wrap">
 <h1>بنك المواضيع</h1>
-<p class="sub">كل خانة مواضيعها كلها مع بعض: اللي ما استخدمتها، والجاهزة، واللي بالمونتاج، واللي نزلت. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الأحد 29 نوفمبر 2026.</p>
+<p class="sub">كل خانة مواضيعها كلها مع بعض: اللي ما استخدمتها، والجاهزة، واللي بالمونتاج، واللي مجدولة بمتريكول (📅 جاهزة وما تحتاج شغل)، واللي نزلت. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الاثنين 30 نوفمبر 2026.</p>
 <div class="tools">
 <input id="q" type="search" placeholder="دوّر على موضوع أو سهم…" aria-label="بحث">
 <button data-f="all" aria-pressed="true">الكل</button>
 <button data-f="open" aria-pressed="false">ما استخدمتها</button>
 <button data-f="ready" aria-pressed="false">جاهزة للنشر</button>
 <button data-f="work" aria-pressed="false">بالمونتاج</button>
+<button data-f="sched" aria-pressed="false">مجدولة بمتريكول</button>
 <button data-f="ran" aria-pressed="false">نزلت</button>
 </div>
 </div></header>
@@ -123,6 +127,14 @@ const T=[
 ["gulf","ديجتس: شركة كويتية تشتغل ويا قوقل","","","الأسبوع 2","ran",11,""],
 ["gulf","السوق الأول والرئيسي: شنو الفرق؟","","","الأسبوع 2","ran",12,""]
 ];
+// مواعيد متريكول بتوقيت الكويت لكل حلقة: [شنو، الموعد]. الموعد الجاي = «مجدولة بمتريكول»، وإذا كل مواعيدها فاتت = «نزلت». ينحدث كل ما ينجدول شي (rules.metricool_auto).
+const MC={"25":[["الريل","2026-11-30T09:30:00+03:00"],["الكاروسيل","2026-11-30T13:30:00+03:00"]],"20":[["الريل","2026-11-30T18:30:00+03:00"],["الكاروسيل","2026-11-30T21:00:00+03:00"]],"17":[["الريل","2026-12-01T13:00:00+03:00"],["الكاروسيل","2026-12-01T15:00:00+03:00"]],"21":[["الريل","2026-12-01T18:00:00+03:00"],["الكاروسيل","2026-12-01T20:00:00+03:00"]],"16":[["الريل","2026-12-02T13:30:00+03:00"],["الكاروسيل","2026-12-02T15:30:00+03:00"]],"14":[["الريل","2026-12-02T18:00:00+03:00"],["الكاروسيل","2026-12-02T20:00:00+03:00"]],"19":[["الريل","2026-12-03T18:00:00+03:00"],["الكاروسيل","2026-12-03T21:00:00+03:00"]],"15":[["الريل","2026-12-04T13:00:00+03:00"],["الكاروسيل","2026-12-04T15:30:00+03:00"]]};
+const DAY=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"],MON=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const kw=iso=>new Date(new Date(iso).getTime()+3*3600e3);
+const dayTxt=iso=>{const d=kw(iso);return DAY[d.getUTCDay()]+" "+d.getUTCDate()+" "+MON[d.getUTCMonth()]};
+const timeTxt=iso=>{const d=kw(iso),h=d.getUTCHours(),m=d.getUTCMinutes(),h12=h%12||12,p=h<5?"بالليل":h<12?"الصبح":h<14?"الظهر":h<17?"العصر":"المسا";return h12+":"+String(m).padStart(2,"0")+" "+p};
+const st=x=>{const m=MC[x[6]];if(!m)return x[5];return m.some(e=>new Date(e[1])>Date.now())?"sched":"ran"};
+const mcBox=x=>{const m=MC[x[6]];if(!m)return"";const by={};m.forEach(e=>{const k=dayTxt(e[1]);(by[k]=by[k]||[]).push(e[0]+" "+timeTxt(e[1]))});return `<div class="mc"><b>📅 مجدولة بمتريكول: جاهزة وما تحتاج شغل</b>${Object.keys(by).map(k=>`<span>${esc(k)}: ${esc(by[k].join("، و"))}</span>`).join("")}</div>`};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let F="all";
 const board=document.getElementById("board"),q=document.getElementById("q");
@@ -136,14 +148,14 @@ const SEST={"خريطة الأسبوع 1": "session_01NUHirVzXrJrmoMvguajj54", "
 const sid=x=>SES[x[6]]||SEST[x[1].split(":")[0]];
 const home=x=>sid(x)?[U(sid(x)),"افتح الجلسة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(x[5]==="open"?CUR:PLAN[x[4]]),x[6]?"السكريبت بجلسة خطة "+x[4]:"تبيه؟ اطلب جلسته من جلسة الخطة"]:null;
 const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);
-const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${x[7]&&x[5]!=="open"?`<div class="step"><span>${esc(x[7])}</span>${mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
-const ST=[["open","ما استخدمتها بعد","idle"],["ready","جاهزة للنشر","green"],["work","بالمونتاج","orange"],["ran","نزلت","blue"]];
+const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${st(x)==="sched"?mcBox(x):x[7]&&x[5]!=="open"?`<div class="step"><span>${esc(x[7])}</span>${mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
+const ST=[["open","ما استخدمتها بعد","idle"],["ready","جاهزة للنشر","green"],["work","بالمونتاج","orange"],["sched","مجدولة بمتريكول","blue"],["ran","نزلت","blue"]];
 function draw(){
 const s=q.value.trim();
 board.innerHTML=`<div class="cols">${Object.keys(CAT).map(k=>{
 const all=T.filter(x=>x[0]===k&&(!s||(x[1]+" "+x[2]).includes(s)));
-const groups=ST.filter(g=>F==="all"||g[0]===F).map(g=>{const r=all.filter(x=>x[5]===g[0]);if(!r.length)return"";
-return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?`<ul class="done">${r.map(x=>{const l=sid(x)?U(sid(x)):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}</li>`}).join("")}</ul>`:`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
+const groups=ST.filter(g=>F==="all"||g[0]===F).map(g=>{const r=all.filter(x=>st(x)===g[0]);if(!r.length)return"";
+return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?`<ul class="done">${r.map(x=>{const l=sid(x)?U(sid(x)):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}${MC[x[6]]?`<em>${esc(dayTxt(MC[x[6]][0][1]))}</em>`:""}</li>`}).join("")}</ul>`:`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
 return `<section class="col"><h2>${esc(CAT[k])}</h2>${groups||`<p class="empty">ما فيه شي هني بهالفلتر.</p>`}</section>`}).join("")}</div>`;
 }
 document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{F=b.dataset.f;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));

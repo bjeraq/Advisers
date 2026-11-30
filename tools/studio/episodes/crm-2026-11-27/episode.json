@@ -1,0 +1,429 @@
+{
+ "_comment": "Episode 22 (W49 US weekly): Salesforce before Q3 FY27 earnings (Wed 2 Dec after close). Cafe between friends (ep12 cafe keyframe 71890324). Hedgehog (mazloum) voice aaD1T65X; camel (saboor) voice eAiJZP0U (Aramco voice, Bader 30 Nov). Lipsync intone 480: A=01+02, B=04+06+08, C=05, D=09, E=10. Line 03 = full-screen graphic steps (still_vo), line 07 = insert s6 (phone screen blurred) + cards. Work dir ~/majlis_local, media in src/ep22/.",
+ "slug": "crm-2026-11-27",
+ "number": 22,
+ "title": "سيلزفورس نازلة 25% هالسنة… نتايج الأربعاء تقلب الصورة؟",
+ "ticker": "CRM",
+ "data_date": "2026-11-27",
+ "publish_date": "2026-12-02",
+ "dossier": "plans/2026-12-W49/22-salesforce-earnings/dossier.md",
+ "fonts": "fonts",
+ "location": "cafe, Kuwait Towers through window (keyframe 71890324)",
+ "lines": {
+  "l01": {
+   "speaker": "mazloum",
+   "audio": "src/ep22/lines/01_hook_qunfudh.mp3",
+   "text": "شركة تبيع بالمليارات… وسهمها نازل ربع قيمته هالسنة!"
+  },
+  "l02": {
+   "speaker": "mazloum",
+   "audio": "src/ep22/lines/02_qunfudh.mp3",
+   "text": "يا جمل، أنا شغلتي أدوّر الأسهم الزينة اللي نزلت. ولقيت سيلزفورس: نازلة ربع قيمتها من بداية السنة. مظلومة ولا تستاهل؟"
+  },
+  "l03": {
+   "speaker": "saboor",
+   "audio": "src/ep22/lines/03_jamal.mp3",
+   "text": "سيلزفورس تبيع برامج للشركات تنظّم شغلها ويا عملاءها: فريق المبيعات يتابع كل عميل وكل صفقة، وخدمة العملاء ترد على الشكاوي، والتسويق يرسل العروض. كله على الإنترنت بمكان واحد. وعندها بعد سلاك، برنامج المحادثات اللي تستخدمه شركات وايد. وكل موظف يستخدم البرنامج، شركته تدفع عنه اشتراك."
+  },
+  "l04": {
+   "speaker": "mazloum",
+   "audio": "src/ep22/lines/04_qunfudh.mp3",
+   "text": "وليش نزلت؟"
+  },
+  "l05": {
+   "speaker": "saboor",
+   "audio": "src/ep22/lines/05_jamal.mp3",
+   "text": "السوق خايف من الذكاء الاصطناعي. إذا برنامج ذكاء اصطناعي واحد يسوي شغل عشر موظفين، الشركات تحتاج اشتراكات أقل. يعني سيلزفورس تبيع أقل."
+  },
+  "l06": {
+   "speaker": "mazloum",
+   "audio": "src/ep22/lines/06_qunfudh.mp3",
+   "text": "بس هي عندها ذكاء اصطناعي بعد؟"
+  },
+  "l07": {
+   "speaker": "saboor",
+   "audio": "src/ep22/lines/07_jamal.mp3",
+   "text": "نعم، منتج اسمه إيجنت فورس، ومبيعاته بالسنة عدّت مليار ونص دولار. السؤال: يكبر بسرعة تعوّض اللي تخسره؟ هذا اللي السوق يبي يشوفه يوم الأربعاء."
+  },
+  "l08": {
+   "speaker": "mazloum",
+   "audio": "src/ep22/lines/08_qunfudh.mp3",
+   "text": "وشنو المتوقع؟"
+  },
+  "l09": {
+   "speaker": "saboor",
+   "audio": "src/ep22/lines/09_jamal.mp3",
+   "text": "الشركة قالت مبيعات حوالي إحدعش مليار ونص، يعني زيادة حوالي إحدعش بالمية. بس انتبه: آخر مرة صعدت سيلزفورس اثنين وعشرين بالمية بيوم واحد… وبعدها راح الصعود كله. فاللي يصبر ويفهم النتايج أحسن من اللي يستعجل."
+  },
+  "l10": {
+   "speaker": "mazloum",
+   "audio": "src/ep22/lines/10_qunfudh.mp3",
+   "text": "يا اللي عندك سهم سيلزفورس: الذكاء الاصطناعي بيقويها ولا بيضرها؟ اكتب لنا رايك."
+  }
+ },
+ "graphics": {},
+ "cards": {
+  "disc": {
+   "kind": "disclaimer",
+   "text": "تحليل لا توصية • أسعار إغلاق الجمعة 27 نوفمبر 2026 وتتغير — راجع السعر الحالي قبل قرارك"
+  },
+  "title": {
+   "kind": "title",
+   "label": "مجلس اليوم • الأربعاء 2 ديسمبر 2026",
+   "title": "سيلزفورس: −25% هالسنة",
+   "subtitle": "نتايج الأربعاء تقلب الصورة؟",
+   "pills": [
+    [
+     "النتايج: الأربعاء بعد نهاية التداول",
+     "gold"
+    ],
+    [
+     "متوافق شرعياً ✓",
+     "teal"
+    ]
+   ],
+   "date_pill": "أسعار إغلاق الجمعة 27 نوفمبر 2026"
+  },
+  "c_price": {
+   "kind": "card",
+   "accent": "red",
+   "y": 0.24,
+   "lines": [
+    [
+     "سيلزفورس (CRM) • 198$",
+     36,
+     "bold",
+     "white"
+    ],
+    [
+     "−25% من بداية السنة",
+     34,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "g2": {
+   "kind": "image",
+   "file": "src/ep22/gfx/l03_step2_720.png"
+  },
+  "g3": {
+   "kind": "image",
+   "file": "src/ep22/gfx/l03_step3_720.png"
+  },
+  "g4": {
+   "kind": "image",
+   "file": "src/ep22/gfx/l03_step4_slack_720.png"
+  },
+  "g5": {
+   "kind": "image",
+   "file": "src/ep22/gfx/l03_step5_subscription_720.png"
+  },
+  "c_fear": {
+   "kind": "card",
+   "accent": "red",
+   "y": 0.24,
+   "lines": [
+    [
+     "خوف السوق:",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "موظفين أقل = اشتراكات أقل",
+     34,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "c_agent": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.24,
+   "lines": [
+    [
+     "إيجنت فورس (Agentforce)",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "فوق 1.5 مليار $ بالسنة",
+     36,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "c_date": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.24,
+   "lines": [
+    [
+     "النتايج: الأربعاء 2 ديسمبر",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "بعد نهاية التداول (فجر الخميس بتوقيت الكويت)",
+     24,
+     "med",
+     "sub"
+    ]
+   ]
+  },
+  "c_exp": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.24,
+   "lines": [
+    [
+     "المتوقع: 11.42 إلى 11.50 مليار $",
+     30,
+     "bold",
+     "white"
+    ],
+    [
+     "(+11% إلى 12%)",
+     32,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "c_aug": {
+   "kind": "card",
+   "accent": "red",
+   "y": 0.24,
+   "lines": [
+    [
+     "أغسطس: +22.6% بيوم واحد",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "← رجع نزل كله",
+     32,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "c_q": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.24,
+   "lines": [
+    [
+     "عندك سيلزفورس؟",
+     34,
+     "bold",
+     "white"
+    ],
+    [
+     "الذكاء الاصطناعي يقويها ولا يضرها؟ ↓",
+     26,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l01",
+   "video": {
+    "draft": "src/ep22/r_l01.mp4",
+    "final": "src/ep22/r_l01.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "title",
+     "at": 0.0,
+     "fade": 0.15
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l02",
+   "video": {
+    "draft": "src/ep22/r_l02.mp4",
+    "final": "src/ep22/r_l02.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "c_price",
+     "cue": "ولقيت",
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "type": "still_vo",
+   "line": "l03",
+   "image": "src/ep22/gfx/l03_step1.png",
+   "duration": 23.2,
+   "delay": 0.3,
+   "extra_cards": [
+    {
+     "name": "g2",
+     "cue": "وخدمة",
+     "fade": 0.2
+    },
+    {
+     "name": "g3",
+     "cue": "والتسويق",
+     "fade": 0.2
+    },
+    {
+     "name": "g4",
+     "cue": "سلاك",
+     "fade": 0.2
+    },
+    {
+     "name": "g5",
+     "cue": "موظف",
+     "fade": 0.2
+    }
+   ],
+   "captions_until_cue": "سيلزفورس"
+  },
+  {
+   "id": "why",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l04",
+   "video": {
+    "draft": "src/ep22/r_l04.mp4",
+    "final": "src/ep22/r_l04.mp4"
+   }
+  },
+  {
+   "id": "fear",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l05",
+   "video": {
+    "draft": "src/ep22/r_l05.mp4",
+    "final": "src/ep22/r_l05.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "c_fear",
+     "cue": "الشركات",
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l06",
+   "video": {
+    "draft": "src/ep22/r_l06.mp4",
+    "final": "src/ep22/r_l06.mp4"
+   }
+  },
+  {
+   "id": "agent",
+   "type": "still_vo",
+   "line": "l07",
+   "image": "src/ep22/s6_blur.png",
+   "duration": 12.5,
+   "delay": 0.3,
+   "extra_cards": [
+    {
+     "name": "c_agent",
+     "cue": "منتج",
+     "until_cue": "هذا",
+     "fade": 0.3
+    },
+    {
+     "name": "c_date",
+     "cue": "هذا",
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "expect",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l08",
+   "video": {
+    "draft": "src/ep22/r_l08.mp4",
+    "final": "src/ep22/r_l08.mp4"
+   }
+  },
+  {
+   "id": "punch",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l09",
+   "video": {
+    "draft": "src/ep22/r_l09.mp4",
+    "final": "src/ep22/r_l09.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "c_exp",
+     "cue": "مبيعات",
+     "until_cue": "انتبه",
+     "fade": 0.3
+    },
+    {
+     "name": "c_aug",
+     "cue": "صعدت",
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l10",
+   "video": {
+    "draft": "src/ep22/r_l10.mp4",
+    "final": "src/ep22/r_l10.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "c_q",
+     "cue": "الذكاء",
+     "fade": 0.3
+    }
+   ],
+   "captions_until_cue": "الذكاء"
+  }
+ ],
+ "generation": {
+  "stills": "stills.json",
+  "elevenlabs_flow": "3yzmghBsFLUxfnhLmEI4",
+  "audio_media": {
+   "01": "6ab497bd",
+   "02": "41948f6f",
+   "04": "f20dfd84",
+   "05": "e5573da8",
+   "06": "03e5e4ba",
+   "08": "cbe695ad",
+   "09": "3c1eb866",
+   "10": "7294cf22"
+  },
+  "hedgehog_char": "676f84cd (crop of s5)",
+  "camel_char": "s4 74e0dfbe"
+ }
+}

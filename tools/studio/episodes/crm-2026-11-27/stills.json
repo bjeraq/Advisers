@@ -1,8 +1,42 @@
-{"_comment":"Ep22 stills board v1 (gpt_image_2_6 medium 9:16, 30 Nov 2026, 6 credits). Refs: cafe keyframe 71890324 (ep12), hedgehog turnaround 3e6fb5ec, camel turnaround 39d7d94a. Line 3 graphics drawn locally by src/gfx.py (free). Lipsync plan: lines 1+2, 4, 5, 6, 8, 9, 10; line 3 VO over full-screen graphic; line 7 VO over insert s6 + Agentforce card.",
-"s1":{"job":"c9691e00-4156-405a-abd3-a6d5cf99a4ab","use":"intone lines 01+02"},
-"s2":{"job":"d4a8d80e-7094-4a3c-87db-649914f2fb85","use":"intone lines 04, 06, 08"},
-"s3":{"job":"a7d4a426-60a3-423e-a852-acd199c52ab7","use":"intone line 05"},
-"s4":{"job":"74e0dfbe-2ec3-4a8a-813b-faca8efb2bd9","use":"intone line 09"},
-"s5":{"job":"57fb2085-24ed-4d2a-a1fc-bc4184c9c111","use":"intone line 10"},
-"s6":{"job":"e0bcc018-6fd1-46ba-bbad-f75bcc5943dc","use":"still_vo line 07 + cards (phone screen number 118.42 must be covered by card)"},
-"graphics":["graphics/l03_step1..3.png","graphics/l03_step4_slack.png","graphics/l03_step5_subscription.png"]}
+{
+ "_comment": "Ep22 stills board v1 (gpt_image_2_6 medium 9:16, 30 Nov 2026, 6 credits). Refs: cafe keyframe 71890324 (ep12), hedgehog turnaround 3e6fb5ec, camel turnaround 39d7d94a. Line 3 graphics drawn locally by src/gfx.py (free). Lipsync plan: lines 1+2, 4, 5, 6, 8, 9, 10; line 3 VO over full-screen graphic; line 7 VO over insert s6 + Agentforce card.",
+ "s1": {
+  "job": "c9691e00-4156-405a-abd3-a6d5cf99a4ab",
+  "use": "intone lines 01+02"
+ },
+ "s2": {
+  "job": "d4a8d80e-7094-4a3c-87db-649914f2fb85",
+  "use": "intone lines 04, 06, 08"
+ },
+ "s3": {
+  "job": "a7d4a426-60a3-423e-a852-acd199c52ab7",
+  "use": "intone line 05"
+ },
+ "s4": {
+  "job": "74e0dfbe-2ec3-4a8a-813b-faca8efb2bd9",
+  "use": "intone line 09"
+ },
+ "s5": {
+  "job": "cdf2beed-b585-4621-8ba1-20b4b3e4ae0f",
+  "use": "intone line 10 (same table, Bader 30 Nov)",
+  "v1_rejected": "57fb2085 other table"
+ },
+ "s6": {
+  "job": "e0bcc018-6fd1-46ba-bbad-f75bcc5943dc",
+  "use": "still_vo line 07 + cards (phone screen number 118.42 must be covered by card)"
+ },
+ "graphics": [
+  "graphics/l03_step1..3.png",
+  "graphics/l03_step4_slack.png",
+  "graphics/l03_step5_subscription.png"
+ ],
+ "_video_v1": {
+  "cost": "~227 credits",
+  "A_01_02": "4ad5f6b1 (chars: camel s4 + hedgehog crop 676f84cd, loc s1)",
+  "B_04_06_08": "69ac4997 (hedgehog crop, loc s2)",
+  "C_05": "b17a91e8 (camel s4, loc s3)",
+  "D_09": "9eeb9c84 (camel s4, loc s4)",
+  "E_10": "440ffe34 (camel+hedgehog, loc s5 cdf2beed)",
+  "refused": "1f6dfbad,7f5ae89b,b848c866,c985fc4e,78607492 — character photo with two characters"
+ }
+}

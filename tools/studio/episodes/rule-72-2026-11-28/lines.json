@@ -158,10 +158,49 @@
       "flow": "kDJKb8Mhtj2JXK0NxPco",
       "generation": "DGhqpOCxyjgC0s2bKQrS",
       "audio": "lines/07H.mp3"
+    },
+    "02J": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "ekkAyBN0EfRBI7Mzmoqe",
+      "audio": "lines/02J.mp3"
+    },
+    "03J": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "RSTs7J80LeTUsV6Q2fOZ",
+      "audio": "lines/03J.mp3"
+    },
+    "08J": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "Rdc0kdjy6ZeHzpcZslE3",
+      "audio": "lines/08J.mp3"
+    },
+    "07I": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "SkhAYtFS2pSvJ14c8Ej1",
+      "audio": "lines/07I.mp3"
+    },
+    "07J": {
+      "speaker": "saboor",
+      "engine": "elevenlabs direct eleven_v4, voice Jassim lB6K69u17Gb2FSiT9pVV",
+      "flow": "kDJKb8Mhtj2JXK0NxPco",
+      "generation": "DWV8uHgnzi99veVgIWjz",
+      "audio": "lines/07J.mp3"
     }
   },
   "_review_1": "Bader 29 Nov: 05 sounded Iraqi not Kuwaiti; 07 say «إي» (like the letter E) not «إيه», and «مبجّر» with ج (Kuwaiti ك->ج); 07 had several mispronounced words. Retakes A (default) / B (stability 0.6), same words; 05 also «ثنين» instead of «اثنين». Other lines approved.",
   "_review_2": "Bader 29 Nov: 05A preferred over 05B; 07A good for مبجّر; 18 still said with ط in 05A and 07A. Retakes: C = spelling ثَمَنْتَعَش (05 on 05A settings, 07 on 07A settings); D = word swap per tts_word_swap (05: «وبعد تسع سنين ثانية», 07: «تحتاجين ضعف المدة»), screen keeps 18. 07D says «إي» twice at the start (whisper word timestamps 0.0/0.9 s).",
   "_review_3": "Bader 29 Nov: C/D same errors. Also 8 (ثمانية), ألف and بالمية said wrong - wants Gulf/Kuwaiti pronunciation. Fraser keeps the same accent errors, so per voice_kuwaiti_check tested camel lines 05/07 on native Kuwaiti ElevenLabs voices (direct eleven_v4, flow kDJKb8Mhtj2JXK0NxPco): E = Abu Saqr KylrHp6ZWnFm3rme6tlU, F = Jassim Almathkour lB6K69u17Gb2FSiT9pVV. Both are already used by other characters (dhub, fox) - Bader to choose. Searched repo + git history for an earlier correct «مبكّر»: not found.",
-  "_review_4": "Bader 29 Nov: 07E and 07F fine except «مبجر» (voice adds a sound). Spelling per Bader: مبَجِّرْ (fatha on ب, shadda+kasra on ج, sukun on ر). G = Abu Saqr, H = Jassim, rest of line copied verbatim."
+  "_review_4": "Bader 29 Nov: 07E and 07F fine except «مبجر» (voice adds a sound). Spelling per Bader: مبَجِّرْ (fatha on ب, shadda+kasra on ج, sukun on ر). G = Abu Saqr, H = Jassim, rest of line copied verbatim.",
+  "_review_5": "Bader 30 Nov: camel voice = Jassim Almathkour (lB6K69u17Gb2FSiT9pVV, ElevenLabs direct eleven_v4) for this episode. 05 = 05F. Camel lines 02/03/08 regenerated in Jassim (verbatim text). Bader felt «يعني الفرق بالنسبة الصغيرة… يصير فرق كبير مع الوقت» is a wrong sentence: 07I «يعني فرق بسيط بالربح… يصير فرق كبير مع الوقت», 07J «يعني أربعة بالمية زيادة بالربح… تختصر عليج تسع سنين».",
+  "picks": {
+    "05": "05F"
+  }
 }

@@ -366,7 +366,9 @@
   "carousel": {
    "slides": 8,
    "zip": "marvell_carousel.zip",
-   "note": "slide 6 for non-holders (Bader 30 Nov)"
+   "cover": "01_hook (old hook style, rules.carousel 30 Nov); bold cover is for the reel only",
+   "note": "slide 6 for non-holders (Bader 30 Nov)",
+   "metricool_note": "carousel post 447298978 scheduled 21:00 still holds the earlier bold cover — waiting Bader: swap or remove"
   },
   "metricool": {
    "reel": {

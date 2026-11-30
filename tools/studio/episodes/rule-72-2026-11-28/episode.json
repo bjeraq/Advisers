@@ -86,6 +86,7 @@
     {
      "name": "g_hook",
      "at": 0.0,
+     "until": 2.9,
      "fade": 0.15
     }
    ]
@@ -196,7 +197,7 @@
    "id": "inflation",
    "type": "still_vo",
    "line": "l08",
-   "image": "src/ep16/s5.png",
+   "image": "src/ep16/s5b.png",
    "duration": 10.8,
    "delay": 0.3,
    "extra_cards": [
@@ -251,7 +252,13 @@
    "char": "s4",
    "loc": "s6 4b8965c5",
    "audio": "09 e46fdae9"
-  }
+  },
+  "A_hook01_v2": {
+   "job": "80315228-f97d-45c4-b682-4f09a9b66d65",
+   "loc": "s1b 2d908e28 (NBK camel money box, Bader's photo media 8b5e68a0)",
+   "char": "s4 87a72dd9"
+  },
+  "s5b": "00472148-7054-44ac-8f57-201559042dce (NBK camel money box on table)"
  },
  "_review_draft1": "Self-check 30 Nov: captions collided with full-screen graphics -> no captions on chain/compare (graphic carries the text); closing question card covered the gazelle's horns -> card lowered to chest (y~1150/1920) and captions stop at «الربح». Pending Bader's photo of the old NBK camel money box to replace the piggy bank in shot 1 (hook clip) and shot 8."
 }

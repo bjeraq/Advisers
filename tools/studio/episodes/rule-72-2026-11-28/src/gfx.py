@@ -55,13 +55,13 @@ def calculator():
 def doubling():
     steps=[('1,000',None),('2,000',['بعد','9','سنين']),('4,000',['بعد','18','سنة']),('8,000',['بعد','27','سنة'])]
     for n in range(1,5):
-        im,d=canvas(); line(d,540,330,['ربح','8%','بالسنة'],f(64),WHITE); y=520
+        im,d=canvas(); line(d,540,300,['ربح','8%','بالسنة'],f(64),WHITE); y=440
         for i,(amt,lab) in enumerate(steps[:n]):
-            w=380+i*110; h=170; x0=540-w//2; cur=i==n-1
+            w=380+i*110; h=135; x0=540-w//2; cur=i==n-1
             d.rounded_rectangle((x0,y,x0+w,y+h),36,fill=GOLD if cur else (60,90,104))
-            line(d,540,y+h//2,[(amt,(20,20,20) if cur else WHITE),('د.ك',(20,20,20) if cur else GREY)],f(78),WHITE,gap=24)
-            if lab: line(d,540,y-48,lab,f(40,FM),TEAL)
-            y+=h+110
+            line(d,540,y+h//2,[(amt,(20,20,20) if cur else WHITE),('د.ك',(20,20,20) if cur else GREY)],f(70),WHITE,gap=24)
+            if lab: line(d,540,y-40,lab,f(38,FM),TEAL)
+            y+=h+80
         line(d,540,1800,['مثال بربح','8%','بالسنة — الأرباح مو مضمونة'],f(36,FM),GREY)
         im.save(G+f'/doubling_{n}.png')
 
@@ -115,10 +115,13 @@ def overlays():
         d.rounded_rectangle((90,y,990,y+h),36,fill=bg)
         for i,segs in enumerate(rows): line(d,540,y+75+i*100,segs,f(sz),WHITE)
         return im
-    out={'g_hook':ov_card([['تضخم','3%','= نص القيمة بـ','24','سنة']]),
+    def slim(segs,y=232,sz=50):
+        im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
+        d.rounded_rectangle((120,y,960,y+104),30,fill=(14,40,52,225)); line(d,540,y+52,segs,f(sz),WHITE); return im
+    out={'g_hook':slim(['تضخم','3%','= نص القيمة بـ','24','سنة']),
          'g_rule':ov_card([['72','÷ نسبة الربح بالسنة'],['=','سنين المضاعفة']]),
          'g_infl':Image.open(G+'/inflation_card.png'),
-         'g_q':ov_card([['سؤال: ربح','6%','بالسنة'],['بعد كم سنة تتضاعف؟'],['اكتب الجواب بالكومنتات']],y=1090)}
+         'g_q':ov_card([['سؤال: ربح','6%','بالسنة'],['بعد كم سنة تتضاعف؟']],y=1090)}
     for n in (1,2,3,4): out[f'g_dbl{n}']=Image.open(G+f'/doubling_{n}.png').convert('RGBA')
     for n in (2,3,4): out[f'g_cmp{n}']=Image.open(G+(f'/compare_{n}.png' if n<4 else '/compare_4_8.png')).convert('RGBA')
     for res,(w,h) in {'1080':(1080,1920),'720':(720,1280)}.items():

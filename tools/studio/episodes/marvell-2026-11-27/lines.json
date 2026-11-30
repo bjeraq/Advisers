@@ -148,6 +148,15 @@
       "dur": 13.95,
       "audio": "lines/09C.mp3",
       "note": "Bader 29 Nov: word swap تطالع -> تتابع (screen text follows if picked)"
+    },
+    "11B": {
+      "speaker": "whales",
+      "voice": "Ian",
+      "engine": "elevenlabs_v4 via Higgsfield (preset, default stability, [strong Kuwaiti accent])",
+      "job": "2561050c-df71-47c8-b7c0-5611c38b9c04",
+      "dur": 6.43,
+      "audio": "lines/11B.mp3",
+      "note": "Bader 30 Nov: closing asks every viewer (buy before earnings or not), not only holders. Lexicon: وإنْتَ، شِنُو، وَلّا، اكْتِب"
     }
   },
   "approved": {

@@ -368,18 +368,19 @@
    "zip": "marvell_carousel.zip",
    "cover": "01_hook (old hook style, rules.carousel 30 Nov); bold cover is for the reel only",
    "note": "slide 6 for non-holders (Bader 30 Nov)",
-   "metricool_note": "carousel post 447298978 scheduled 21:00 still holds the earlier bold cover — waiting Bader: swap or remove"
+   "metricool_note": "Bader 30 Nov: keep the scheduled carousel as is (bold cover)"
   },
   "metricool": {
    "reel": {
-    "id": 447302092,
-    "at": "2026-11-30T20:00 Asia/Kuwait"
+    "id": 447415755,
+    "at": "2026-11-30T13:00 Asia/Kuwait",
+    "note": "moved from 20:00 (Bader 30 Nov)"
    },
    "carousel": {
     "id": 447298978,
-    "at": "2026-11-30T21:00 Asia/Kuwait"
-   },
-   "why": "Metricool best time Monday: 20:00 peak (586), 21:00 next (572); Bader agreed"
+    "at": "2026-11-30T21:00 Asia/Kuwait",
+    "note": "keeps the earlier bold cover (Bader 30 Nov: don't change it); repo carousel/ has the new hook cover"
+   }
   }
  }
 }

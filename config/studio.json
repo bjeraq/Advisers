@@ -923,7 +923,7 @@
     },
     {
       "number": 20,
-      "status": "🟢 ready — final 720 + carousel done, scheduled on Metricool: reel Mon 30 Nov 20:00, carousel 21:00 (Kuwait)",
+      "status": "🔵 published (Bader 30 Nov) — reel Mon 30 Nov 13:00, carousel 21:00 Kuwait via Metricool",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -948,10 +948,11 @@
       "cover": "tools/studio/episodes/marvell-2026-11-27/cover/cover_reel.png",
       "captions": "tools/studio/episodes/marvell-2026-11-27/captions.md",
       "scheduled": {
-        "reel": "2026-11-30T20:00+03:00 (Metricool 447302092)",
-        "carousel": "2026-11-30T21:00+03:00 (Metricool 447298978)"
+        "reel": "2026-11-30T13:00+03:00 (Metricool 447415755, moved from 20:00 at Bader's request)",
+        "carousel": "2026-11-30T21:00+03:00 (Metricool 447298978, earlier bold cover kept — Bader 30 Nov)"
       },
-      "cost": "~225 Higgsfield credits"
+      "cost": "~225 Higgsfield credits",
+      "published_at": "2026-11-30"
     },
     {
       "number": 21,

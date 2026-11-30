@@ -890,7 +890,7 @@
       "lines": "tools/studio/episodes/rule-72-2026-11-28/lines.json",
       "keyframe_job": "a29dd145-da55-4af0-9c23-28193f564ddf",
       "notes": "مثال 8% توضيحي مو مضمون؛ التضخم بالكويت ~2.2% (يوليو 2026). حبة «معلومة عامة مو توصية • الأرباح مو مضمونة»، بدون شارة أسعار. ميزانية ~190 كريدت (تنبيه قبل 200).",
-      "status": "🟢 ready — Bader 30 Nov: no notes, publish date to be chosen",
+      "status": "🔵 published (scheduled on Metricool by Bader's request 30 Nov)",
       "ready": true,
       "stills": "tools/studio/episodes/rule-72-2026-11-28/stills.json",
       "deliver": {
@@ -898,7 +898,20 @@
         "cover": "tools/studio/episodes/rule-72-2026-11-28/cover/cover_reel.png",
         "carousel_zip": "tools/studio/episodes/rule-72-2026-11-28/rule72_carousel.zip"
       },
-      "credits_used": "~190 (audio ~30 + stills ~25 + intone ~135)"
+      "credits_used": "~190 (audio ~30 + stills ~25 + intone ~135)",
+      "published": true,
+      "published_at": "2026-12-01 Asia/Kuwait (Instagram reel 09:30, carousel 11:30)",
+      "metricool": {
+        "reel_post_id": 448404499,
+        "reel_uuid": "3463686935237181498",
+        "carousel_post_id": 448405748,
+        "carousel_uuid": "-6394331441831197654",
+        "brand": 8280226
+      },
+      "media": {
+        "video": "d14d003f-a496-4f2f-8d66-dc46601f1322",
+        "cover": "1a917b74-b019-4db0-9e9c-7edbd73a7a98"
+      }
     },
     {
       "number": 15,

@@ -41,5 +41,32 @@
     "job": "4b8965c5-b636-4b16-ad9f-31f57216d17f",
     "shot": "gazelle to camera, juice, camel blurred behind",
     "use": "intone line 09 (closing) + question card"
+  },
+  "_video_v1": {
+    "note": "Bader 30 Nov: stills all fine -> video. intone 480p 9:16. Quote: clip A 7.2 s = 24 cr (~3.3 cr/s). Est total ~120 cr.",
+    "A_hook01": {
+      "job": "aab9f6ac-4164-4a77-81e6-d8652adda8f9",
+      "char": "s4 87a72dd9",
+      "loc": "s1 b0b5b465",
+      "audio": "01 f9d4c16b"
+    },
+    "B_camel02": {
+      "job": "850a1e2f-0675-4a66-bf6d-e0a9d2d3d4ee",
+      "char": "s2 5e81766a",
+      "loc": "s2 5e81766a",
+      "audio": "02J media 1c2ba22a"
+    },
+    "C_gz04_06": {
+      "job": "ff3e98a5-a9c6-4161-9858-b073fe460236",
+      "char": "s4",
+      "loc": "s4",
+      "audio": "04 8896db5b + 06 9eadfcb6"
+    },
+    "D_close09": {
+      "job": "1e97095a-5207-4a4c-8135-09e696e910b5",
+      "char": "s4",
+      "loc": "s6 4b8965c5",
+      "audio": "09 e46fdae9"
+    }
   }
 }

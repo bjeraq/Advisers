@@ -73,8 +73,8 @@
   "l11": {
    "speaker": "whales",
    "voice": "Ian",
-   "audio": "src/e20/lines/11.mp3",
-   "text": "يا اللي عندك سهم مارفل: جاوبت على الثلاث أسئلة؟ شنو قرارك قبل الثلاثاء؟ اكتب لنا بالكومنتات."
+   "audio": "src/e20/lines/11B.mp3",
+   "text": "وإنت، شنو قرارك؟ تشتري مارفل قبل النتايج، ولا ما تشتريها؟ اكتب لنا بالكومنتات."
   }
  },
  "graphics": {},
@@ -162,13 +162,13 @@
    "bottom": 904,
    "lines": [
     [
-     "عندك مارفل؟",
+     "وإنت شنو قرارك؟",
      30,
      "bold",
      "white"
     ],
     [
-     "شنو قرارك قبل الثلاثاء؟",
+     "تشتري مارفل قبل النتايج ولا لا؟",
      28,
      "bold",
      "light_teal"
@@ -292,15 +292,15 @@
    "type": "lipsync",
    "line": "l11",
    "video": {
-    "draft": "src/e20/j11.mp4",
-    "final": "src/e20/j11.mp4"
+    "draft": "src/e20/j11b.mp4",
+    "final": "src/e20/j11b.mp4"
    },
    "card": {
     "name": "cta",
     "at": "cue",
-    "cue": "شنو"
+    "cue": "قرارك"
    },
-   "captions_until_cue": "شنو"
+   "captions_until_cue": "قرارك"
   }
  ],
  "generation": {
@@ -346,6 +346,38 @@
    "verify_min": 0.87,
    "audio_tempo": "1.000 on every scene (no slowed audio)"
   },
-  "credits": "~195 Higgsfield (audio ~45, images ~10, video 141; refused intone jobs refunded)"
+  "credits": "~225 Higgsfield (audio ~48, images ~10, video ~171; refused intone jobs refunded)",
+  "intone_jerboa_11B": {
+   "job": "d763807e-63ad-438f-bbd1-fad1976a06d2",
+   "line": "11B",
+   "character": "turnaround 68f65514",
+   "location": "still j2 58a29bbe",
+   "audio": "2f80b56c",
+   "cut": "whole clip pre-sped x0.85 (F 0.835, audio tempo 1.0)",
+   "quote": "~30"
+  },
+  "final720": {
+   "media_id": "884fa87f-3e35-4bb3-ad7d-683ea5ab2c4e",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/884fa87f-3e35-4bb3-ad7d-683ea5ab2c4e.mp4",
+   "duration_s": 96.0,
+   "verify_min": 0.87,
+   "note": "Bader 30 Nov: closing asks every viewer (buy before earnings or not) -> 11B + new cta card; rest = draft v1"
+  },
+  "carousel": {
+   "slides": 8,
+   "zip": "marvell_carousel.zip",
+   "note": "slide 6 for non-holders (Bader 30 Nov)"
+  },
+  "metricool": {
+   "reel": {
+    "id": 447302092,
+    "at": "2026-11-30T20:00 Asia/Kuwait"
+   },
+   "carousel": {
+    "id": 447298978,
+    "at": "2026-11-30T21:00 Asia/Kuwait"
+   },
+   "why": "Metricool best time Monday: 20:00 peak (586), 21:00 next (572); Bader agreed"
+  }
  }
 }

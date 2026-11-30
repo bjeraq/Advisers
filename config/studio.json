@@ -923,7 +923,7 @@
     },
     {
       "number": 20,
-      "status": "🟠 draft 720 v1 sent to Bader 29 Nov (96 s) — waiting notes",
+      "status": "🟢 ready — final 720 + carousel done, scheduled on Metricool: reel Mon 30 Nov 20:00, carousel 21:00 (Kuwait)",
       "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
       "ticker": "NASDAQ:MRVL",
       "session_date": "2026-11-29",
@@ -934,15 +934,24 @@
       "dossier": "plans/2026-12-W49/20-marvell-earnings/dossier.md",
       "cast": "الجربوع (Ian، شفاه intone بورقة الشخصية) • الهدهد (Raina، seedance والمنقار مع الصوت)",
       "cost_target": 180,
-      "notes": "29 Nov: Bader picked hook C. Feedback: good info but no goal, it doesn't help the viewer decide. Rewrite: Marvell = signal of big-tech AI spending (hook C) + 3 questions for holders before Tuesday (why did you buy / can you take a big overnight move / which number to watch: Q4 guide vs ~3.74B).",
+      "notes": "Hook C. Script v2.1 (what Marvell makes vs Nvidia, 3 questions). Bader 30 Nov: closing asks every viewer whether they buy before earnings (11B) + carousel slide for non-holders. Lexicon: شَرْكَه (fatha), تقريرها not كلامها, تْطالِع.",
       "approved_script_at": "2026-11-29",
       "price_check": "2026-11-29: MRVL 140.54 (unchanged since Fri close, weekend); compliance compliant (universe asof 2026-11-06)",
       "episode_dir": "tools/studio/episodes/marvell-2026-11-27/",
-      "video_media_id": "cae35c29-1d19-430a-b784-2db607dd5254",
-      "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/cae35c29-1d19-430a-b784-2db607dd5254.mp4",
+      "video_media_id": "884fa87f-3e35-4bb3-ad7d-683ea5ab2c4e",
+      "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/884fa87f-3e35-4bb3-ad7d-683ea5ab2c4e.mp4",
       "resolution": "720x1280 (intone 480 + seedance 480 assembled at 720)",
-      "duration_s": 96.3,
-      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7)"
+      "duration_s": 96.0,
+      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7)",
+      "ready": true,
+      "carousel": "tools/studio/episodes/marvell-2026-11-27/carousel.json",
+      "cover": "tools/studio/episodes/marvell-2026-11-27/cover/cover_reel.png",
+      "captions": "tools/studio/episodes/marvell-2026-11-27/captions.md",
+      "scheduled": {
+        "reel": "2026-11-30T20:00+03:00 (Metricool 447302092)",
+        "carousel": "2026-11-30T21:00+03:00 (Metricool 447298978)"
+      },
+      "cost": "~225 Higgsfield credits"
     },
     {
       "number": 21,

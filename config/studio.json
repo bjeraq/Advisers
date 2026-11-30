@@ -1058,7 +1058,7 @@
     },
     {
       "number": 25,
-      "status": "🔵 published (scheduled on Metricool by Bader's request 30 Nov: reel 09:30 Kuwait; carousel time pending Bader)",
+      "status": "🔵 published (scheduled on Metricool by Bader's request 30 Nov: reel 09:30, carousel 16:00 Kuwait)",
       "ready": true,
       "slug": "aramco-ipo-2026-11-29",
       "title": "أرامكو: أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟",
@@ -1078,7 +1078,7 @@
       "cover": "tools/studio/episodes/aramco-ipo-2026-11-29/cover/cover_reel.png",
       "publish_suggestion": "Sunday 6 Dec 2026 ~8:30pm Kuwait (not right after ep23 car format; first Saudi trading day of the week). Re-check Aramco price from two sources on the day.",
       "credits": "~200 Higgsfield",
-      "published_at": "2026-11-30 09:30 Asia/Kuwait (Instagram Reel, Metricool id 447193900 uuid 6764146825651179285)",
+      "published_at": "2026-11-30 Asia/Kuwait — Instagram Reel 09:30 (Metricool id 447193900) + carousel 16:00 (id 447200465)",
       "metricool": {
         "reel_post_id": 447193900,
         "brand": 8280226,
@@ -1090,7 +1090,8 @@
           "38e79cbd",
           "63960db3",
           "090f6f40"
-        ]
+        ],
+        "carousel_post_id": 447200465
       }
     }
   ],

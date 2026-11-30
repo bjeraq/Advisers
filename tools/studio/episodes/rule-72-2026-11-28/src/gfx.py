@@ -72,10 +72,10 @@ def compare(stage=4):
         d.rounded_rectangle((x0,y-55,x1,y+55),28,fill=col)
         line(d,x1-25,y,[str(yrs),unit],f(48),(20,20,20),anchor='right')
         d.text((x0-30,y),pct,font=f(70),fill=col,anchor='rm')
-    bar(700,'4%',18,'سنة',GREY)
-    if stage>=2: bar(980,'8%',9,'سنين',TEAL)
-    if stage>=3: line(d,540,1260,['ضاعفت الربح = نص المدة'],f(62),GOLD)
-    if stage>=4: line(d,540,1420,['السر: تبدأ مبكّر'],f(80),WHITE)
+    bar(600,'4%',18,'سنة',GREY)
+    if stage>=2: bar(830,'8%',9,'سنين',TEAL)
+    if stage>=3: line(d,540,1040,['ضاعفت الربح = نص المدة'],f(62),GOLD)
+    if stage>=4: line(d,540,1190,['السر: تبدأ مبكّر'],f(80),WHITE)
     im.save(G+('/compare_4_8.png' if stage==4 else f'/compare_{stage}.png'))
 
 def inflation_card():

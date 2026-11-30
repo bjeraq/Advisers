@@ -1007,10 +1007,21 @@
       "format": "مقهى بين صديقين",
       "cast": "القنفذ (voices_elevenlabs.mazloum، شفاه) • الجمل (ما له صوت بإلفن لابز — يتقرر ببوابة الأصوات)",
       "cost_target": "~190",
-      "notes": "29 نوفمبر: السكريبت انعرض على بدر بالشات وينطر اختيار الهوك والملاحظات. سطر 7 «إيه» → «نعم» (rules.kuwaiti_spelling_tts). لا كريدت قبل الموافقة. | بدر 29 نوفمبر (ملاحظات 1): الهوك A. سطر 3 يشرح الشركة أكثر (المبيعات، خدمة العملاء، التسويق، سلاك) كصوت فوق رسمة شاشة كاملة. سطر 9 «صعدت سيلزفورس… وبعدها خسرتها كلها». ينطر موافقة على النسخة المعدلة.",
-      "status": "🟠 notes applied — waiting Bader OK on revised lines",
+      "notes": "29 نوفمبر: السكريبت انعرض على بدر بالشات وينطر اختيار الهوك والملاحظات. سطر 7 «إيه» → «نعم» (rules.kuwaiti_spelling_tts). لا كريدت قبل الموافقة. | بدر 29 نوفمبر (ملاحظات 1): الهوك A. سطر 3 يشرح الشركة أكثر (المبيعات، خدمة العملاء، التسويق، سلاك) كصوت فوق رسمة شاشة كاملة. سطر 9 «صعدت سيلزفورس… وبعدها خسرتها كلها». ينطر موافقة على النسخة المعدلة. | بدر 30 نوفمبر: سطر 3 يبدأ مباشرة «سيلزفورس تبيع برامج للشركات…»، واعتمد الباقي → السكريبت معتمد، نبدأ الإنتاج (بوابة الأصوات).",
+      "status": "🟠 voice gate — hedgehog lines + 4 camel voice options sent to Bader 30 Nov",
       "ready": false,
-      "hook": "A"
+      "hook": "A",
+      "script_approved": "2026-11-30",
+      "episode_dir": "tools/studio/episodes/crm-2026-11-27/",
+      "elevenlabs_flow": "3yzmghBsFLUxfnhLmEI4",
+      "camel_voice_options": {
+        "1": "designed preview QQzKIxiIvRW4drWwchtz",
+        "2": "designed preview hi8EBRjnbRENentN9Sn0",
+        "3": "designed preview fCJHSn1LoZwANtZOed82",
+        "4": "Yousuf Emirati WcswLmU3iGeMrhxfWXKN (library)",
+        "note": "كل الأصوات الكويتية بالمكتبة محجوزة لشخصيات ثانية (أبو صقر=الضب، جاسم=الثعلب، أبو سالم=القاضي، محمد=الصقر/الحصان، مصطفى مرفوض). الخيارات 1-3 أصوات مصممة تنحفظ بعد اختيار بدر."
+      },
+      "price_check": "30 Nov 08:00 UTC: CRM last close still 198.21 (27 Nov), no change"
     },
     {
       "number": 23,

@@ -65,17 +65,18 @@ def doubling():
         line(d,540,1800,['مثال بربح','8%','بالسنة — الأرباح مو مضمونة'],f(36,FM),GREY)
         im.save(G+f'/doubling_{n}.png')
 
-def compare():
+def compare(stage=4):
     im,d=canvas(); line(d,540,330,['كم سنة لين تتضاعف؟'],f(64),WHITE)
     def bar(y,pct,yrs,unit,col):
         w=int(700*yrs/18); x1=960; x0=x1-w
         d.rounded_rectangle((x0,y-55,x1,y+55),28,fill=col)
         line(d,x1-25,y,[str(yrs),unit],f(48),(20,20,20),anchor='right')
         d.text((x0-30,y),pct,font=f(70),fill=col,anchor='rm')
-    bar(700,'4%',18,'سنة',GREY); bar(980,'8%',9,'سنين',TEAL)
-    line(d,540,1260,['ضاعفت الربح = نص المدة'],f(62),GOLD)
-    line(d,540,1420,['السر: تبدأ مبكّر'],f(80),WHITE)
-    im.save(G+'/compare_4_8.png')
+    bar(700,'4%',18,'سنة',GREY)
+    if stage>=2: bar(980,'8%',9,'سنين',TEAL)
+    if stage>=3: line(d,540,1260,['ضاعفت الربح = نص المدة'],f(62),GOLD)
+    if stage>=4: line(d,540,1420,['السر: تبدأ مبكّر'],f(80),WHITE)
+    im.save(G+('/compare_4_8.png' if stage==4 else f'/compare_{stage}.png'))
 
 def inflation_card():
     ov=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
@@ -107,5 +108,23 @@ def board(S):
         d.text((x+pw-6,y+ph+34),c,font=f(19,FM),fill=(240,240,240),anchor='rm',direction='rtl',language='ar')
     b.save(os.path.join(R,'..','stills_board.jpg'),quality=88)
 
+def overlays():
+    """Transparent full-frame cards for build.py extra_cards (ov/<name>.png), both sizes."""
+    def ov_card(rows,y=230,sz=56,bg=(14,40,52,215)):
+        im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im); h=100*len(rows)+50
+        d.rounded_rectangle((90,y,990,y+h),36,fill=bg)
+        for i,segs in enumerate(rows): line(d,540,y+75+i*100,segs,f(sz),WHITE)
+        return im
+    out={'g_hook':ov_card([['تضخم','3%','= نص القيمة بـ','24','سنة']]),
+         'g_rule':ov_card([['72','÷ نسبة الربح بالسنة'],['=','سنين المضاعفة']]),
+         'g_infl':Image.open(G+'/inflation_card.png'),
+         'g_q':ov_card([['سؤال: ربح','6%','بالسنة'],['بعد كم سنة تتضاعف؟'],['اكتب الجواب بالكومنتات']],y=1090)}
+    for n in (1,2,3,4): out[f'g_dbl{n}']=Image.open(G+f'/doubling_{n}.png').convert('RGBA')
+    for n in (2,3,4): out[f'g_cmp{n}']=Image.open(G+(f'/compare_{n}.png' if n<4 else '/compare_4_8.png')).convert('RGBA')
+    for res,(w,h) in {'1080':(1080,1920),'720':(720,1280)}.items():
+        dd=os.path.join(G,'ov'+res); os.makedirs(dd,exist_ok=True)
+        for k,im in out.items(): im.resize((w,h),Image.LANCZOS).save(os.path.join(dd,k+'.png'))
+
 if __name__=='__main__':
-    calculator(); doubling(); compare(); inflation_card(); board(sys.argv[1])
+    calculator(); doubling(); [compare(i) for i in (1,2,3,4)]; inflation_card(); overlays()
+    if len(sys.argv)>1: board(sys.argv[1])

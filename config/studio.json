@@ -890,8 +890,9 @@
       "lines": "tools/studio/episodes/rule-72-2026-11-28/lines.json",
       "keyframe_job": "a29dd145-da55-4af0-9c23-28193f564ddf",
       "notes": "مثال 8% توضيحي مو مضمون؛ التضخم بالكويت ~2.2% (يوليو 2026). حبة «معلومة عامة مو توصية • الأرباح مو مضمونة»، بدون شارة أسعار. ميزانية ~190 كريدت (تنبيه قبل 200).",
-      "status": "🟠 in production — audio gate waiting for Bader",
-      "ready": false
+      "status": "🟠 in production — audio approved 30 Nov; stills board waiting for Bader",
+      "ready": false,
+      "stills": "tools/studio/episodes/rule-72-2026-11-28/stills.json"
     },
     {
       "number": 15,

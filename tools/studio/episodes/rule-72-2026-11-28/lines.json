@@ -215,7 +215,16 @@
   "_review_4": "Bader 29 Nov: 07E and 07F fine except «مبجر» (voice adds a sound). Spelling per Bader: مبَجِّرْ (fatha on ب, shadda+kasra on ج, sukun on ر). G = Abu Saqr, H = Jassim, rest of line copied verbatim.",
   "_review_5": "Bader 30 Nov: camel voice = Jassim Almathkour (lB6K69u17Gb2FSiT9pVV, ElevenLabs direct eleven_v4) for this episode. 05 = 05F. Camel lines 02/03/08 regenerated in Jassim (verbatim text). Bader felt «يعني الفرق بالنسبة الصغيرة… يصير فرق كبير مع الوقت» is a wrong sentence: 07I «يعني فرق بسيط بالربح… يصير فرق كبير مع الوقت», 07J «يعني أربعة بالمية زيادة بالربح… تختصر عليج تسع سنين».",
   "picks": {
-    "05": "05F"
+    "01": "01",
+    "02": "02J",
+    "03": "03K",
+    "04": "04",
+    "05": "05F",
+    "06": "06",
+    "07": "07K",
+    "08": "08J",
+    "09": "09"
   },
-  "_review_6": "Bader 30 Nov: 07 = say 4% -> 18 years, then 8% -> 9 years, i.e. half the time, in a better way -> 07K. 03 unclear: he divided 72 by the amount (1000) -> 03K says «على نسبة الربح بالسنة… مو على المبلغ» + calculator graphic graphics/calculator_72.png (72 ÷ 8 = 9) shown with line 05."
+  "_review_6": "Bader 30 Nov: 07 = say 4% -> 18 years, then 8% -> 9 years, i.e. half the time, in a better way -> 07K. 03 unclear: he divided 72 by the amount (1000) -> 03K says «على نسبة الربح بالسنة… مو على المبلغ» + calculator graphic graphics/calculator_72.png (72 ÷ 8 = 9) shown with line 05.",
+  "_review_7": "Bader 30 Nov: «كل شيء تمام» — audio gate approved with picks above + calculator graphic."
 }

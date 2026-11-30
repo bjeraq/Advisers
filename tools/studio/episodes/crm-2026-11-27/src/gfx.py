@@ -38,21 +38,21 @@ TILES=[('المبيعات','يتابعون كل عميل وكل صفقة',icon_s
        ('خدمة العملاء','يردون على الشكاوي',icon_service),
        ('التسويق','يرسلون العروض',icon_marketing)]
 def tile(d,i,label,sub,ic,on=True):
-    y0=470+i*300; c=WHITE if on else GREY
-    d.rounded_rectangle((110,y0,970,y0+250),40,fill=TILE if on else (20,48,60))
-    ic(d,820,y0+120,TEAL if on else GREY)
-    txt(d,(640,y0+95),label,f(64),c,anchor='rm'); txt(d,(640,y0+175),sub,f(42,FM),GREY if not on else (200,215,220),anchor='rm')
+    y0=420+i*255; c=WHITE if on else GREY
+    d.rounded_rectangle((110,y0,970,y0+220),40,fill=TILE if on else (20,48,60))
+    ic(d,820,y0+110,TEAL if on else GREY)
+    txt(d,(640,y0+80),label,f(64),c,anchor='rm'); txt(d,(640,y0+160),sub,f(42,FM),GREY if not on else (200,215,220),anchor='rm')
 def steps():
     for n in range(1,4):
         im,d=base()
         for i,(a,b,ic) in enumerate(TILES[:n]): tile(d,i,a,b,ic)
-        if n==3: txt(d,(540,1440),'كله على الإنترنت بمكان واحد',f(54),GOLD)
+        if n==3: txt(d,(540,1220),'كله على الإنترنت بمكان واحد',f(54),GOLD)
         im.save(f'{G}/l03_step{n}.png')
     im,d=base(title=False)
     txt(d,(540,330),'وعندها بعد',f(60,FM),WHITE)
-    icon_chat(d,540,700,TEAL)
-    txt(d,(540,1000),'سلاك',f(110),WHITE); d.text((540,1130),'Slack',font=f(70,FM),fill=GOLD,anchor='mm')
-    txt(d,(540,1270),'برنامج المحادثات اللي تستخدمه شركات وايد',f(46,FM),(200,215,220))
+    icon_chat(d,540,620,TEAL)
+    txt(d,(540,880),'سلاك',f(110),WHITE); d.text((540,1000),'Slack',font=f(70,FM),fill=GOLD,anchor='mm')
+    txt(d,(540,1110),'برنامج المحادثات اللي تستخدمه شركات وايد',f(46,FM),(200,215,220))
     im.save(f'{G}/l03_step4_slack.png')
     im,d=base(title=False)
     txt(d,(540,330),'شلون تربح؟',f(66),WHITE)

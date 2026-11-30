@@ -20,10 +20,15 @@
    "audio": "src/ep22/lines/02_qunfudh.mp3",
    "text": "يا جمل، أنا شغلتي أدوّر الأسهم الزينة اللي نزلت. ولقيت سيلزفورس: نازلة ربع قيمتها من بداية السنة. مظلومة ولا تستاهل؟"
   },
-  "l03": {
+  "l03a": {
    "speaker": "saboor",
-   "audio": "src/ep22/lines/03_jamal.mp3",
-   "text": "سيلزفورس تبيع برامج للشركات تنظّم شغلها ويا عملاءها: فريق المبيعات يتابع كل عميل وكل صفقة، وخدمة العملاء ترد على الشكاوي، والتسويق يرسل العروض. كله على الإنترنت بمكان واحد. وعندها بعد سلاك، برنامج المحادثات اللي تستخدمه شركات وايد. وكل موظف يستخدم البرنامج، شركته تدفع عنه اشتراك."
+   "audio": "src/ep22/lines/03a_jamal.mp3",
+   "text": "سيلزفورس تبيع برامج للشركات تنظّم شغلها ويا عملاءها: فريق المبيعات يتابع كل عميل وكل صفقة،"
+  },
+  "l03b": {
+   "speaker": "saboor",
+   "audio": "src/ep22/lines/03b_jamal.mp3",
+   "text": "وخدمة العملاء ترد على الشكاوي، والتسويق يرسل العروض. كله على الإنترنت بمكان واحد. وعندها بعد سلاك، برنامج المحادثات اللي تستخدمه شركات وايد. وكل موظف يستخدم البرنامج، شركته تدفع عنه اشتراك."
   },
   "l04": {
    "speaker": "mazloum",
@@ -57,8 +62,8 @@
   },
   "l10": {
    "speaker": "mazloum",
-   "audio": "src/ep22/lines/10_qunfudh.mp3",
-   "text": "يا اللي عندك سهم سيلزفورس: الذكاء الاصطناعي بيقويها ولا بيضرها؟ اكتب لنا رايك."
+   "audio": "src/ep22/lines/10B_qunfudh.mp3",
+   "text": "وإنت شرايك؟ الذكاء الاصطناعي بيقوي سيلزفورس… ولا بيضرها؟ اكتب لنا رايك."
   }
  },
  "graphics": {},
@@ -87,7 +92,7 @@
   "c_price": {
    "kind": "card",
    "accent": "red",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
      "سيلزفورس (CRM) • 198$",
@@ -122,7 +127,7 @@
   "c_fear": {
    "kind": "card",
    "accent": "red",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
      "خوف السوق:",
@@ -141,7 +146,7 @@
   "c_agent": {
    "kind": "card",
    "accent": "teal",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
      "إيجنت فورس (Agentforce)",
@@ -160,7 +165,7 @@
   "c_date": {
    "kind": "card",
    "accent": "gold",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
      "النتايج: الأربعاء 2 ديسمبر",
@@ -179,7 +184,7 @@
   "c_exp": {
    "kind": "card",
    "accent": "teal",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
      "المتوقع: 11.42 إلى 11.50 مليار $",
@@ -198,7 +203,7 @@
   "c_aug": {
    "kind": "card",
    "accent": "red",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
      "أغسطس: +22.6% بيوم واحد",
@@ -217,17 +222,17 @@
   "c_q": {
    "kind": "card",
    "accent": "gold",
-   "y": 0.24,
+   "y": 0.185,
    "lines": [
     [
-     "عندك سيلزفورس؟",
+     "وإنت شرايك؟",
      34,
      "bold",
      "white"
     ],
     [
-     "الذكاء الاصطناعي يقويها ولا يضرها؟ ↓",
-     26,
+     "الذكاء الاصطناعي يقوي سيلزفورس ولا يضرها؟ ↓",
+     24,
      "bold",
      "light_teal"
     ]
@@ -270,18 +275,23 @@
    ]
   },
   {
+   "id": "what_cam",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l03a",
+   "video": {
+    "draft": "src/ep22/r_l03a.mp4",
+    "final": "src/ep22/r_l03a.mp4"
+   }
+  },
+  {
    "id": "what",
    "type": "still_vo",
-   "line": "l03",
-   "image": "src/ep22/gfx/l03_step1.png",
-   "duration": 23.2,
-   "delay": 0.3,
+   "line": "l03b",
+   "image": "src/ep22/gfx/l03_step2.png",
+   "duration": 15.4,
+   "delay": 0.15,
    "extra_cards": [
-    {
-     "name": "g2",
-     "cue": "وخدمة",
-     "fade": 0.2
-    },
     {
      "name": "g3",
      "cue": "والتسويق",
@@ -298,7 +308,7 @@
      "fade": 0.2
     }
    ],
-   "captions_until_cue": "سيلزفورس"
+   "captions_until_cue": "وخدمة"
   },
   {
    "id": "why",
@@ -425,5 +435,8 @@
   },
   "hedgehog_char": "676f84cd (crop of s5)",
   "camel_char": "s4 74e0dfbe"
+ },
+ "_review": {
+  "draft1_bader": "30 Nov: (1) camel must be on camera before the big graphic -> l03a lipsync then graphic; (2) no text overlap (graphic line vs disclaimer); (3) cards must not cover camel's head -> y 0.185; (4) closing asks everyone, not stock holders."
  }
 }

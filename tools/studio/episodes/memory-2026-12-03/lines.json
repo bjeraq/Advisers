@@ -58,6 +58,18 @@
         "job": "23e89f0c-c35f-4f49-bee2-889163abb996",
         "dur": 17.08,
         "audio": "lines/03_optC_Yara-old.mp3"
+      },
+      "rejected_ABC": "Bader 1 Dec: A/B/C all sound Emirati — wants Kuwaiti",
+      "design_round1": {
+        "desc": "Kuwaiti woman ~40, warm confident lively (eleven_ttv_v3, guidance 30)",
+        "1": "jN8FbekfXpbtHm2WOM7i",
+        "2": "sjxDVArr7tWbJXOXnWr5",
+        "3": "7qFUWyWW8ZBU4PT8gVW2",
+        "files": [
+          "lines/03_design1.mp3",
+          "lines/03_design2.mp3",
+          "lines/03_design3.mp3"
+        ]
       }
     }
   }

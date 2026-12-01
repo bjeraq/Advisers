@@ -78,7 +78,15 @@
         "generation": "Pej7wnvDsBlnxNXEBqwo",
         "dur": 12.4,
         "audio": "lines/03_optD_Maryam.mp3",
-        "note": "only Kuwaiti female in EL library; near-identical to gazelle's Maryam Essa (w0uhBAmNIG5kUDeaFEsA)"
+        "note": "only Kuwaiti female in EL library; near-identical to gazelle's Maryam Essa (w0uhBAmNIG5kUDeaFEsA)",
+        "verdict": "Bader 1 Dec: possible, but sounds ~15-16 and too excited; wants older and calmer"
+      },
+      "D2": {
+        "voice_id": "3AH0h1SXwwhE8vUUWuQW",
+        "tag": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited]",
+        "generation": "IX0caNxRWHb3j4SPVwKI",
+        "dur": 12.8,
+        "audio": "lines/03_optD2_Maryam-calm.mp3"
       }
     }
   }

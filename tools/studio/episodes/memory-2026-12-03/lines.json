@@ -1,0 +1,64 @@
+{
+  "_comment": "Episode 23 memory stocks - audio gate take 1 (1 Dec 2026). Tortoise=asasi RAED IK7YYZcSpmlkjKrQxbSn, ElevenLabs direct eleven_v4, needs +3..+5 dB in mix. Flamingo voice pending Bader: optA Yara Soft&Calm (EL JpgAFkHByDkdB64SHJSU), optB Hala (EL 2aVe3IK7dgUBaUTdfarw), optC old Yara (Higgsfield preset fd25dc29, text2speech_v2 elevenlabs). Designed voices from voice_design_2026-11-25 (suyula a/b/c) no longer resolve in the workspace. Line 08 recorded with the proposed price-update wording (كم يوم). ElevenLabs flow BBY8LRjONwyzNtqSpxaf.",
+  "hook": "C",
+  "data_date": "2026-11-30",
+  "lines": {
+    "02": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "vOeCzlVwaqoQD5L13cxe",
+      "dur": 5.96,
+      "text": "[strong Kuwaiti accent] يا فلامنغو، إنتي اللي تراقبين وين تروح الفلوس. شِنُو صار يوم الجمعة بأسهم الذاكرة؟",
+      "audio": "lines/02.mp3"
+    },
+    "04": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "j1GiuL3djvPydXVnsjCX",
+      "dur": 1.15,
+      "text": "[strong Kuwaiti accent] ليش؟",
+      "audio": "lines/04.mp3"
+    },
+    "06": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "A2nUEaB5f94hhaGQCxRd",
+      "dur": 1.8,
+      "text": "[strong Kuwaiti accent] وشكثر نِزِلَت قبلها؟",
+      "audio": "lines/06.mp3"
+    },
+    "08": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "fZej4Z1BOJ9SboDXcSI2",
+      "dur": 12.28,
+      "text": "[strong Kuwaiti accent] يعني شهر كله أحمر، وبعدها كم يوم أخضر. أنا شايب وشفت وايد: كم يوم ما يكفون. ننطر نتايج مايكرون يوم سبعتعش ديسمبر، وهناك نعرف الصج.",
+      "audio": "lines/08.mp3"
+    },
+    "03_options": {
+      "speaker": "suyula",
+      "text": "[strong Kuwaiti accent] الفلوس دخلت بقوة على أسهم الذاكرة. سانديسك صِعَد ستعش بالمِيّة بيوم واحد، ومايكرون قريب ثمانية بالمِيّة. وهذيل يصنعون الذاكرة اللي تحتاجها أجهزة الذكاء الاصطناعي.",
+      "A": {
+        "voice": "Yara - Soft & Calm (EL)",
+        "voice_id": "JpgAFkHByDkdB64SHJSU",
+        "generation": "NPltMKeYv6HanVkyXBDJ",
+        "dur": 12.67,
+        "audio": "lines/03_optA_Yara-EL.mp3"
+      },
+      "B": {
+        "voice": "Hala (EL)",
+        "voice_id": "2aVe3IK7dgUBaUTdfarw",
+        "generation": "x8PbCrIyy5D2OrG2x9V7",
+        "dur": 12.28,
+        "audio": "lines/03_optB_Hala.mp3"
+      },
+      "C": {
+        "voice": "Yara (Higgsfield preset, flamingo's voice since ep 4)",
+        "voice_id": "fd25dc29-6495-5df3-9332-26bb58fdd575",
+        "job": "23e89f0c-c35f-4f49-bee2-889163abb996",
+        "dur": 17.08,
+        "audio": "lines/03_optC_Yara-old.mp3"
+      }
+    }
+  }
+}

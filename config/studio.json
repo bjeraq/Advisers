@@ -1068,9 +1068,10 @@
       "cast": "السلحفاة الشايب (RAED، شفاه، +3 إلى +5 dB) • الفلامنغو (صوت فوق الحركة، الصوت ينعتمد ببوابة الأصوات)",
       "format": "بالسيارة على شارع الخليج بالليل",
       "notes": "MU وSNDK متوافقين (universe_us.csv 2026-11-06). أسعار سانديسك بعد تجزئة 8 إلى 1. «تجربة» كيوكسيا–إنفيديا مو «صفقة». لا «طارت». قبل التسجيل نحدّث الأسعار ونسب الشهر. ميزانية ~180 كريدت.",
-      "status": "🟠 script v2 (Bader notes 30 Nov, hook C) — waiting closing pick + approval (no credits spent)",
+      "status": "🟠 script approved 1 Dec; audio gate take 1 sent (tortoise lines + 3 flamingo voice options) — waiting Bader",
       "ready": false,
-      "hook": "C"
+      "hook": "C",
+      "lines": "tools/studio/episodes/memory-2026-12-03/lines.json"
     },
     {
       "number": 24,

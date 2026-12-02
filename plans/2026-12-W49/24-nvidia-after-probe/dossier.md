@@ -94,3 +94,15 @@ Compliance: `data/universe_us.csv` lists **NVDA as `compliant`** ("اجتاز ف
 - The record and drawdown math uses TradingView closes from 1 Oct onward. Sources agree the record close was 6 Oct.
 - Do not use «طارت» for the 31% rise. Use «ارتفع 31%» or «صعد 31% بيوم واحد».
 - No personal allegations about Huang, and no accusations against the company. Every regulatory item needs «ما فيه نتيجة معلنة».
+
+## Update Wed 2 Dec 2026 (after the first Congress session)
+- **Mon 1 Dec: Huang answered questions from two House committees (Foreign Affairs, and the Select Committee on the CCP) in a closed-door session of about 11–12 hours.** Top Republicans on both committees signalled they were not satisfied; Rep. Meeks said he would need to reappear "in some form". General counsel Tim Teter was due before the House committees on 2 Dec.
+  - https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061
+  - https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/
+  - https://www.news10.com/news/national/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated/
+- **Next: a public Senate Banking Committee hearing on Thu 3 Dec** (most reports; one CNBC snippet says 2 Dec).
+- **Wording rule (unchanged, stricter now):** coverage of the session includes personal-life statements and spy allegations. **Do not mention any of it.** On air only: «الكونغرس بدا يسأل هالأسبوع، وللحين ما خلص».
+- **Price:** Mon 30 Nov close 152.55; **Tue 1 Dec close 156.67 (+2.70%)**, after a Semafor report that a US government stake in Nvidia is being floated (early stage, not raised with Nvidia, no agreement). Single source: do not use on air. 156.67 / 239.24 = **−34.5% below the record close**.
+  - https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-2-2026/
+  - https://stockanalysis.com/stocks/nvda/history/
+- No official SEC or Nvidia statement on the Reuters report so far.

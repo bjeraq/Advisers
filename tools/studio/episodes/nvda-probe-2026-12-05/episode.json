@@ -1,0 +1,470 @@
+{
+ "_comment": "Episode 24 (W49): Nvidia after the probe — majlis hall. Voices: falcon Mohamed (ElevenLabs), dhub Abu Saqr (ElevenLabs), fox Arthur (Higgsfield elevenlabs_v4, Bader 4 Dec), judge Abu Salem (ElevenLabs). Lipsync intone 480 only for fox (01B+06B, one clip cut by cut_lines) and judge (07). Falcon = ep7 intro push-in + falcon still (VO). Dhub = ep7 dhub vo_clip (intone refuses the dhub). Fox long line 04 = full-screen price_path graphic over a blurred hall (no faces).",
+ "slug": "nvda-probe-2026-12-05",
+ "number": 24,
+ "title": "إنفيديا: الرئيس طلع ورجع… والأسئلة باقية. شنو تغيّر؟",
+ "ticker": "NVDA",
+ "data_date": "2026-12-03",
+ "compliance": "NVDA compliant (universe_us.csv, 6 Nov 2026). Reuters report always «ما تأكد رسمياً»; investigation ≠ violation; no personal remarks about Huang; no «منو صدق».",
+ "dossier": "plans/2026-12-W49/24-nvidia-after-probe/dossier.md",
+ "majlis_report": "reports/2026-12-04_NVDA.md",
+ "fonts": "fonts",
+ "location": "majlis hall (approved shots)",
+ "lines": {
+  "l01": {
+   "speaker": "dubb",
+   "voice": "Arthur 30fc8796 (Higgsfield)",
+   "audio": "src/ep24/lines/01B.mp3",
+   "text": "الرئيس رجع… لكن الأسئلة باقية."
+  },
+  "l02": {
+   "speaker": "rassad",
+   "voice": "Mohamed KJe6YIQ4 (ElevenLabs)",
+   "audio": "src/ep24/lines/02.mp3",
+   "text": "من آخر حلقة لنا عن إنفيديا، صارت وايد أشياء. يوم عشرين نوفمبر، رويترز نقلت إن هيئة الأوراق المالية الأمريكية تراجع حسابات الشركة، بس لا الهيئة ولا الشركة أكدوا هالخبر رسمياً. ويوم ثلاثة وعشرين، رجع جنسن هوانغ رئيس للشركة. يا ضب، إنت اللي تشوف الفرص، شنو رأيك باللي صار؟"
+  },
+  "l03": {
+   "speaker": "thawr",
+   "voice": "Abu Saqr KylrHp6Z (ElevenLabs)",
+   "audio": "src/ep24/lines/03.mp3",
+   "text": "الرئيس اللي بنى الشركة رجع. وبآخر نتايج، المبيعات تضاعفت عن نفس الوقت من السنة اللي طافت: إمية وخمستعش مليار دولار بربع سنة واحد. يعني الشركة للحين تبيع وايد."
+  },
+  "l04": {
+   "speaker": "dubb",
+   "voice": "Arthur",
+   "audio": "src/ep24/lines/04B.mp3",
+   "text": "وأنا أشوف المخاطر. السهم للحين تحت القمة اللي وصل لها بسبعة وثلاثين بالمية. وفيه أسئلة مفتوحة: تقرير رويترز، وطلب معلومات من ولاية كاليفورنيا، وأسئلة الكونغرس هالأسبوع. وكلها للحين ما خلصت."
+  },
+  "l05": {
+   "speaker": "thawr",
+   "voice": "Abu Saqr",
+   "audio": "src/ep24/lines/05.mp3",
+   "text": "تحقيق مو معناه مخالفة!"
+  },
+  "l06": {
+   "speaker": "dubb",
+   "voice": "Arthur",
+   "audio": "src/ep24/lines/06B.mp3",
+   "text": "صح. بس السوق ما يحب الغموض. وشفنا شلون السهم يتحرك عشرين وثلاثين بالمية بأيام."
+  },
+  "l07": {
+   "speaker": "qadhi",
+   "voice": "Abu Salem G1QUjBCu (ElevenLabs)",
+   "audio": "src/ep24/lines/07.mp3",
+   "text": "سمعت جميع الأطراف. مبيعات الشركة قوية، بس فيه أمور للحين ما وضحت، فأغلب المجلس يقول اصبر. اللي يبي يشتري، لا يغامر بكل فلوسه مرة وحدة. واللي عنده السهم، يتابع الأخبار الرسمية، ولا يسمع للإشاعات."
+  },
+  "l08": {
+   "speaker": "rassad",
+   "voice": "Mohamed",
+   "audio": "src/ep24/lines/08.mp3",
+   "text": "يا اللي عندك سهم إنفيديا: رجعة الرئيس طمنتك، ولا للحين تحاتي؟ اكتب لنا بالكومنتات."
+  }
+ },
+ "graphics": {
+  "drop": {
+   "kind": "price_path",
+   "pts": [
+    [
+     "أكتوبر",
+     239
+    ],
+    [
+     "20 نوفمبر",
+     125.5
+    ],
+    [
+     "23 نوفمبر",
+     165
+    ],
+    [
+     "الحين",
+     150.6
+    ]
+   ],
+   "ref": 239,
+   "ref_label": "القمة",
+   "dur": 4.0
+  },
+  "growth": {
+   "kind": "cash_bars",
+   "value": 103,
+   "label": "مبيعات إنفيديا بسنة",
+   "dur": 3.0
+  },
+  "meter": {
+   "kind": "verdict_meter",
+   "score": 7,
+   "scale_max": 70,
+   "votes": [
+    [
+     "شراء",
+     3,
+     "teal"
+    ],
+    [
+     "انتظار",
+     11,
+     "gold"
+    ],
+    [
+     "بيع",
+     0,
+     "red"
+    ]
+   ],
+   "title": "ميزان الاستثمار • إنفيديا",
+   "dur": 4.5
+  }
+ },
+ "cards": {
+  "disc": {
+   "kind": "disclaimer",
+   "text": "تحليل لا توصية • أسعار إغلاق الخميس 3 ديسمبر 2026 وتتغير — راجع السعر الحالي قبل قرارك"
+  },
+  "hook": {
+   "kind": "card",
+   "accent": "red",
+   "y": 0.22,
+   "lines": [
+    [
+     "الرئيس رجع… لكن الأسئلة باقية",
+     48,
+     "bold",
+     "white"
+    ]
+   ]
+  },
+  "title": {
+   "kind": "title",
+   "label": "مجلس اليوم • السبت 5 ديسمبر 2026",
+   "title": "إنفيديا",
+   "subtitle": "الرئيس طلع ورجع… شنو تغيّر؟",
+   "pills": [
+    [
+     "متوافق شرعياً ✓",
+     "teal"
+    ],
+    [
+     "آخر التطورات",
+     "gold"
+    ]
+   ],
+   "date_pill": "أسعار إغلاق الخميس 3 ديسمبر"
+  },
+  "t1": {
+   "kind": "card",
+   "accent": "red",
+   "y": 0.69,
+   "lines": [
+    [
+     "20 نوفمبر: تقرير رويترز (ما تأكد رسمياً)",
+     28,
+     "bold",
+     "white"
+    ],
+    [
+     "السهم −14% بيوم",
+     32,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "t2": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.69,
+   "lines": [
+    [
+     "23 نوفمبر: هوانغ رجع",
+     30,
+     "bold",
+     "white"
+    ],
+    [
+     "السهم +31% بيوم",
+     32,
+     "bold",
+     "light_teal"
+    ],
+    [
+     "الحين: 150.57$",
+     26,
+     "med",
+     "sub"
+    ]
+   ]
+  },
+  "dhub": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.69,
+   "lines": [
+    [
+     "مبيعات آخر ربع سنة (أغسطس–أكتوبر): 115.8 مليار $",
+     26,
+     "bold",
+     "white"
+    ],
+    [
+     "الضعف عن نفس الوقت السنة اللي طافت (+103%)",
+     28,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "fox": {
+   "kind": "card",
+   "accent": "red",
+   "y": 0.62,
+   "lines": [
+    [
+     "تحت القمة اللي وصل لها بـ37% (239$ بأكتوبر)",
+     28,
+     "bold",
+     "white"
+    ],
+    [
+     "أسئلة مفتوحة: تقرير رويترز • كاليفورنيا • الكونغرس",
+     26,
+     "bold",
+     "light_teal"
+    ],
+    [
+     "كلها للحين ما خلصت",
+     26,
+     "med",
+     "sub"
+    ]
+   ]
+  },
+  "verdict": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.66,
+   "lines": [
+    [
+     "القاضي: مبيعات قوية + أمور ما وضحت",
+     28,
+     "bold",
+     "white"
+    ],
+    [
+     "أغلب المجلس: اصبر",
+     30,
+     "bold",
+     "light_teal"
+    ],
+    [
+     "تبي تشتري؟ لا تغامر بكل فلوسك مرة وحدة",
+     24,
+     "med",
+     "white"
+    ],
+    [
+     "تابع الأخبار الرسمية، لا تسمع للإشاعات",
+     24,
+     "med",
+     "sub"
+    ]
+   ]
+  },
+  "cta": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.3,
+   "lines": [
+    [
+     "عندك إنفيديا؟",
+     34,
+     "bold",
+     "white"
+    ],
+    [
+     "رجعة الرئيس طمنتك ولا للحين مو مطمّن؟",
+     28,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "vo_clip",
+   "line": "l01",
+   "video": {
+    "draft": "src/ep24/fox01.mp4",
+    "final": "src/ep24/fox01.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "hook",
+     "at": 0.0,
+     "until": 3.3,
+     "fade": 0.15
+    }
+   ],
+   "delay": 0.0,
+   "duration": 3.5
+  },
+  {
+   "id": "open",
+   "type": "vo_clip",
+   "line": "l02",
+   "delay": 0.2,
+   "duration": 21.6,
+   "video": {
+    "draft": "src/ep24/open02.mp4",
+    "final": "src/ep24/open02.mp4"
+   },
+   "card": {
+    "name": "title",
+    "at": 0.3,
+    "fade": 0.4
+   },
+   "extra_cards": [
+    {
+     "name": "t1",
+     "cue": "رويترز",
+     "until_cue": "ويوم",
+     "fade": 0.3
+    },
+    {
+     "name": "t2",
+     "cue": "ويوم",
+     "until": 21.4,
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "dhub",
+   "type": "vo_clip",
+   "line": "l03",
+   "delay": 0.2,
+   "duration": 14.4,
+   "video": {
+    "draft": "src/ep24/dhub03.mp4",
+    "final": "src/ep24/dhub03.mp4"
+   },
+   "graphic": {
+    "name": "growth",
+    "cue": "تضاعفت",
+    "box": [
+     40,
+     600,
+     300
+    ]
+   },
+   "card": {
+    "name": "dhub",
+    "at": "after_graphic"
+   }
+  },
+  {
+   "id": "fox_risk",
+   "type": "still_vo",
+   "line": "l04",
+   "image": "src/ep24/bg_blur.png",
+   "delay": 0.25,
+   "duration": 16.6,
+   "graphic": {
+    "name": "drop",
+    "cue": "المخاطر",
+    "box": [
+     50,
+     230,
+     560
+    ]
+   },
+   "card": {
+    "name": "fox",
+    "at": "after_graphic"
+   }
+  },
+  {
+   "id": "dhub_short",
+   "type": "vo_clip",
+   "line": "l05",
+   "delay": 0.2,
+   "duration": 2.9,
+   "video": {
+    "draft": "src/ep24/dhub05.mp4",
+    "final": "src/ep24/dhub05.mp4"
+   }
+  },
+  {
+   "id": "fox_reply",
+   "type": "vo_clip",
+   "line": "l06",
+   "video": {
+    "draft": "src/ep24/fox06.mp4",
+    "final": "src/ep24/fox06.mp4"
+   },
+   "delay": 0.0,
+   "duration": 7.6
+  },
+  {
+   "id": "judge",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l07",
+   "video": {
+    "draft": "src/ep24/r_l07.mp4",
+    "final": "src/ep24/r_l07.mp4"
+   },
+   "graphic": {
+    "name": "meter",
+    "cue": "جميع",
+    "box": [
+     140,
+     552,
+     360
+    ]
+   },
+   "card": {
+    "name": "verdict",
+    "at": "after_graphic",
+    "fade": 0.6
+   }
+  },
+  {
+   "id": "cta",
+   "type": "still_vo",
+   "line": "l08",
+   "image": "src/ep24/falcon_close.png",
+   "delay": 0.3,
+   "duration": 8.2,
+   "card": {
+    "name": "cta",
+    "at": 0.4
+   }
+  }
+ ],
+ "generation": {
+  "fox_clip": {
+   "job": "8f5e7a82-99e0-4d08-9f52-6bf5b9857f98",
+   "model": "seedance_2_5 omni_reference 480 (start_image 0808e107 + audio fox_A), 12 s, 36 cr (cashback 100%)",
+   "cut": "01 = 0-3.6 s, 06 = 4.16 s-end (audio timeline 01B, 1 s gap, 06B)",
+   "failed_intone": [
+    "e3105247",
+    "14f1eeb0"
+   ]
+  },
+  "judge_clip": {
+   "job": "d5a1f7c1-1ec3-44ac-ab54-ed5ddc955104",
+   "char": "ae781c26",
+   "loc": "ae781c26",
+   "audio": "07 media f1d9d9ec"
+  },
+  "reused": {
+   "intro": "6850991a (ep7)",
+   "dhub": "42dd0e5a (ep7)",
+   "falcon_close": "eadf7373",
+   "fox_frame": "0808e107"
+  }
+ }
+}

@@ -218,7 +218,8 @@ def price_path(P, pts=(('قبل', 489), ('القاع', 404), ('القمة', 585)
     xs = [80 + k * (W - 160) / (len(pts) - 1) for k in range(len(pts))]
     P2 = [(x, Y(v)) for x, (_, v) in zip(xs, pts)]
     for i in range(N):
-        t = i / (N - 1); img, p = P.frame()
+        t = min(1.0, i / max(1, min(N - 1, int(4.0 * FPS))))   # draws in <=4 s, then holds (last point stays visible)
+        img, p = P.frame()
         ry = Y(ref)
         for x in range(30, W - 30, 26):
             p.line([(x, ry), (x + 13, ry)], 3, fill=GOLD)

@@ -106,3 +106,14 @@ Compliance: `data/universe_us.csv` lists **NVDA as `compliant`** ("اجتاز ف
   - https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-2-2026/
   - https://stockanalysis.com/stocks/nvda/history/
 - No official SEC or Nvidia statement on the Reuters report so far.
+
+## Update Fri 4 Dec 2026 (after the Senate hearing; recording-day numbers)
+- **Thu 3 Dec: public Senate Banking Committee hearing, about 3 hours.** Bipartisan, aggressive questions on whether top chips reached China despite export rules. Huang said there are smuggling investigations the company is part of and supports, and presented a plan to help control chip diversion. A senator asked for board members to testify; the committee will hear the Commerce Secretary next. Coverage includes personal-life material: **do not mention**.
+  - https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html
+  - http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/
+- **SEC:** asked under oath, Huang said he knows the company is "in discussions" with the SEC but has no details (Bloomberg, 3 Dec). CFO Kress said Nvidia will provide whatever the SEC asks (Fortune, 2 Dec). **No SEC statement and no Nvidia filing confirming an investigation.** Keep «ما تأكد رسمياً».
+  - https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-says-he-doesn-t-know-details-of-sec-conversations
+  - https://fortune.com/2026/12/02/sec-scrutiny-could-bring-increased-attention-to-nvidias-corporate-governance/
+- **2 Dec: Senators Wyden and Warren letter** asking about international tax structure and financial reporting. https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf
+- **Price:** Wed 2 Dec close 151.72; **Thu 3 Dec close 150.57 (−0.76%)**, range 146.10–152.33 (TradingView, Yahoo, Nvidia IR). 150.57 / 239.24 = **−37.1% below the record** (same 37% as the script).
+- **Majlis run 4 Dec:** reports/2026-12-04_NVDA.md. Score +7 (7 positive, 7 negative); 3 buy / 11 wait. Judge's first option: wait and watch (7/10).

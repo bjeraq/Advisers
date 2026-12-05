@@ -117,3 +117,12 @@ Compliance: `data/universe_us.csv` lists **NVDA as `compliant`** ("اجتاز ف
 - **2 Dec: Senators Wyden and Warren letter** asking about international tax structure and financial reporting. https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf
 - **Price:** Wed 2 Dec close 151.72; **Thu 3 Dec close 150.57 (−0.76%)**, range 146.10–152.33 (TradingView, Yahoo, Nvidia IR). 150.57 / 239.24 = **−37.1% below the record** (same 37% as the script).
 - **Majlis run 4 Dec:** reports/2026-12-04_NVDA.md. Score +7 (7 positive, 7 negative); 3 buy / 11 wait. Judge's first option: wait and watch (7/10).
+
+## Update Sat 5 Dec 2026 (Friday 4 Dec news — official)
+- **Nvidia said it will miss the deadline for its Form 10-Q** (quarter ended 25 Oct 2026) to finish an independent investigation and related reviews overseen by independent directors and outside counsel, and reported **material weaknesses in internal controls** (conflict-of-interest disclosure, internal communication/escalation). The company said the weaknesses **did not cause misstatements** in previously issued financial statements and expects to file within the extension period. Results themselves were released 17 Nov; only the 10-Q is late.
+  - https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/
+  - https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal
+  - https://uk.investing.com/news/company-news/nvidia-delays-quarterly-filing-after-uncovering-internal-control-weaknesses-5020193
+- **Fri 4 Dec close 138.81$ (−7.81%)**, range 136.51–141.18, volume 346M. 138.81/239.24 = **−42.0%** below record. Part of the fall came before the notice (Semafor report); full reaction shows Monday.
+- On air: «ويوم الجمعة، الشركة نفسها أجّلت تقريرها الرسمي للهيئة». Still: Reuters SEC report «ما تأكد رسمياً»; no personal remarks; we do not say what the investigation covers.
+- Majlis re-run (quick) 5 Dec: reports/2026-12-05_NVDA.md, score −9, judge: wait 7/10.

@@ -1080,15 +1080,18 @@
       "title": "إنفيديا: الرئيس طلع ورجع… والأسئلة باقية. شنو تغيّر؟",
       "ticker": "NVDA",
       "session_date": "2026-11-29",
-      "data_date": "2026-12-03",
-      "publish_date": "2026-12-05",
+      "data_date": "2026-12-04",
+      "publish_date": "2026-12-06",
       "script": "plans/2026-12-W49/scripts.md (section 24)",
       "dossier": "plans/2026-12-W49/24-nvidia-after-probe/dossier.md",
-      "status": "🟠 draft 720 v1 sent 4 Dec — waiting Bader notes",
+      "status": "🟢 carousel done — draft 720 v2 + cover + carousel sent 5 Dec; publish Sunday 6 Dec (Bader)",
       "hook": "C",
-      "majlis_report": "reports/2026-12-04_NVDA.md",
+      "majlis_report": "reports/2026-12-05_NVDA.md",
       "audio_dir": "tools/studio/episodes/nvda-probe-2026-12-05/src/lines",
-      "episode_file": "tools/studio/episodes/nvda-probe-2026-12-05/episode.json"
+      "episode_file": "tools/studio/episodes/nvda-probe-2026-12-05/episode.json",
+      "ready": true,
+      "carousel": "tools/studio/episodes/nvda-probe-2026-12-05/carousel.json",
+      "cover": "tools/studio/episodes/nvda-probe-2026-12-05/cover/cover_reel.png"
     },
     {
       "number": 19,

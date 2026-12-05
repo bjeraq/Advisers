@@ -1,0 +1,386 @@
+{
+ "_comment": "Episode 20 Marvell before earnings — video call Kuwait (jerboa, night) / New York (hoopoe, midday). Script v2.1, audio approved 29 Nov, stills approved 29 Nov. Build from ~/majlis_local (local_setup.sh marvell-2026-11-27); media copied to src/e20/.",
+ "slug": "marvell-2026-11-27",
+ "number": 20,
+ "title": "مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي",
+ "ticker": "NASDAQ:MRVL",
+ "data_date": "2026-11-27",
+ "compliance": "compliant in data/universe_us.csv (asof 2026-11-06, debt 4.70%, cash 3.36%); small badge only",
+ "dossier": "plans/2026-12-W49/20-marvell-earnings/dossier.md",
+ "fonts": "fonts",
+ "location": "split video call: jerboa home Kuwait night (Liberation Tower) / hoopoe NY apartment midday (ep15 still reused) — stills.json",
+ "lines": {
+  "l01": {
+   "speaker": "whales",
+   "voice": "Ian",
+   "audio": "src/e20/lines/01B.mp3",
+   "text": "شركة وحدة يوم الثلاثاء… تحدد مزاج أسهم الذكاء الاصطناعي كلها؟"
+  },
+  "l02": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/02.mp3",
+   "text": "نعم، مارفل. ومو مارفل حق الأفلام! هذي شركة تصمم شرائح لمراكز البيانات."
+  },
+  "l03": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/03_short.mp3",
+   "text": "مثل إنفيديا؟ لا. إنفيديا تبيع شريحة جاهزة تنفع الكل. مارفل تفصل شريحة على مقاس شركة وحدة، مثل الخياط: أمازون ومايكروسوفت يصممون وياها شرائح الذكاء الاصطناعي مالتهم، عشان تسوي شغلهم بالضبط، وما يعتمدون بس على الشرائح الجاهزة."
+  },
+  "l04": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/04B.mp3",
+   "text": "فتقريرها يوم الثلاثاء يبين: هل الشركات الكبيرة للحين تصرف على الذكاء الاصطناعي، ولا خففت؟"
+  },
+  "l05": {
+   "speaker": "whales",
+   "voice": "Ian",
+   "audio": "src/e20/lines/05.mp3",
+   "text": "وأنا عندي السهم، وشفته نازل وايد. شسوي؟"
+  },
+  "l06": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/06.mp3",
+   "text": "القرار قرارك. بس قبل الثلاثاء جاوب على ثلاث أسئلة."
+  },
+  "l07": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/07.mp3",
+   "text": "ليش شريته؟ إذا ناوي تخليه عندك كم سنة لأنك تشوف الذكاء الاصطناعي بيكبر، فاللي يهمك وين رايحة الشركة، مو حركة يوم واحد. وإذا تبي ربح سريع، فإنت داخل مخاطرة ثانية."
+  },
+  "l08": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/08_short.mp3",
+   "text": "هل تتحمل حركة كبيرة بليلة وحدة؟ بأغسطس أعلنت أرقام أحسن من المتوقع، وثاني يوم نزل السهم عشرة بالمية."
+  },
+  "l09": {
+   "speaker": "congress",
+   "voice": "Raina",
+   "audio": "src/e20/lines/09B.mp3",
+   "text": "هل تعرف شنو تطالع؟ أرقام هالربع الشركة قالتها من قبل: حوالي ثلاثة مليار ومية وخمسين مليون دولار. اللي يحرك السهم توقعاتها للربع الياي، والسوق ينطر حوالي ثلاثة مليار وثلاث أرباع."
+  },
+  "l10": {
+   "speaker": "whales",
+   "voice": "Ian",
+   "audio": "src/e20/lines/10.mp3",
+   "text": "يعني ما أقرر على الخبر… أقرر على خطتي."
+  },
+  "l11": {
+   "speaker": "whales",
+   "voice": "Ian",
+   "audio": "src/e20/lines/11B.mp3",
+   "text": "وإنت، شنو قرارك؟ تشتري مارفل قبل النتايج، ولا ما تشتريها؟ اكتب لنا بالكومنتات."
+  }
+ },
+ "graphics": {},
+ "cards": {
+  "hook": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.7,
+   "lines": [
+    [
+     "مارفل • الثلاثاء 1 ديسمبر",
+     36,
+     "bold",
+     "white"
+    ],
+    [
+     "النتايج بعد نهاية التداول",
+     24,
+     "med",
+     "light_teal"
+    ]
+   ]
+  },
+  "what": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.7,
+   "lines": [
+    [
+     "مارفل (MRVL)",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "شركة شرائح، مو شركة الأفلام",
+     24,
+     "med",
+     "light_teal"
+    ],
+    [
+     "متوافق شرعياً ✓",
+     20,
+     "med",
+     "sub"
+    ]
+   ]
+  },
+  "when": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.7,
+   "lines": [
+    [
+     "النتايج: الثلاثاء بعد نهاية التداول",
+     26,
+     "bold",
+     "white"
+    ],
+    [
+     "فجر الأربعاء بتوقيت الكويت",
+     22,
+     "med",
+     "light_teal"
+    ]
+   ]
+  },
+  "q3": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.7,
+   "lines": [
+    [
+     "3 أسئلة قبل النتايج",
+     34,
+     "bold",
+     "white"
+    ]
+   ]
+  },
+  "cta": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.76,
+   "bottom": 904,
+   "lines": [
+    [
+     "وإنت شنو قرارك؟",
+     30,
+     "bold",
+     "white"
+    ],
+    [
+     "تشتري مارفل قبل النتايج ولا لا؟",
+     28,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "disc": {
+   "kind": "disclaimer",
+   "text": "تحليل لا توصية • أسعار إغلاق الجمعة 27 نوفمبر 2026 وتتغير — راجع السعر الحالي قبل قرارك"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "lipsync",
+   "line": "l01",
+   "video": {
+    "draft": "src/e20/j01.mp4",
+    "final": "src/e20/j01.mp4"
+   },
+   "card": {
+    "name": "hook",
+    "at": 0.0,
+    "fade": 0.15
+   }
+  },
+  {
+   "id": "what",
+   "type": "lipsync",
+   "line": "l02",
+   "video": {
+    "draft": "src/e20/h02.mp4",
+    "final": "src/e20/h02.mp4"
+   },
+   "card": {
+    "name": "what",
+    "at": "cue",
+    "cue": "هذي"
+   }
+  },
+  {
+   "id": "chips",
+   "type": "still_vo",
+   "line": "l03",
+   "image": "src/e20/stills/g1_chips.png",
+   "duration": 18.4,
+   "delay": 0.2
+  },
+  {
+   "id": "report",
+   "type": "lipsync",
+   "line": "l04",
+   "video": {
+    "draft": "src/e20/h04.mp4",
+    "final": "src/e20/h04.mp4"
+   },
+   "card": {
+    "name": "when",
+    "at": "cue",
+    "cue": "فتقريرها"
+   }
+  },
+  {
+   "id": "ask",
+   "type": "lipsync",
+   "line": "l05",
+   "video": {
+    "draft": "src/e20/j05.mp4",
+    "final": "src/e20/j05.mp4"
+   }
+  },
+  {
+   "id": "three",
+   "type": "lipsync",
+   "line": "l06",
+   "video": {
+    "draft": "src/e20/h06.mp4",
+    "final": "src/e20/h06.mp4"
+   },
+   "card": {
+    "name": "q3",
+    "at": "cue",
+    "cue": "جاوب"
+   }
+  },
+  {
+   "id": "q1",
+   "type": "still_vo",
+   "line": "l07",
+   "image": "src/e20/stills/g2_q1.png",
+   "duration": 13.1,
+   "delay": 0.2
+  },
+  {
+   "id": "q2",
+   "type": "still_vo",
+   "line": "l08",
+   "image": "src/e20/stills/g3_q2.png",
+   "duration": 8.9,
+   "delay": 0.2
+  },
+  {
+   "id": "q3",
+   "type": "still_vo",
+   "line": "l09",
+   "image": "src/e20/stills/g4_q3.png",
+   "duration": 14.4,
+   "delay": 0.2
+  },
+  {
+   "id": "plan",
+   "type": "lipsync",
+   "line": "l10",
+   "video": {
+    "draft": "src/e20/j10.mp4",
+    "final": "src/e20/j10.mp4"
+   }
+  },
+  {
+   "id": "cta",
+   "type": "lipsync",
+   "line": "l11",
+   "video": {
+    "draft": "src/e20/j11b.mp4",
+    "final": "src/e20/j11b.mp4"
+   },
+   "card": {
+    "name": "cta",
+    "at": "cue",
+    "cue": "قرارك"
+   },
+   "captions_until_cue": "قرارك"
+  }
+ ],
+ "generation": {
+  "stills": "stills.json",
+  "audio": "lines.json",
+  "hoopoe_seedance": {
+   "job": "2005a3f9-0b1f-49cf-8f82-6737340fed67",
+   "model": "seedance_2_5 omni 480p 21s (generate_audio on, muted)",
+   "start": "still h1 81bd434b (ep15)",
+   "audio_ref": "510109a7 (02|0.8s|04B|0.8s|06)",
+   "cuts": "h02 0-7.35, h04 7.35-15.70, h06 15.70-end",
+   "quote": 63
+  },
+  "intone_refusals": "21d21952 (j1 as character), 4c338a23 (j2), 08e7285b (j2 face crop 0ddc0494): face check, refunded -> character_images = turnaround sheet 68f65514 + still as location",
+  "intone_jerboa_A": {
+   "job": "1621b1bc-cd99-49cd-abbb-55e1d3b5afd9",
+   "lines": [
+    "01B",
+    "05"
+   ],
+   "character": "turnaround 68f65514",
+   "location": "still j1 bea13f2a",
+   "audio": "9a24512f + 3714d752",
+   "cuts": "j01 0-7.60 (pre-sped video x0.85 so align F stays >=0.78 with audio tempo 1.0), j05 7.70-end",
+   "quote": 39
+  },
+  "intone_jerboa_B": {
+   "job": "0f7d647e-eaa3-4615-b0e4-8da618b8443e",
+   "lines": [
+    "10",
+    "11"
+   ],
+   "character": "turnaround 68f65514",
+   "location": "still j2 58a29bbe",
+   "audio": "c405db18 + af326d37",
+   "cuts": "j10 0-4.05, j11 4.10-end (pre-sped x0.85)",
+   "quote": 39
+  },
+  "draft720_v1": {
+   "media_id": "cae35c29-1d19-430a-b784-2db607dd5254",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/cae35c29-1d19-430a-b784-2db607dd5254.mp4",
+   "duration_s": 96.3,
+   "verify_min": 0.87,
+   "audio_tempo": "1.000 on every scene (no slowed audio)"
+  },
+  "credits": "~225 Higgsfield (audio ~48, images ~10, video ~171; refused intone jobs refunded)",
+  "intone_jerboa_11B": {
+   "job": "d763807e-63ad-438f-bbd1-fad1976a06d2",
+   "line": "11B",
+   "character": "turnaround 68f65514",
+   "location": "still j2 58a29bbe",
+   "audio": "2f80b56c",
+   "cut": "whole clip pre-sped x0.85 (F 0.835, audio tempo 1.0)",
+   "quote": "~30"
+  },
+  "final720": {
+   "media_id": "884fa87f-3e35-4bb3-ad7d-683ea5ab2c4e",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/884fa87f-3e35-4bb3-ad7d-683ea5ab2c4e.mp4",
+   "duration_s": 96.0,
+   "verify_min": 0.87,
+   "note": "Bader 30 Nov: closing asks every viewer (buy before earnings or not) -> 11B + new cta card; rest = draft v1"
+  },
+  "carousel": {
+   "slides": 8,
+   "zip": "marvell_carousel.zip",
+   "cover": "01_hook (old hook style, rules.carousel 30 Nov); bold cover is for the reel only",
+   "note": "slide 6 for non-holders (Bader 30 Nov)",
+   "metricool_note": "Bader 30 Nov: keep the scheduled carousel as is (bold cover)"
+  },
+  "metricool": {
+   "reel": {
+    "id": 447415755,
+    "at": "2026-11-30T18:30 Asia/Kuwait",
+    "note": "Bader set the time by hand (30 Nov)"
+   },
+   "carousel": {
+    "id": 447298978,
+    "at": "2026-11-30T21:00 Asia/Kuwait",
+    "note": "keeps the earlier bold cover (Bader 30 Nov: don't change it); repo carousel/ has the new hook cover"
+   }
+  }
+ }
+}

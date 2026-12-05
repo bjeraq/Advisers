@@ -1,0 +1,688 @@
+{
+  "_comment": "Episode 19 (W48): silver for beginners (follower request). Classroom + whiteboard: owl Caspian (seedance 480 synced on 01 and 11, the long explanations as voice-over over no-face whiteboard inserts), horse ElevenLabs Mohamed (intone 480: 4 questions in one clip + closing two-shot). Hook C. Prices 27 Nov 2026 (TradingView + Trading Economics). No zakat/rulings. Skyline: Al Hamra + Al Raya + NBK (no Kuwait Towers).",
+  "slug": "silver-2026-11-28",
+  "number": 19,
+  "title": "الفضة: طاحت 60%… فرصة ولا فخ؟",
+  "ticker": "Silver (lesson, no stock call)",
+  "data_date": "2026-11-27",
+  "compliance": "General info, no rulings (rules.no_religious_rulings); silver ETFs named only on screen with their fees",
+  "dossier": "plans/2026-11-W48/19-silver/dossier.md",
+  "fonts": "fonts",
+  "location": "Kuwaiti classroom with whiteboard (stills in lines.json)",
+  "lines": {
+    "hook": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/01.mp3",
+      "text": "تبي تستثمر بالفضة؟ اعرف ثلاث أشياء قبل لا تشتري."
+    },
+    "who": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/02.mp3",
+      "text": "أول شي: الفضة مو بس مجوهرات. أكثر من نص الفضة اللي تنباع بالعالم تروح للمصانع: ألواح الطاقة الشمسية، والجوالات، والسيارات الكهربائية. يعني إذا المصانع شغالة يزيد الطلب عليها، وإذا الاقتصاد تعب يقل."
+    },
+    "q1": {
+      "speaker": "haris",
+      "voice": "Mohamed",
+      "audio": "src/e19/lines/03.mp3",
+      "text": "عندي سؤال، ليش صعدت وبعدين طاحت؟"
+    },
+    "story": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/04.mp3",
+      "text": "بداية السنة وصلت لأعلى سعر بتاريخها، حوالي مية وواحد وعشرين دولار للأونصة. واليوم اللي بعده نزلت قريب ثلاثين بالمية. وهالشهر نزلت عشرين بالمية بعد، لأن الناس خافت إن أمريكا ترفع الفايدة، والدولار صار أقوى."
+    },
+    "q2": {
+      "speaker": "haris",
+      "voice": "Mohamed",
+      "audio": "src/e19/lines/05.mp3",
+      "text": "يعني سعر الفضة يطلع وينزل أسرع من الذهب؟"
+    },
+    "swing": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/06.mp3",
+      "text": "نعم، وهذا الشي الثاني. سوق الفضة صغير، فأي خبر يهزه. مثال بسيط: إذا الذهب نزل عشرة بالمية، الفضة ممكن تنزل عشرين. ونفس الشي بالطلعة. يعني ربحها ممكن يجي أسرع… وخسارتها بعد."
+    },
+    "q3": {
+      "speaker": "haris",
+      "voice": "Mohamed",
+      "audio": "src/e19/lines/07.mp3",
+      "text": "زين، شنو اللي يرفعها وشنو اللي ينزلها؟"
+    },
+    "drivers": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/08.mp3",
+      "text": "يرفعها: لما المصانع تطلب أكثر، ولما الفايدة تنزل والدولار يضعف. وينزلها: لما الفايدة ترتفع، والدولار يقوى، والاقتصاد يبطي. وانتبه: الطلب هالسنة كان أكثر من المعروض… وأيضاً طاحت. يعني ولا خبر يضمن لك السعر."
+    },
+    "q4": {
+      "speaker": "haris",
+      "voice": "Mohamed",
+      "audio": "src/e19/lines/09.mp3",
+      "text": "وشلون أستثمر فيها؟"
+    },
+    "ways": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/10.mp3",
+      "text": "ثلاث طرق: سبايك أو عملات فضة تشتريها وتحفظها. أو صناديق فضة بالبورصة الأمريكية. أو أسهم شركات المناجم، وهذي تطلع وتنزل أقوى من الفضة نفسها. وانتبه: المشغولات الفضة المصنعية عليها غالية مقارنة بسعرها، والمحل يبيعك بسعر ويشتري منك بأقل."
+    },
+    "sum": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "audio": "src/e19/lines/11.mp3",
+      "text": "الزين فيها: تقدر تبدأ بمبلغ صغير، وتستفيد إذا طلب المصانع زاد. والعيب: تطلع وتنزل بقوة، وما تعطيك توزيعات ولا فايدة… ربحك بس إذا صعد سعرها. والقرار لك."
+    },
+    "cta": {
+      "speaker": "haris",
+      "voice": "Mohamed",
+      "audio": "src/e19/lines/12.mp3",
+      "text": "وإنت… تشتري فضة الحين بعد ما نزلت، ولا تدور على استثمار ثاني؟ اكتب لنا بالكومنتات."
+    }
+  },
+  "graphics": {},
+  "cards": {
+    "hook": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.62,
+      "lines": [
+        [
+          "3 أشياء قبل لا تشتري فضة",
+          36,
+          "bold",
+          "white"
+        ],
+        [
+          "مجلس اليوم • الأحد 29 نوفمبر 2026",
+          22,
+          "med",
+          "sub"
+        ]
+      ]
+    },
+    "demand": {
+      "kind": "card",
+      "accent": "teal",
+      "y": 0.2,
+      "lines": [
+        [
+          "أكثر من نص الطلب = مصانع",
+          32,
+          "bold",
+          "white"
+        ],
+        [
+          "58% في 2025",
+          28,
+          "bold",
+          "light_teal"
+        ]
+      ]
+    },
+    "peak": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.6,
+      "lines": [
+        [
+          "يناير 2026: ~121$ للأونصة",
+          30,
+          "bold",
+          "white"
+        ],
+        [
+          "أعلى سعر بالتاريخ",
+          24,
+          "med",
+          "light_teal"
+        ]
+      ]
+    },
+    "day": {
+      "kind": "card",
+      "accent": "red",
+      "y": 0.6,
+      "lines": [
+        [
+          "ثاني يوم: −30%",
+          34,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "month": {
+      "kind": "card",
+      "accent": "red",
+      "y": 0.6,
+      "lines": [
+        [
+          "آخر شهر: −20%",
+          34,
+          "bold",
+          "white"
+        ],
+        [
+          "الحين ~43$",
+          28,
+          "bold",
+          "light_teal"
+        ]
+      ]
+    },
+    "x2": {
+      "kind": "card",
+      "accent": "teal",
+      "y": 0.2,
+      "lines": [
+        [
+          "الفضة ≈ ضعف حركة الذهب",
+          32,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "ex": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.2,
+      "lines": [
+        [
+          "مثال: الذهب −10%",
+          30,
+          "bold",
+          "white"
+        ],
+        [
+          "الفضة ممكن −20%",
+          30,
+          "bold",
+          "light_teal"
+        ]
+      ]
+    },
+    "up": {
+      "kind": "card",
+      "accent": "teal",
+      "y": 0.42,
+      "x": 0.72,
+      "lines": [
+        [
+          "طلب المصانع",
+          26,
+          "bold",
+          "white"
+        ],
+        [
+          "فايدة أقل",
+          26,
+          "bold",
+          "white"
+        ],
+        [
+          "دولار أضعف",
+          26,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "down": {
+      "kind": "card",
+      "accent": "red",
+      "y": 0.42,
+      "x": 0.28,
+      "lines": [
+        [
+          "فايدة أعلى",
+          26,
+          "bold",
+          "white"
+        ],
+        [
+          "دولار أقوى",
+          26,
+          "bold",
+          "white"
+        ],
+        [
+          "اقتصاد بطيء",
+          26,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "deficit": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.6,
+      "lines": [
+        [
+          "الطلب أكثر من المعروض…",
+          30,
+          "bold",
+          "white"
+        ],
+        [
+          "وطاحت!",
+          32,
+          "bold",
+          "light_teal"
+        ]
+      ]
+    },
+    "w1": {
+      "kind": "card",
+      "accent": "teal",
+      "y": 0.2,
+      "x": 0.34,
+      "lines": [
+        [
+          "سبايك وعملات",
+          28,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "w2": {
+      "kind": "card",
+      "accent": "teal",
+      "y": 0.43,
+      "x": 0.4,
+      "lines": [
+        [
+          "صناديق فضة",
+          28,
+          "bold",
+          "white"
+        ],
+        [
+          "SLV 0.50% • SIVR 0.30%",
+          22,
+          "bold",
+          "light_teal"
+        ],
+        [
+          "رسوم بالسنة",
+          18,
+          "med",
+          "sub"
+        ]
+      ]
+    },
+    "w3": {
+      "kind": "card",
+      "accent": "red",
+      "y": 0.62,
+      "x": 0.34,
+      "lines": [
+        [
+          "أسهم المناجم (أخطر)",
+          28,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "jewel": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.62,
+      "lines": [
+        [
+          "المشغولات: المصنعية غالية",
+          28,
+          "bold",
+          "white"
+        ],
+        [
+          "اسأل عن سعر الشرا قبل لا تشتري",
+          22,
+          "med",
+          "light_teal"
+        ]
+      ]
+    },
+    "pros": {
+      "kind": "card",
+      "accent": "teal",
+      "y": 0.6,
+      "lines": [
+        [
+          "تبدأ بمبلغ صغير",
+          30,
+          "bold",
+          "white"
+        ],
+        [
+          "تستفيد من طلب المصانع",
+          26,
+          "med",
+          "light_teal"
+        ]
+      ]
+    },
+    "cons": {
+      "kind": "card",
+      "accent": "red",
+      "y": 0.6,
+      "lines": [
+        [
+          "تذبذب قوي • بلا توزيعات",
+          28,
+          "bold",
+          "white"
+        ],
+        [
+          "فرق بين سعر البيع والشرا",
+          24,
+          "med",
+          "light_teal"
+        ]
+      ]
+    },
+    "cta": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.62,
+      "lines": [
+        [
+          "تشتري فضة الحين ولا تدور على استثمار ثاني؟",
+          26,
+          "bold",
+          "white"
+        ],
+        [
+          "اكتب لنا بالكومنتات",
+          24,
+          "med",
+          "light_teal"
+        ]
+      ]
+    },
+    "disc": {
+      "kind": "disclaimer",
+      "text": "معلومة عامة لا توصية • أسعار 27 نوفمبر 2026 وتتغير يومياً"
+    },
+    "silver_t": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.165,
+      "lines": [
+        [
+          "الفضة",
+          34,
+          "bold",
+          "white"
+        ]
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "vo_clip",
+      "line": "hook",
+      "video": {
+        "draft": "src/e19/s01.mp4",
+        "final": "src/e19/s01.mp4"
+      },
+      "duration": 4.3,
+      "delay": 0.0,
+      "card": {
+        "name": "hook",
+        "at": 0.0,
+        "fade": 0.15
+      }
+    },
+    {
+      "id": "who",
+      "type": "still_vo",
+      "line": "who",
+      "image": "src/e19/i02.png",
+      "duration": 16.0,
+      "delay": 0.2,
+      "card": {
+        "name": "demand",
+        "at": "cue",
+        "cue": "نص"
+      }
+    },
+    {
+      "id": "q1",
+      "type": "lipsync",
+      "line": "q1",
+      "video": {
+        "draft": "src/e19/q1.mp4",
+        "final": "src/e19/q1.mp4"
+      }
+    },
+    {
+      "id": "story",
+      "type": "still_vo",
+      "line": "story",
+      "image": "src/e19/i04.png",
+      "duration": 15.8,
+      "delay": 0.2,
+      "extra_cards": [
+        {
+          "name": "peak",
+          "cue": "مية",
+          "until_cue": "واليوم"
+        },
+        {
+          "name": "day",
+          "cue": "واليوم",
+          "until_cue": "وهالشهر"
+        },
+        {
+          "name": "month",
+          "cue": "وهالشهر"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "lipsync",
+      "line": "q2",
+      "video": {
+        "draft": "src/e19/q2.mp4",
+        "final": "src/e19/q2.mp4"
+      }
+    },
+    {
+      "id": "swing",
+      "type": "still_vo",
+      "line": "swing",
+      "image": "src/e19/i06.png",
+      "duration": 15.4,
+      "delay": 0.2,
+      "extra_cards": [
+        {
+          "name": "x2",
+          "cue": "سوق",
+          "until_cue": "مثال"
+        },
+        {
+          "name": "ex",
+          "cue": "مثال"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "lipsync",
+      "line": "q3",
+      "video": {
+        "draft": "src/e19/q3.mp4",
+        "final": "src/e19/q3.mp4"
+      }
+    },
+    {
+      "id": "drivers",
+      "type": "still_vo",
+      "line": "drivers",
+      "image": "src/e19/i08.png",
+      "duration": 17.6,
+      "delay": 0.2,
+      "extra_cards": [
+        {
+          "name": "up",
+          "cue": "يرفعها"
+        },
+        {
+          "name": "down",
+          "cue": "وينزلها"
+        },
+        {
+          "name": "deficit",
+          "cue": "الطلب"
+        }
+      ],
+      "card": {
+        "name": "silver_t",
+        "at": 0.0,
+        "fade": 0.2
+      }
+    },
+    {
+      "id": "q4",
+      "type": "lipsync",
+      "line": "q4",
+      "video": {
+        "draft": "src/e19/q4.mp4",
+        "final": "src/e19/q4.mp4"
+      }
+    },
+    {
+      "id": "ways",
+      "type": "still_vo",
+      "line": "ways",
+      "image": "src/e19/i10.png",
+      "duration": 19.4,
+      "delay": 0.2,
+      "extra_cards": [
+        {
+          "name": "w1",
+          "cue": "سبايك"
+        },
+        {
+          "name": "w2",
+          "cue": "صناديق"
+        },
+        {
+          "name": "w3",
+          "cue": "أسهم",
+          "until_cue": "المشغولات"
+        },
+        {
+          "name": "jewel",
+          "cue": "المشغولات"
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "type": "vo_clip",
+      "line": "sum",
+      "video": {
+        "draft": "src/e19/s11.mp4",
+        "final": "src/e19/s11.mp4"
+      },
+      "duration": 13.0,
+      "delay": 0.0,
+      "extra_cards": [
+        {
+          "name": "pros",
+          "cue": "الزين",
+          "until_cue": "والعيب"
+        },
+        {
+          "name": "cons",
+          "cue": "والعيب"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "lipsync",
+      "line": "cta",
+      "video": {
+        "draft": "src/e19/s12b.mp4",
+        "final": "src/e19/s12b.mp4"
+      },
+      "card": {
+        "name": "cta",
+        "at": "cue",
+        "cue": "اكتب"
+      },
+      "captions_until_cue": "اكتب"
+    }
+  ],
+  "generation": {
+    "stills": "lines.json → stills",
+    "audio": "lines.json",
+    "intone_q": {
+      "job": "0aafea13-4563-49ea-9a3f-a6294676e978",
+      "lines": [
+        "03",
+        "05",
+        "07",
+        "09"
+      ],
+      "audio": "one file 03|0.8s|05|0.8s|07|0.8s|09 (media 6172fd3d)",
+      "character": "crop of still 3 (media 8c4985db)",
+      "location": "still 3 3e7bac8b",
+      "quote": 51,
+      "cuts": "q1 0-3.8, q2 3.85-8.4, q3 9.3-14.2, q4 14.6-17.05"
+    },
+    "intone_cta": {
+      "job": "94fd0aed-b460-4e42-8ab2-d9818f18f8cf",
+      "lines": [
+        "12"
+      ],
+      "audio": "media 20302e17",
+      "location": "still 6 3fc0cf02"
+    },
+    "seedance_owl_01": {
+      "job": "0dcbf566-c31e-4c7a-939e-e2bb59cb7bb4",
+      "model": "seedance_2_5 omni_reference 480p 5s",
+      "start": "still 2 df846294",
+      "audio_ref": "539ce4a6",
+      "quote": 15
+    },
+    "seedance_owl_11": {
+      "job": "08deb9ad-ccf6-4797-89fc-a54ab6fd0064",
+      "model": "seedance_2_5 omni_reference 480p 13s",
+      "start": "still 5 aafef5c0",
+      "audio_ref": "a45550f2",
+      "quote": 39
+    },
+    "inserts": {
+      "i02": "2becd477-934b-430e-8d2c-f337c2be083e",
+      "i04": "513fc18f-d446-4724-b00f-8f82b4fd9adf",
+      "i06": "d024f1dc-491b-4d72-aacd-b7207ca333b3",
+      "i08": "1c24fe94-cb44-4f12-a269-deb62044b76a",
+      "i10": "a2ee9033-9f22-4a37-bb36-28302944ffc7"
+    },
+    "draft720": "121.8 s, verify min similarity 0.80 (ways: whisper), all scenes ✅",
+    "credits_estimate": "~180 (audio ~30, images ~10, video ~140)",
+    "v2": {
+      "note": "Bader notes 29 Nov: 'الفضة' title over the arrows insert; line 03 retake صَعِدَتْ (q1 clip reused, align1 F 0.89); closing redone: horse alone facing camera (old two-shot: the owl moved its beak to the horse's voice)",
+      "intone_cta2": {
+        "job": "b7cc1ea1-442d-4c93-a3e9-30bf89569696",
+        "character": "still 91165cf9 (crop 8c4985db refused: face check)",
+        "location": "still 91165cf9"
+      },
+      "refused": "a46b76f6 (refunded)",
+      "draft720": "122.0 s"
+    }
+  }
+}

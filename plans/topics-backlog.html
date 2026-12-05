@@ -1,0 +1,175 @@
+<title>بنك المواضيع</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: one creator's planning board, opened weekly, easy on the eyes
+   IDEA a production wall: unused topics up top by drawer, then the pipeline in stages
+   PICTURE the board itself: three drawers of topic cards, then ready / in edit / published lanes
+   COLOUR soft grey ground (never pure white or pure black), calm ink; green = ready, orange = in edit, blue = published
+   TYPE IBM Plex Sans Arabic 400/500/700
+   LAYOUT title + search; three drawer columns; then full-width stage lanes; phone stacks to one column */
+:root{color-scheme:light dark;--bg:light-dark(#e9ecee,#15181b);--card:light-dark(#f6f7f8,#1d2125);--line:light-dark(#d5dade,#2b3136);--ink:light-dark(#20262b,#dde2e6);--mute:light-dark(#5f6a73,#929ca5);--green:light-dark(#157a55,#55cfa0);--orange:light-dark(#b05a00,#eda35c);--blue:light-dark(#1f6bb8,#6fb0f2);--wait:light-dark(#6d4fc2,#b7a3f4);--idle:light-dark(#7b858e,#aab3bb);--tint:light-dark(#e3e7ea,#262b30)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(22px,3.5vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700}
+.sub{color:var(--mute);margin:0 0 20px;max-width:60ch}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools input{font:inherit;font-size:16px;padding:9px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);flex:1 1 240px;max-width:420px}
+.tools input::placeholder{color:var(--mute)}
+.tools button{font:inherit;font-size:15px;padding:8px 16px;min-height:44px;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:22px;cursor:pointer}
+.tools button:hover{color:var(--ink);border-color:var(--mute)}
+.tools button:focus-visible,.tools input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:500}
+.stage{margin-top:clamp(30px,4vw,46px)}
+.stage>h2{font-size:23px;margin:0;display:flex;align-items:center;gap:10px}
+.stage>h2 i{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.stage>h2 small{font-size:14px;font-weight:500;color:var(--mute);background:var(--tint);border-radius:10px;padding:0 9px}
+.stage>.hint{color:var(--mute);margin:2px 0 14px;font-size:15px}
+.cols{display:grid;gap:22px}
+.col h3{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.grid{display:grid;gap:12px;align-content:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.top{display:flex;gap:10px;align-items:flex-start}
+.num{flex:none;font-size:13px;font-weight:700;color:var(--bg);background:var(--c);border-radius:8px;padding:1px 8px;margin-top:3px;white-space:nowrap}
+.card h4{font-size:17px;line-height:1.45;margin:0;font-weight:700}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.step{font-size:14px;font-weight:500;color:var(--c);display:flex;gap:7px;align-items:baseline}
+.step::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-1px)}
+.you{font-size:12px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:8px;padding:0 7px;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;font-size:13px;color:var(--mute)}
+.meta span{background:var(--tint);border-radius:8px;padding:1px 9px}
+.done{list-style:none;margin:0;padding:0;display:grid;gap:0 28px}
+.done li{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}
+.done b{flex:none;width:2ch;text-align:center;color:var(--blue);font-size:14px}
+.done s{color:var(--mute);text-decoration-color:var(--blue);text-decoration-thickness:2px;flex:1}
+.done em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}
+.card h4 a{color:inherit;text-decoration:none}
+.card h4 a:hover,.done a:hover s{color:var(--ink);text-decoration-line:underline}
+.card h4 a:focus-visible,.btn:focus-visible,.done a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btn{font-size:14px;font-weight:500;text-decoration:none;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:5px 11px;min-height:36px;display:inline-flex;align-items:center}
+.btn.alt{color:var(--mute)}
+.btn:hover{border-color:var(--ink);color:var(--ink)}
+.done a{flex:1;text-decoration:none}
+.empty{color:var(--mute);padding:6px 0;font-size:15px;margin:0}
+@media(min-width:900px){.cols,.lane{grid-template-columns:repeat(3,minmax(0,1fr))}.done{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:600px) and (max-width:899px){.lane{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cols{display:grid;gap:26px;margin-top:clamp(22px,3vw,34px)}
+.col>h2{font-size:21px;margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.grp{margin-top:18px}
+.gh{font-size:15px;font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px;color:var(--c)}
+.gh i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.gh small{font-size:13px;font-weight:500;color:var(--mute);background:var(--tint);border-radius:10px;padding:0 8px}
+.col .done{grid-template-columns:minmax(0,1fr)}
+.mc{background:light-dark(#e4eefa,#1c2a3a);border:1px solid var(--blue);border-radius:10px;padding:8px 11px;font-size:14px;line-height:1.6;color:var(--ink)}
+.mc b{color:var(--blue);display:block;font-size:14px}
+.mc span{display:block;color:var(--mute)}
+@media(min-width:900px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<div dir="rtl" lang="ar">
+<header class="band" style="padding-bottom:0"><div class="wrap">
+<h1>بنك المواضيع</h1>
+<p class="sub">كل خانة مواضيعها كلها مع بعض: اللي ما استخدمتها، والجاهزة، واللي بالمونتاج، واللي ننطر لها خبر (⏳ خلص دورك، وبعد الخبر نعدل وننزل)، واللي مجدولة بمتريكول (📅 جاهزة وما تحتاج شغل)، واللي نزلت. علامة «دورك» بس على اللي فعلاً تحتاج ملاحظتك أو موافقتك. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الثلاثاء 1 ديسمبر 2026.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="دوّر على موضوع أو سهم…" aria-label="بحث">
+<button data-f="all" aria-pressed="true">الكل</button>
+<button data-f="open" aria-pressed="false">ما استخدمتها</button>
+<button data-f="ready" aria-pressed="false">جاهزة للنشر</button>
+<button data-f="work" aria-pressed="false">بالمونتاج</button>
+<button data-f="wait" aria-pressed="false">ننطر خبر</button>
+<button data-f="sched" aria-pressed="false">مجدولة بمتريكول</button>
+<button data-f="ran" aria-pressed="false">نزلت</button>
+</div>
+</div></header>
+<main class="band" style="padding-top:0"><div class="wrap" id="board"></div></main>
+</div>
+<script>
+{
+const CAT={gulf:"الكويتي والخليجي",usg:"الأمريكي والعالمي (عامة)",usw:"أسهم الأسبوع الأمريكية"};
+const CATS={gulf:"كويتي وخليجي",usg:"أمريكي عام",usw:"أسهم الأسبوع"};
+// [خانة، العنوان، الفكرة، الصيغة، الأسبوع، الحالة، رقم الحلقة، وين واقف]
+const T=[
+["gulf","عيار 24 ولا 21 ولا 18؟ أي ذهب يرجع لك فلوس أكثر لما تبيع؟","الفرق بين العيارات بكلمتين، وكم ينخصم منك لما تبيع كل واحد، ومتى العيار الأقل يكون أحسن لك.","محل ذهب بالمباركية","الأسبوع 4","open",0,"ذهب، اعتمدها بدر 1 ديسمبر"],
+["usg","ليش البنوك المركزية تشتري ذهب بالأطنان؟","منو يشتري، وليش، وشنو يعني هذا لسعر الذهب ولك إنت.","نشرة أخبار والصقر مذيع","الأسبوع 4","open",0,"ذهب، اعتمدها بدر 1 ديسمبر"],
+["gulf","وين تحط أول ألف دينار؟ وديعة، صكوك، صندوق، ولا سهم؟","مقارنة بسيطة: كم تربح تقريباً، وكم المخاطرة، ومتى تقدر تسحب فلوسك.","مقهى بين صديقين","الأسبوع 4","open",0,"اعتمدها بدر 1 ديسمبر"],
+["gulf","الإشاعة والخبر: شلون تفرّق قبل لا تشتري سهم انتشر بالقروبات؟","وين تشيك الخبر الرسمي (إفصاحات البورصة)، وليش السهم يطير على الإشاعة ويطيح بعدها.","الديوانية","الأسبوع 4","open",0,"اعتمدها بدر 1 ديسمبر: وايد زين"],
+["gulf","إعمار: من برج خليفة لسهم بسوق دبي","دور الإمارات بدورة الخليج: قصة الشركة، شلون تربح، وشلون الكويتي يشتري سهمها.","سفرة دبي","الأسبوع 4","open",0,"ممكن (بدر 1 ديسمبر)"],
+["usg","تجزئة السهم: السهم صار أرخص… بس هل صار أرخص فعلاً؟","مثال البيتزا: نفس البيتزا بقطع أكثر. وأمثلة من إنفيديا وأبل.","فصل وسبورة","الأسبوع 4","open",0,"ممكن (بدر 1 ديسمبر)"],
+["usg","ليش أبل تصرف مليارات تشتري أسهمها؟","إعادة شراء الأسهم بكلمتين: شنو تستفيد إنت كمساهم، ومتى ما تكون علامة زينة.","تمشية بمول قدام محل","الأسبوع 4","open",0,"اعتمدها بدر 1 ديسمبر"],
+["usg","أمازون: الربح الحقيقي مو بالمتجر","الناس تعرف التوصيل، بس أغلب ربحها من السحابة. قصة ماركة يعرفها الكل.","شاليه بالويكند","الأسبوع 4","open",0,"اعتمدها بدر 1 ديسمبر"],
+["usg","أحسن 10 أيام بالسوق: ليش اللي يطلع وقت الخوف يخسرها؟","أحسن الأيام تجي عادةً قريبة من أسوأها، واللي يبيع وقت الخوف يفوّتها. بأرقام 20 سنة.","نشرة أخبار والصقر مذيع","الأسبوع 4","open",0,"اعتمدها بدر 1 ديسمبر"],
+["gulf","أرامكو: أكبر اكتتاب بالتاريخ… شصار باللي اكتتب؟","سعر الاكتتاب 32 ريال سنة 2019، شلون صار السعر والتوزيعات، والربح مو بس بالسعر.","بالسيارة بشوارع الرياض","الأسبوع 3","ran",25,"الريل الاثنين 30 نوفمبر 9:30 الصبح (متريكول)"],
+["gulf","شلون الكويتي يشتري سهم بالسوق السعودي؟","الخطوات من الصفر: الحساب والوسيط والعملة والرسوم، والفرق عن بورصة الكويت.","مقهى بين صديقين","الأسبوع 3","open",0,"ستاند باي"],
+["gulf","سهم بـ20 فلس: السعر نازل ولا فخ؟","ليش أسهم الفلوس تصعد وتنزل بيوم، والفرق بين الشركة الزينة واللي يحركها الكلام.","الديوانية","الأسبوع 3","open",0,"ستاند باي"],
+["gulf","مكرر الربحية: شلون تعرف السهم غالي ولا لا؟","أهم رقم للمبتدئ بكلمتين، بأمثلة من شركات كويتية.","فصل وسبورة","الأسبوع 3","open",0,"ستاند باي"],
+["usg","الفيدرالي يرفع الفايدة… ليش قسطك بالكويت يتأثر؟","شلون قرار بأمريكا يوصل لقرضك ووديعتك وأسهمك.","شاليه بالويكند","الأسبوع 3","open",0,""],
+["usg","كوكاكولا: السهم اللي ما باعه بافيت من 1988","قصة ماركة يعرفها الكل، ودرس عن الصبر.","تمشية بمول قدام محل","الأسبوع 3","open",0,""],
+["usg","فقاعة الإنترنت 2000: درس للي يشتري أسهم الذكاء الاصطناعي","سيسكو كانت أغلى شركة بالعالم وللحين ما رجعت لقمتها.","قاعة المجلس","الأسبوع 3","open",0,""],
+["usg","تشتري سهم أمريكي من الكويت؟ الرسوم اللي محد يقول لك عنها","تحويل العملة والعمولة والضريبة على التوزيعات بمثال واحد.","مكالمة فيديو الكويت ونيويورك","الأسبوع 3","open",0,""],
+["usg","التصحيح والانهيار: شنو الفرق؟","انطرح بالأسبوع 2 وتأجل لما صارت الحلقة 18 عن الفضة.","","الأسبوع 2","open",0,""],
+["usw","خريطة الأسبوع 1: 3 أسهم ممكن تصعد و3 ممكن تنزل","مارفل وسيلزفورس ومونغو دي بي / إنفيديا ونوتانكس وأوكتا. تنزل الأحد 29 نوفمبر.","كاروسيل","الأسبوع 3","ran",0,"نزلت الأحد 29 نوفمبر (5 شرائح)"],
+["gulf","التوزيعات: متى تشتري عشان تاخذها؟","","الديوانية","الأسبوع 2","ran",13,"نزلت 29 نوفمبر"],
+["usg","صناديق المؤشرات: أسهل طريقة للموظف","","مكالمة فيديو الكويت ونيويورك","الأسبوع 2","ready",15,"الفيديو والكاروسيل خالصين"],
+["gulf","الذهب: سبيكة ولا مشغولات؟ المصنعية تاكل ربحك","","محل ذهب بالمباركية","الأسبوع 2","ran",17,"تنزل 30 نوفمبر (مجدولة بمتريكول)"],
+["gulf","شلون تشتري أول سهم بالبورصة الكويتية؟","","تمشية بمول","الأسبوع 2","ready",14,"الفيديو والكاروسيل خالصين"],
+["usg","قاعدة 72: متى فلوسك تتضاعف؟","","شاليه بالخيران","الأسبوع 2","ready",16,"الفيديو والكاروسيل خالصين"],
+["usg","الفضة: نزلت 60%… فرصة ولا فخ؟","طلب متابع.","فصل وسبورة","الأسبوع 2","ready",19,"الفيديو والكاروسيل خالصين"],
+["usw","مارفل تعلن الثلاثاء: الشريحة اللي تحدد مزاج أسهم الذكاء الاصطناعي","لازم تنزل الاثنين 30 نوفمبر، قبل النتايج.","مكالمة فيديو الكويت ونيويورك","الأسبوع 3","ready",20,"الفيديو والكاروسيل خالصين"],
+["usw","تقرير الوظائف يوم الجمعة: ليش السوق كله ينطره؟","تنزل الثلاثاء 1 ديسمبر.","نشرة أخبار والصقر مذيع","الأسبوع 3","ready",21,"الفيديو والكاروسيل خالصين"],
+["usw","سيلزفورس نازلة 25% هالسنة… نتايج الأربعاء تقلب الصورة؟","سيلزفورس تعلن نتايجها الأربعاء 2 ديسمبر بعد إغلاق السوق الأمريكي.","مقهى بين صديقين","الأسبوع 3","wait",22,"الكاروسيل وغلاف الريل جاهزين. ننطر النتايج (فجر الخميس 3 ديسمبر بتوقيت الكويت)، وبعدها نعدل الأرقام وننزل"],
+["usw","أسهم الذاكرة صعدت بقوة يوم الجمعة: ارتداد ولا فخ؟","مايكرون وسانديسك. تنزل الخميس 3 ديسمبر.","بالسيارة على شارع الخليج","الأسبوع 3","work",23,"الإنتاج ماشي: آخر تعديلات السكريبت، وبعدها الأصوات"],
+["usw","إنفيديا: الرئيس طلع ورجع… والأسئلة باقية. شنو تغيّر؟","","قاعة المجلس","الأسبوع 3","wait",24,"ننطر أخبار يديدة (جلسة الكونغرس 2 و3 ديسمبر)، وبعدها نعدل السكريبت وننزل"],
+["usw","البداية: إنفيديا بعد خروج هوانغ","","","الأسبوع 1","ran",1,""],
+["usw","AMD بعد صدمة إنفيديا","","","الأسبوع 1","ran",2,""],
+["usw","الملاذ الآمن؟ تسلا","","","الأسبوع 1","ran",3,""],
+["usw","سبع أضعاف؟! موديرنا","","","الأسبوع 1","ran",4,""],
+["gulf","مو وديعة! صكوك بيتك","","","الأسبوع 1","ran",5,""],
+["usg","شريت ذهب وقت الحرب؟","","","الأسبوع 1","ran",6,""],
+["usw","آخر التطورات: إنفيديا وAMD بعد النتايج","","","الأسبوع 1","ran",7,""],
+["gulf","نزلت 22%! الوطنية العقارية","","","الأسبوع 1","ran",8,""],
+["usg","آلاف الموظفين صاروا مليونيرية: أسهم الموظفين","","","الأسبوع 1","ran",9,""],
+["usw","نايكي: راح تنهار ولا راح ترجع؟","","","الأسبوع 1","ran",10,""],
+["gulf","ديجتس: شركة كويتية تشتغل ويا قوقل","","","الأسبوع 2","ran",11,""],
+["gulf","السوق الأول والرئيسي: شنو الفرق؟","","","الأسبوع 2","ran",12,""]
+];
+// مواعيد متريكول بتوقيت الكويت لكل حلقة: [شنو، الموعد]. الموعد الجاي = «مجدولة بمتريكول»، وإذا كل مواعيدها فاتت = «نزلت». ينحدث كل ما ينجدول شي (rules.metricool_auto).
+const MC={"25":[["الريل","2026-11-30T09:30:00+03:00"],["الكاروسيل","2026-11-30T13:30:00+03:00"]],"20":[["الريل","2026-11-30T18:30:00+03:00"],["الكاروسيل","2026-11-30T21:00:00+03:00"]],"17":[["الريل","2026-12-01T13:00:00+03:00"],["الكاروسيل","2026-12-01T15:00:00+03:00"]],"21":[["الريل","2026-12-01T18:00:00+03:00"],["الكاروسيل","2026-12-01T20:00:00+03:00"]],"16":[["الريل","2026-12-02T13:30:00+03:00"],["الكاروسيل","2026-12-02T15:30:00+03:00"]],"14":[["الريل","2026-12-02T18:00:00+03:00"],["الكاروسيل","2026-12-02T20:00:00+03:00"]],"19":[["الريل","2026-12-03T18:00:00+03:00"],["الكاروسيل","2026-12-03T21:00:00+03:00"]],"15":[["الريل","2026-12-04T13:00:00+03:00"],["الكاروسيل","2026-12-04T15:30:00+03:00"]]};
+const DAY=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"],MON=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const kw=iso=>new Date(new Date(iso).getTime()+3*3600e3);
+const dayTxt=iso=>{const d=kw(iso);return DAY[d.getUTCDay()]+" "+d.getUTCDate()+" "+MON[d.getUTCMonth()]};
+const timeTxt=iso=>{const d=kw(iso),h=d.getUTCHours(),m=d.getUTCMinutes(),h12=h%12||12,p=h<5?"بالليل":h<12?"الصبح":h<14?"الظهر":h<17?"العصر":"المسا";return h12+":"+String(m).padStart(2,"0")+" "+p};
+const st=x=>{const m=MC[x[6]];if(!m)return x[5];return m.some(e=>new Date(e[1])>Date.now())?"sched":"ran"};
+const mcBox=x=>{const m=MC[x[6]];if(!m)return"";const by={};m.forEach(e=>{const k=dayTxt(e[1]);(by[k]=by[k]||[]).push(e[0]+" "+timeTxt(e[1]))});return `<div class="mc"><b>📅 مجدولة بمتريكول: جاهزة وما تحتاج شغل</b>${Object.keys(by).map(k=>`<span>${esc(k)}: ${esc(by[k].join("، و"))}</span>`).join("")}</div>`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let F="all";
+const board=document.getElementById("board"),q=document.getElementById("q");
+// روابط كل موضوع: جلسته (مكانه الأصلي للتعديل) والفيديو للتنزيل. الجلسة الرئيسية للأسبوع = اللي انطرح فيها الموضوع.
+const SES={"12": "session_01NUHirVuPnZ9Hb96qZ3yeQb", "13": "session_01NUHirZt71brpEddnzoyvoT", "14": "session_01NUHirXFCgm1oGTZuM1UGkZ", "15": "session_01NUHirYv6J6Jm6jcsFagTXu", "16": "session_01NUHirXVcc3imtiFSN42AHw", "17": "session_01NUHirXV6MQ2piHp7T4mwDF", "19": "session_01NUHirYn855P3H7VQ1LKWwB", "20": "session_01NUHirYVRy9EmQWTpGVkpnP", "21": "session_01NUHirZkDzfdrHj5aDMvHiL", "22": "session_01NUHirZuPAUewaMWmPsdFQe", "23": "session_01NUHirZXQKUL96c7cXnXesi", "24": "session_01NUHirYRcHZgTfhr89tBEmf"};
+const VID={"17": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/d93806f8-af14-4091-9c0b-3e2c193d6f9b.mp4", "1": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/5d8f85c4-8866-418f-bd09-af079c2512d4.mp4", "2": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1249c2a3-6854-400c-9006-a9c5283d71ad.mp4", "3": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/9be5b994-2086-4ffa-8a99-7125f68e35f1.mp4", "4": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a97493cd-aaa4-40d4-b1c6-c3e7b20f1b8e.mp4", "5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/0ef8de58-ace8-4e47-8c7c-a94498f13b0f.mp4", "7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/8d494601-3f42-417a-8d7d-d6b037eb5cdc.mp4", "6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/f18d1f12-bdd8-424d-a0fc-01e3ea68d55f.mp4", "8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a0f40dd4-04bf-4719-b235-a344566437a1.mp4", "9": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ba9431bb-708a-4b7e-a445-0bdc9863a318.mp4", "10": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/e8a7c544-f271-4b31-83d0-e416504774d4.mp4", "12": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1248d441-4dca-4766-b316-ea6386353208.mp4", "11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/30a7ddac-0c97-4700-9235-a809363f84e9.mp4", "14": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/7c631c7f-2a5c-46fe-87b2-d457d76e120f.mp4", "15": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ea930eda-2e65-436d-beac-530d78160da9.mp4"};
+const PLAN={"الأسبوع 4":"session_01NUHirV93oK5j6W6VPKiBTm","الأسبوع 3":"session_01NUHirYosViRMwVFCXSq4Tj","الأسبوع 2":"session_01NUHirVwqdBMUEUB9nKM7Uw"};
+const CUR="session_01NUHirV93oK5j6W6VPKiBTm"; // جلسة الخطة الحالية: كل أسبوع تتغير
+const U=id=>"https://claude.ai/code/"+id;
+const SEST={"خريطة الأسبوع 1": "session_01NUHirVzXrJrmoMvguajj54", "أرامكو": "session_01NUHirViTiAdXKjwax2Bz9D"};
+const sid=x=>SES[x[6]]||SEST[x[1].split(":")[0]];
+const home=x=>sid(x)?[U(sid(x)),"افتح الجلسة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(x[5]==="open"?CUR:PLAN[x[4]]),x[6]?"السكريبت بجلسة خطة "+x[4]:"تبيه؟ اطلب جلسته من جلسة الخطة"]:null;
+const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);
+const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${st(x)==="sched"?mcBox(x):x[7]&&x[5]!=="open"?`<div class="step"><span>${st(x)==="wait"?"⏳ ":""}${esc(x[7])}</span>${st(x)!=="wait"&&mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
+const ST=[["open","ما استخدمتها بعد","idle"],["ready","جاهزة للنشر","green"],["work","بالمونتاج","orange"],["wait","ننطر خبر","wait"],["sched","مجدولة بمتريكول","blue"],["ran","نزلت","blue"]];
+function draw(){
+const s=q.value.trim();
+board.innerHTML=`<div class="cols">${Object.keys(CAT).map(k=>{
+const all=T.filter(x=>x[0]===k&&(!s||(x[1]+" "+x[2]).includes(s)));
+const groups=ST.filter(g=>F==="all"||g[0]===F).map(g=>{const r=all.filter(x=>st(x)===g[0]);if(!r.length)return"";
+return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?`<ul class="done">${r.map(x=>{const l=sid(x)?U(sid(x)):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}${MC[x[6]]?`<em>${esc(dayTxt(MC[x[6]][0][1]))}</em>`:""}</li>`}).join("")}</ul>`:`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
+return `<section class="col"><h2>${esc(CAT[k])}</h2>${groups||`<p class="empty">ما فيه شي هني بهالفلتر.</p>`}</section>`}).join("")}</div>`;
+}
+document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{F=b.dataset.f;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));
+q.addEventListener("input",draw);
+draw();
+}
+</script>

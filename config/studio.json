@@ -1084,7 +1084,7 @@
       "publish_date": "2026-12-06",
       "script": "plans/2026-12-W49/scripts.md (section 24)",
       "dossier": "plans/2026-12-W49/24-nvidia-after-probe/dossier.md",
-      "status": "🔵 published (scheduled on Metricool by Bader's request 7 Dec: reel + carousel 10:00 Kuwait)",
+      "status": "🔵 published (scheduled on Metricool by Bader's request 7 Dec: reel 10:00, carousel 12:00 Kuwait)",
       "hook": "C",
       "majlis_report": "reports/2026-12-05_NVDA.md",
       "audio_dir": "tools/studio/episodes/nvda-probe-2026-12-05/src/lines",
@@ -1093,10 +1093,10 @@
       "carousel": "tools/studio/episodes/nvda-probe-2026-12-05/carousel.json",
       "cover": "tools/studio/episodes/nvda-probe-2026-12-05/cover/cover_reel.png",
       "published": true,
-      "published_at": "2026-12-07 10:00 Asia/Kuwait — Instagram Reel (Metricool id 457158688) + carousel 9 slides (id 457158709)",
+      "published_at": "2026-12-07 Asia/Kuwait — Instagram Reel 10:00 (Metricool id 457158688) + carousel 9 slides 12:00 (id 457164179)",
       "metricool": {
         "reel_post_id": 457158688,
-        "carousel_post_id": 457158709,
+        "carousel_post_id": 457164179,
         "brand": 8280226
       },
       "video_media_id": "c2134bd5-48b6-428b-aaf3-d3adf059ce14",

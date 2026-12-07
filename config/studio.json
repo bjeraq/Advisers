@@ -1170,6 +1170,23 @@
         "carousel_post_id": 447200465,
         "carousel_note": "Scheduled carousel (16:00) keeps the bold cover — Bader 30 Nov: «نخليه على القديم». Repo carousel/01_hook.png is the new hook cover, not uploaded."
       }
+    },
+    {
+      "number": 26,
+      "status": "🟠 carousel delivered, waiting for Bader's review",
+      "ready": false,
+      "slug": "23h-trading-2026-12-07",
+      "title": "الأسهم الأمريكية صارت تتداول 23 ساعة… شنو يعني لك من الكويت؟",
+      "format": "كاروسيل بس (quick_news_carousel) — بدون فيديو ولا كريدت",
+      "session_date": "2026-12-07",
+      "data_date": "2026-12-07",
+      "dossier": "plans/2026-12-W50/26-23h-trading/dossier.md",
+      "carousel": "tools/studio/episodes/23h-trading-2026-12-07/carousel.json",
+      "carousel_zip": "tools/studio/episodes/23h-trading-2026-12-07/23h_trading_carousel.zip",
+      "caption": "tools/studio/episodes/23h-trading-2026-12-07/caption.md",
+      "publish_suggestion": "Monday 7 Dec 2026 before US open (17:30 Kuwait) — waits for Bader's «ارفعها» + time",
+      "credits": "0",
+      "notes": "7 slides: hook (23 ساعة) • sessions table in Kuwait time • pros vs cons duel • who benefits • how to use it • council advice + judge • decide. Dropped single-source numbers (0.9% overnight volume, 20% band, JPM spread multiples). No broker names, no religious ruling."
     }
   ],
   "cast_retired": {

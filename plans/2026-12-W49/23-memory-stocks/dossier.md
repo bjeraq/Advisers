@@ -86,3 +86,14 @@ Compliance (`data/universe_us.csv`, as of 2026-11-06): **MU compliant, SNDK comp
 - One strong day after a ~30–50% fall does not mean the trend has turned. Show the November drawdown on screen next to the +16%.
 - Do not use «طارت». Use «ارتفع/صعد».
 - MU and SNDK prices are in USD. SNDK prices are post-split.
+
+## Update 7 Dec 2026 (v4 angle: a full week of gains before Micron earnings)
+Prices (TradingView daily closes, split-adjusted):
+- MU: 27 Nov 646.95 → 30 Nov 690.46 → 1 Dec 731.58 → 2 Dec 719.51 → 3 Dec 761.10 → 4 Dec 727.08. Week 30 Nov–4 Dec: **+12.4%**. Fri 4 Dec: −4.5% (GuruFocus: "Micron stocks drop 5.61% as AI chip rout erases Thursday's rally", intraday). From 25 Nov low 601.25: +20.9%.
+- SNDK: 27 Nov 85.36 → 30 Nov 89.83 → 1 Dec 93.87 → 2 Dec 90.07 → 3 Dec 101.12 (+12.3%) → 4 Dec 102.46. Week: **+20.0%**. From 25 Nov 73.61: +39.2%.
+- November full month: MU 884.74 → 690.46 = −22%; SNDK 143.86 → 89.83 = −38% (SNDK among the 10 biggest tech losers in November — Seeking Alpha).
+Why (two sources each):
+- **Goldman Sachs upgraded MU to Buy (Thu 3 Dec)** — GuruFocus "Micron stocks rise 3.74% after Goldman Sachs upgrade to Buy"; MarketWatch "Micron's stock is now a 'buy'"; Benzinga "Goldman buys the Micron dip". (Target $1,100 — not said on air.)
+- **SanDisk CEO at UBS conference (2 Dec): data-center demand drives NAND growth, dismissed spot-price worries** — Stocktwits "SanDisk CEO says data centers drive NAND growth, dismisses spot price concerns"; Seeking Alpha "Sandisk in spotlight as CEO cautions against declining NAND spot prices at UBS event". Benzinga 3 Dec: "SanDisk stock surges over 12% as AI storage demand, tight chip supply spark rebound".
+- Bear side this week: Bernstein (6 Dec, MarketWatch headline) warns Micron's memory-chip advantage could flip.
+- Micron earnings still **Thu 17 Dec after the close** (unchanged).

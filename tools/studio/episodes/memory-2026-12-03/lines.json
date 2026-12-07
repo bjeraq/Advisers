@@ -1,5 +1,5 @@
 {
-  "_comment": "Episode 23 memory stocks - audio gate take 1 (1 Dec 2026). Tortoise=asasi RAED IK7YYZcSpmlkjKrQxbSn, ElevenLabs direct eleven_v4, needs +3..+5 dB in mix. Flamingo voice pending Bader: optA Yara Soft&Calm (EL JpgAFkHByDkdB64SHJSU), optB Hala (EL 2aVe3IK7dgUBaUTdfarw), optC old Yara (Higgsfield preset fd25dc29, text2speech_v2 elevenlabs). Designed voices from voice_design_2026-11-25 (suyula a/b/c) no longer resolve in the workspace. Line 08 recorded with the proposed price-update wording (كم يوم). ElevenLabs flow BBY8LRjONwyzNtqSpxaf.",
+  "_comment": "Episode 23 memory stocks - audio gate take 1 (1 Dec 2026). Tortoise=asasi RAED IK7YYZcSpmlkjKrQxbSn, ElevenLabs direct eleven_v4, needs +3..+5 dB in mix. Flamingo voice pending Bader: optA Yara Soft&Calm (EL JpgAFkHByDkdB64SHJSU), optB Hala (EL 2aVe3IK7dgUBaUTdfarw), optC old Yara (Higgsfield preset fd25dc29, text2speech_v2 elevenlabs). Designed voices from voice_design_2026-11-25 (suyula a/b/c) no longer resolve in the workspace. Line 08 recorded with the proposed price-update wording (كم يوم). ElevenLabs flow BBY8LRjONwyzNtqSpxaf. | 7 Dec: episode renewed (v4 angle); 02 and 08 must be re-recorded, 04 and 06 reusable.",
   "hook": "C",
   "data_date": "2026-11-30",
   "lines": {
@@ -87,6 +87,13 @@
         "generation": "IX0caNxRWHb3j4SPVwKI",
         "dur": 12.8,
         "audio": "lines/03_optD2_Maryam-calm.mp3"
+      },
+      "E": {
+        "voice": "Maryam Essa (gazelle's voice)",
+        "voice_id": "w0uhBAmNIG5kUDeaFEsA",
+        "generation": "L9G61ZcGSs7Ih29yz5vo",
+        "dur": 12.72,
+        "audio": "lines/03_optE_MaryamEssa-gazelle.mp3"
       }
     }
   }

@@ -1187,6 +1187,25 @@
       "publish_suggestion": "Monday 7 Dec 2026 before US open (17:30 Kuwait) — waits for Bader's «ارفعها» + time",
       "credits": "0",
       "notes": "7 slides: hook (23 ساعة) • sessions table in Kuwait time • pros vs cons duel • who benefits • how to use it • council advice + judge • decide. Dropped single-source numbers (0.9% overnight volume, 20% band, JPM spread multiples). No broker names, no religious ruling."
+    },
+    {
+      "number": 27,
+      "status": "🟠 script v1 sent to Bader 7 Dec — waiting approval (no credits spent)",
+      "ready": false,
+      "slug": "fed-hike-kuwait-2026-12-07",
+      "title": "الفيدرالي يرفع الفايدة… ليش قسطك بالكويت يتأثر؟",
+      "ticker": null,
+      "session_date": "2026-12-07",
+      "data_date": "2026-12-07",
+      "format": "شاليه بالليل",
+      "cast": [
+        "haris",
+        "macro"
+      ],
+      "script": "plans/2026-12-W51/scripts.md",
+      "dossier": "plans/2026-12-W51/27-fed-hike-kuwait/dossier.md",
+      "publish_suggestion": "قبل قرار الفيدرالي الأربعاء 9 ديسمبر 10 بالليل بتوقيت الكويت؛ الريل والكاروسيل جاهزين قبل الأربعاء الظهر. بدر يحدد الوقت.",
+      "credits": "~130 Higgsfield (estimate)"
     }
   ],
   "cast_retired": {

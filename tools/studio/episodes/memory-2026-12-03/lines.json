@@ -96,5 +96,75 @@
         "audio": "lines/03_optE_MaryamEssa-gazelle.mp3"
       }
     }
+  },
+  "v4": {
+    "_comment": "7 Dec: v4 script (hook B, tortoise). Flamingo voice = D2 (Bader: «Miriam Khan» read as Maryam-calm). 04 and 06 reused from take 1. ElevenLabs direct eleven_v4, one take per line, audio_lexicon applied.",
+    "hook": "B",
+    "data_date": "2026-12-04",
+    "lines": {
+      "01": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "WSHkGL3D7Gjx1i4NAq6w",
+        "text": "[strong Kuwaiti accent] شهر كله نزول… وبعده أسبوع كله صعود. منو نصدّق؟",
+        "audio": "lines/v4/01.mp3"
+      },
+      "02": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "n3d8OMW5oYvslfBJzBVJ",
+        "text": "[strong Kuwaiti accent] يا فلامنغو، إنتي اللي تراقبين وين تروح الفلوس. شِنُو صار الأسبوع اللي طاف بأسهم الذاكرة؟",
+        "audio": "lines/v4/02.mp3"
+      },
+      "03": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "aPuvi8RPsDMyYuztOGRg",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] الفلوس رجعت لها بقوة. الأسبوع اللي طاف، سانديسك صِعَد عشرين بالمِيّة، ومايكرون اثنعش بالمِيّة. وهذيل يصنعون الذاكرة اللي تحتاجها أجهزة الذكاء الاصطناعي.",
+        "audio": "lines/v4/03.mp3"
+      },
+      "04": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "j1GiuL3djvPydXVnsjCX",
+        "text": "[strong Kuwaiti accent] ليش؟",
+        "audio": "lines/v4/04.mp3"
+      },
+      "05": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "uJSNvrx510DMI6t27T1O",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] ثلاث أسباب: الأول، بنك كبير، غولدمان ساكس، رفع تقييمه لسهم مايكرون. الثاني، رئيس سانديسك قال إن مراكز البيانات تطلب ذاكرة وايد. والثالث، هالسهم نِزَل وايد بنوفمبر، فناس شافت السعر نازل ودخلت تشتري، وبشرايهم صِعَد السعر.",
+        "audio": "lines/v4/05.mp3"
+      },
+      "06": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "A2nUEaB5f94hhaGQCxRd",
+        "text": "[strong Kuwaiti accent] وشكثر نِزِلَت قبلها؟",
+        "audio": "lines/v4/06.mp3"
+      },
+      "07": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "GiDnjbGCyCJ5V2Pd5raM",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] قبل الارتداد، بنوفمبر، مايكرون نِزَل حوالي الثلث، وسانديسك قريب النص! ليش؟ لأن الشركات اللي تتابع أسعار الذاكرة قالت: سعرها السنة الياية ما راح يزيد مثل قبل. يعني أرباح هالشركات ممكن تطلع أقل من اللي الناس كانت تنطره.",
+        "audio": "lines/v4/07.mp3"
+      },
+      "08": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "OIqatax1yA8QkINLqUZ4",
+        "text": "[strong Kuwaiti accent] يعني شهر كله أحمر، وبعده أسبوع أخضر. أنا شايب وشفت وايد: هالصعود مبني على توقعات. يوم سبعتعش ديسمبر مايكرون تطلّع نتايجها، وهناك نعرف إذا الصعود له سند ولا لا.",
+        "audio": "lines/v4/08.mp3"
+      },
+      "09": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "xcYKHNhG681eUUQphpxO",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] يا اللي عندك سانديسك ولا مايكرون: شِنُو بتسوي قبل النتايج؟ تبيع، تزيد، ولا ما تلمسه؟ اكْتِب لنا بالكومنتات.",
+        "audio": "lines/v4/09.mp3"
+      }
+    }
   }
 }

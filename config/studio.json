@@ -1361,8 +1361,8 @@
     },
     {
       "number": 29,
-      "status": "🟠 draft 720 (31.5s) + cover sent to Bader 8 Dec ~6pm — waiting «تمام»/notes; ~65 credits",
-      "ready": false,
+      "status": "🟢 approved by Bader 8 Dec ~9pm («يلا تمام اوكي») — reel + cover + answer story ready; waiting «ارفعها» + time for Metricool",
+      "ready": true,
       "slug": "riddle-gold-bar-bracelet-2026-12-08",
       "title": "لغز الذهب: سبيكة وسوار، نفس الوزن ونفس العيار… المحل يعطيك أكثر على أي واحد؟",
       "series": "لغز الاستثمار #1 — sets the series format (episodes 30–34 wait for its approval)",
@@ -1377,10 +1377,11 @@
       "dossier": "plans/2026-12-W50/29-riddle-gold-bar-bracelet/dossier.md",
       "duration_s": 31.5,
       "answer": "C) same — shop buys by weight at the 21k price; workmanship paid on the bracelet is not refunded. Story + pinned comment next day.",
-      "publish_suggestion": "Waits for Bader's «ارفعها» + time; answer story/pinned comment the next day",
+      "publish_suggestion": "Reel Tue 8 Dec ~9:30pm Kuwait; answer story + pinned comment Wed 9 Dec ~9:30pm (24h later). Waits for Bader's «ارفعها».",
       "credits": "~65 Higgsfield (actual)",
       "episode_dir": "tools/studio/episodes/riddle-gold-2026-12-08",
-      "cover": "tools/studio/episodes/riddle-gold-2026-12-08/cover/cover_reel.png"
+      "cover": "tools/studio/episodes/riddle-gold-2026-12-08/cover/cover_reel.png",
+      "story": "tools/studio/episodes/riddle-gold-2026-12-08/story_answer.png (make_story.py; re-check 21k price before posting)"
     },
     {
       "number": 35,

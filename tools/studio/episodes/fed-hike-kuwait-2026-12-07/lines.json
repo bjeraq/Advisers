@@ -1,0 +1,106 @@
+{
+  "_comment": "Ep27 Fed hike Kuwait - audio gate take 1 (8 Dec 2026). Horse=haris (Mohamed), Gazelle=macro (Maryam Essa). ElevenLabs direct eleven_v4, one take per line, audio_lexicon applied (ينراجع->يتغير, خَبَر, رُبْع بالمِيّة). Hook C as clarified by Bader.",
+  "data_date": "2026-12-07",
+  "flow": "W06032y4wwXfV8rbVgQt",
+  "lines": {
+    "01": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "VuakFUwPc2BU6PIAp8KP",
+      "dur": 4.44,
+      "text": "[strong Kuwaiti accent] قرضي بالدينار… ليش يهمني إذا الفيدرالي الأمريكي رفع الفايدة؟",
+      "audio": "lines/01.mp3"
+    },
+    "02": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "jQr8ZEs8cX3gnbOXwGEE",
+      "dur": 5.41,
+      "text": "[strong Kuwaiti accent] يا غزالة، يقولون الفيدرالي بيرفع الفايدة. قرضي بالكويت، شدخلني؟",
+      "audio": "lines/02.mp3"
+    },
+    "03": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "kKnhjDXn8WKoiD5mNnra",
+      "dur": 8.75,
+      "text": "[strong Kuwaiti accent] الأربعاء عشر بالليل بتوقيت الكويت، البنك المركزي الأمريكي يعلن قراره، والسوق شبه متأكد إنه بيرفع رُبْع بالمِيّة.",
+      "audio": "lines/03.mp3"
+    },
+    "04": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "xF3MNdleNFlqIn5q4ZIj",
+      "dur": 13.24,
+      "text": "[strong Kuwaiti accent] والدينار مربوط بسلة عملات، والدولار له وزن كبير فيها. فالمركزي الكويتي يتابع الفيدرالي… بس مو دايماً يمشي وراه. بسبتمبر الفيدرالي رفع، والكويت ثبّتت.",
+      "audio": "lines/04.mp3"
+    },
+    "05": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "gUirE1QtJLt69BmoxAMg",
+      "dur": 2.69,
+      "text": "[strong Kuwaiti accent] ولو رفعت الكويت، قسطي يزيد؟",
+      "audio": "lines/05.mp3"
+    },
+    "06": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "DPimn5cQSsBTTs17hFtt",
+      "dur": 13.17,
+      "text": "[strong Kuwaiti accent] يعتمد. القرض الاستهلاكي فايدته ثابتة من يوم ما تاخذه، فقسطك ما يتغيّر. اللي يتأثر القرض اليديد. وبعض القروض الإسكانية فايدتها تتغيّر كل كم سنة.",
+      "audio": "lines/06.mp3"
+    },
+    "07": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "SA8gKQ1sRO2bIcItPECK",
+      "dur": 2.59,
+      "text": "[strong Kuwaiti accent] والودايع والأسهم والذهب؟",
+      "audio": "lines/07.mp3"
+    },
+    "08": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "hMBDzGCt61ozNYyeRRh7",
+      "dur": 9.64,
+      "text": "[strong Kuwaiti accent] الودايع ربحها عادةً يزيد. الشركات يغلى عليها التمويل، فالأسهم ممكن تنضغط. والذهب عادةً ما يحب الفايدة العالية.",
+      "audio": "lines/08.mp3"
+    },
+    "09": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "4h4pRO769Ur8pO1wmAyv",
+      "dur": 2.12,
+      "text": "[strong Kuwaiti accent] يعني شسوي قبل الأربعاء؟",
+      "audio": "lines/09.mp3"
+    },
+    "10": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "hvTp9nWVSZbfUpemIp7Q",
+      "dur": 5.15,
+      "text": "[strong Kuwaiti accent] اعرف قرضك: ثابت ولا يتغيّر. ولا تقرر من خَبَر يوم واحد.",
+      "audio": "lines/10.mp3"
+    },
+    "11": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "jKDkwugwIvnmVVWU8v1I",
+      "dur": 4.36,
+      "text": "[strong Kuwaiti accent] وإنت، تعرف قرضك ثابت ولا يتغيّر؟ اكتب لنا بالكومنتات.",
+      "audio": "lines/11.mp3"
+    }
+  }
+}

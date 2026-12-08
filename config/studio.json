@@ -1242,6 +1242,68 @@
       "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
     },
     {
+      "number": 30,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting his notes + ep29 format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-ounce-gram-2026-12-08",
+      "title": "لغز الأونصة: الذهب بالأخبار بالأونصة… كم يطلع غرام عيار 21 بالدينار؟",
+      "series": "لغز الاستثمار",
+      "ticker": null,
+      "format": "فصل وسبورة (format_rotation 9) — ريل لغز قصير",
+      "cast": [
+        "asasi"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/30-riddle-ounce-gram/script.md",
+      "dossier": "plans/2026-12-W50/30-riddle-ounce-gram/dossier.md",
+      "credits": "~35 Higgsfield (estimate)",
+      "duration_s": 25,
+      "blocked_on": "Bader's approval of episode 29 format (first riddle) — no credits before that",
+      "notes": "Gold $3,782/oz (TradingView + Kitco), USD = 0.3094 KD (CBK + TradingView) → 21k gram ≈ 32.9 KD («حوالي 33»). Options: 38 (forgot 0.875), 33 ✅, 1,170 (whole ounce). Recompute on filming day. Answer next day in story + pinned comment."
+    },
+    {
+      "number": 32,
+      "status": "🟠 script v1 sent to Bader 8 Dec — production waits for ep29 riddle-format approval (no credits spent)",
+      "ready": false,
+      "series": "لغز الاستثمار",
+      "slug": "riddle-23h-2026-12-08",
+      "title": "لغز الـ23 ساعة: السوق الأمريكي الحين مفتوح كم ساعة باليوم؟",
+      "ticker": null,
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7) — ريل لغز قصير",
+      "cast": "الجربوع (Ian، شفاه) • الهدهد (Raina، صوت فوق حركة)",
+      "script": "plans/2026-12-W50/32-riddle-23h/script.md",
+      "dossier": "plans/2026-12-W50/32-riddle-23h/dossier.md",
+      "answer": "ج) 23 ساعة — story + pinned comment text in script.md, posted the day after the reel",
+      "linked_episode": 26,
+      "blocked_by": "ep29 riddle format approval (plan session session_01NUHirWZT1a9qEocu8tZYo8 notifies)",
+      "credits": "~45 Higgsfield (estimate)",
+      "duration_target_s": 22
+    },
+    {
+      "number": 34,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for episode 29 format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-down50-up50-2026-12-08",
+      "title": "لغز السهم: نزل 50% وبعدين صعد 50%… رجعت فلوسك؟",
+      "series": "لغز الاستثمار",
+      "ticker": null,
+      "format": "لغز — ديوانية (format_rotation 2): ريل قصير بسؤال و3 خيارات وعداد 5 ثواني، والجواب باكر بستوري وتعليق مثبت",
+      "cast": [
+        "saboor",
+        "mazloum"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/34-riddle-down50-up50/script.md",
+      "dossier": "plans/2026-12-W50/34-riddle-down50-up50/dossier.md",
+      "blocked_by": "episode 29 format approval (first riddle) — apply any format change before production",
+      "credits": "~55 Higgsfield (estimate)",
+      "notes": "No market numbers (illustrative 1,000 KWD). Answer B) 750; needs +100% to recover. No stock names, no prizes, no religious rulings, no sharia badge."
+    },
+    {
       "number": 29,
       "status": "🟠 script v1 sent to Bader 8 Dec — waiting for hook choice + «تمام» (no credits spent)",
       "ready": false,

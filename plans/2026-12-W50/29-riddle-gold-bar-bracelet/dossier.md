@@ -49,3 +49,9 @@ Researched Tuesday 8 Dec 2026, 2:30 PM Kuwait. This is information, not advice. 
 ## Re-check
 - Prices move hourly. Re-check both sources on the day the story and pinned comment go out, and update the date stamp and the "~470" gap.
 - Pages could not be opened directly from this session (network); figures are from search-result snapshots of those pages on 8 Dec.
+
+## v2 (Bader 8 Dec, 5 PM): both items 21k, 100g — "the shop pays more for which?"
+- Answer: same. Shop buys by weight at the day's 21k price (dossier 17, 2 sources).
+- 100g 21k at sale, 8 Dec: Youm7 33.250 → 3,325 KD; Cairo Mubasher 32.51 → 3,251 KD → "about 3,300 KD".
+- Workmanship paid on the bracelet is not refunded (2 sources, dossier 17). Shop deduction varies; no number on air (single source).
+- 21k bars in Kuwait: one guide (2025) says 21k bars are not commonly offered; Bader says they exist. https://invest.albanknote.com/best-types-gold-bars-kuwait — the answer does not depend on it.

@@ -1207,7 +1207,7 @@
     },
     {
       "number": 27,
-      "status": "🟠 script v1 sent to Bader 7 Dec — waiting approval (no credits spent)",
+      "status": "🟠 production: audio take 1 + image board sent to Bader 8 Dec 14:50 Kuwait (gates). Hook C (clarified).",
       "ready": false,
       "slug": "fed-hike-kuwait-2026-12-07",
       "title": "الفيدرالي يرفع الفايدة… ليش قسطك بالكويت يتأثر؟",
@@ -1222,7 +1222,18 @@
       "script": "plans/2026-12-W50/27-fed-hike-kuwait/script.md",
       "dossier": "plans/2026-12-W50/27-fed-hike-kuwait/dossier.md",
       "publish_suggestion": "قبل قرار الفيدرالي الأربعاء 9 ديسمبر 10 بالليل بتوقيت الكويت؛ الريل والكاروسيل جاهزين قبل الأربعاء الظهر. بدر يحدد الوقت.",
-      "credits": "~130 Higgsfield (estimate)"
+      "credits": "so far: Higgsfield images 10; ElevenLabs ~1083 chars",
+      "session": "session_01NUHirYpf7T6ZESjcqDHwuE",
+      "lines": "tools/studio/episodes/fed-hike-kuwait-2026-12-07/lines.json",
+      "image_board": "tools/studio/episodes/fed-hike-kuwait-2026-12-07/image_board.jpg",
+      "keyframes": {
+        "est": "522d2e97-8bd1-4f5d-8456-79ea8093bc62",
+        "horse_cam": "595dd2fa-bfef-4cd4-a963-b95e169c9bd6",
+        "horse_ask": "91d3d7a0-14b3-4881-8944-947563bba813",
+        "gazelle": "7a300356-be28-4415-9707-83a50ae773b9",
+        "two_shot": "106667b4-aa23-418e-8c7c-71164848e949",
+        "insert": "7fff61ac-f1a5-4149-8398-99e6d4c89983"
+      }
     },
     {
       "number": 28,

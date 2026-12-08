@@ -102,5 +102,22 @@
       "text": "[strong Kuwaiti accent] وإنت، تعرف قرضك ثابت ولا يتغيّر؟ اكتب لنا بالكومنتات.",
       "audio": "lines/11.mp3"
     }
+  },
+  "takes_gazelle_retry": {
+    "note": "Bader 8 Dec: gazelle (Maryam Essa) sounded Emirati -> voice swap options per voice_kuwaiti_check. B = Maryam Kuwaiti Soft 3AH0h1SXwwhE8vUUWuQW (ElevenLabs direct, mature tag); C = Hana c25f78a0 (Higgsfield elevenlabs_v4, gazelle's original voice ep5/14).",
+    "B": {
+      "03": "S6dV5WyzeD17X9EGtz6I",
+      "04": "zs7rrLEvD1Z0Kc2eUX67",
+      "06": "SqZyUUkUfBpjEzEX610F",
+      "08": "ZOO1HwWUVzrlvvQRFOsZ",
+      "10": "e6zNthbnDTDc2R8NBMHS"
+    },
+    "C": {
+      "03": "2aa77ac8-fd43-42b4-b5d4-82173ab32182",
+      "04": "7ac43a84-9692-4582-a1e1-a923e7842bf2",
+      "06": "1b8fc956-4a0a-4ffa-be5f-6322dbc675f3",
+      "08": "3de492f6-c35f-4a63-98a9-7bfd888813d6",
+      "10": "1c1ddeff-c0cd-4b2e-b439-0b7206bbb367"
+    }
   }
 }

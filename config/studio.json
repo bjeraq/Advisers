@@ -1237,7 +1237,7 @@
     },
     {
       "number": 28,
-      "status": "🟢 carousel approved by Bader 8 Dec («يلا نشوف له وقت وننزله») — waiting for «ارفعها» + time (suggested 19:00 Kuwait; deadline 23:00)",
+      "status": "🔵 scheduled on Metricool by Bader's «ارفعها» 8 Dec — Instagram carousel 19:00 Kuwait",
       "ready": true,
       "slug": "tesla-spacex-2026-12-08",
       "title": "تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟",
@@ -1254,7 +1254,22 @@
       "hook": "A — تسلا نزلت 10% بيوم واحد… والسبب مو السيارات (Bader 8 Dec)",
       "carousel": "tools/studio/episodes/tesla-spacex-2026-12-08/carousel.json",
       "carousel_zip": "tools/studio/episodes/tesla-spacex-2026-12-08/tesla_spacex_carousel.zip",
-      "caption": "tools/studio/episodes/tesla-spacex-2026-12-08/caption.md"
+      "caption": "tools/studio/episodes/tesla-spacex-2026-12-08/caption.md",
+      "published_at": "2026-12-08T19:00:00+03:00 (Instagram carousel, 7 slides, scheduled)",
+      "metricool": {
+        "carousel_post_id": 459186829,
+        "carousel_uuid": "2999862130157767815",
+        "brand": 8280226,
+        "carousel_media": [
+          "9e576a3e-c657-4c33-83ea-2c2f2cc22430",
+          "9a16d6a4-ce9f-483a-b3e2-e547d8e46041",
+          "d0960f12-b455-402a-a4f5-6dd42abdae84",
+          "d7da7597-5d65-4068-aee6-0d0f30f32ca9",
+          "a228dc52-56e6-4aa4-8b69-9a2310ce9cbf",
+          "51a8c79e-ea7f-4183-a738-53eb834a4ad6",
+          "0b0289ff-a2f3-4f41-a1d6-8e2afc673964"
+        ]
+      }
     },
     {
       "number": 31,

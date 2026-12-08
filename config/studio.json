@@ -1359,7 +1359,7 @@
     },
     {
       "number": 29,
-      "status": "🟠 script v1 sent to Bader 8 Dec — waiting for hook choice + «تمام» (no credits spent)",
+      "status": "🟠 hook C chosen + «يلا بنتج» (8 Dec); audio 01–04 + stills board sent, waiting Bader before lipsync (~4 credits so far)",
       "ready": false,
       "slug": "riddle-gold-bar-bracelet-2026-12-08",
       "title": "لغز الذهب: سبيكة 100 غرام ولا سوار 100 غرام عيار 21؟",
@@ -1376,7 +1376,8 @@
       "duration_s": "~20 (hook+question, 3 options, 5s countdown, «جاوب بالتعليقات»)",
       "answer": "A) the bar — posted next day as story + pinned comment, not in the reel",
       "publish_suggestion": "Waits for Bader's «ارفعها» + time; answer story/pinned comment the next day",
-      "credits": "~40 Higgsfield (estimate)"
+      "credits": "~40 Higgsfield (estimate)",
+      "episode_dir": "tools/studio/episodes/riddle-gold-2026-12-08"
     },
     {
       "number": 35,

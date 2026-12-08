@@ -45,3 +45,9 @@ Data date for the episode: **7 Dec 2026**. No stock prices are used.
 - Any probability number. / "October inflation 3.7%".
 - Any ruling on interest (halal/haram), any stock name or recommendation.
 - If the episode airs **after** 9 Dec: re-check whether CBK moved and fix the numbers.
+
+## تأكيد من موقع بنك الكويت المركزي (8 ديسمبر 2026، 1 الظهر بتوقيت الكويت)
+- **سعر الخصم 3.5%**: الصفحة الرئيسية https://www.cbk.gov.kw/en ، خانة Key Figures «Updated: Tue 08.12.2026: Discount Rate 3.5».
+- **سقف القرض الاستهلاكي والإسكاني = سعر الخصم + 3%**: قرار مجلس إدارة البنك المركزي، المادة (1)، ضمن «Resolutions Issued in Respect of Interest Rate Ceilings» https://www.cbk.gov.kw/en/images/section-06-2741_v90_tcm10-2741.pdf ، وتعليمات القروض الاستهلاكية والمقسطة، البند 10 https://www.cbk.gov.kw/en/images/section-13-2748_v50_tcm10-2748.pdf . يعني اليوم السقف 6.5%.
+- **الاستهلاكي فايدته ثابتة على سعر يوم المنح**: نفس البند 10 بالتعليمات.
+- **الإسكاني (المقسط)**: فايدة ثابتة، والعقد لازم ينص على مراجعتها كل 5 سنين، والتغيير ما يتعدى 2% فوق أو تحت. صار مؤكد من البنك المركزي نفسه، بس السكريبت باقي يقولها بشكل عام («كل كم سنة») إلا إذا بدر طلب غير جذي.

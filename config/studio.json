@@ -1240,6 +1240,27 @@
       "publish_suggestion": "Tonight Tue 8 Dec before 23:00 Kuwait — waits for Bader's «ارفعها» + time",
       "credits": "0",
       "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
+    },
+    {
+      "number": 30,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting his notes + ep29 format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-ounce-gram-2026-12-08",
+      "title": "لغز الأونصة: الذهب بالأخبار بالأونصة… كم يطلع غرام عيار 21 بالدينار؟",
+      "series": "لغز الاستثمار",
+      "ticker": null,
+      "format": "فصل وسبورة (format_rotation 9) — ريل لغز قصير",
+      "cast": [
+        "asasi"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/30-riddle-ounce-gram/script.md",
+      "dossier": "plans/2026-12-W50/30-riddle-ounce-gram/dossier.md",
+      "credits": "~35 Higgsfield (estimate)",
+      "duration_s": 25,
+      "blocked_on": "Bader's approval of episode 29 format (first riddle) — no credits before that",
+      "notes": "Gold $3,782/oz (TradingView + Kitco), USD = 0.3094 KD (CBK + TradingView) → 21k gram ≈ 32.9 KD («حوالي 33»). Options: 38 (forgot 0.875), 33 ✅, 1,170 (whole ounce). Recompute on filming day. Answer next day in story + pinned comment."
     }
   ],
   "cast_retired": {

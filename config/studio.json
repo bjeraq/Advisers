@@ -1226,7 +1226,7 @@
     },
     {
       "number": 28,
-      "status": "🟠 script v1 sent to Bader 8 Dec — waiting for hook choice + notes (deadline tonight 23:00 Kuwait)",
+      "status": "🟠 carousel v1 (7 slides, hook A) sent to Bader 8 Dec — waiting for «تمام» or notes (deadline tonight 23:00 Kuwait)",
       "ready": false,
       "slug": "tesla-spacex-2026-12-08",
       "title": "تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟",
@@ -1239,7 +1239,11 @@
       "publish_deadline": "2026-12-08T23:00:00+03:00",
       "publish_suggestion": "Tonight Tue 8 Dec before 23:00 Kuwait — waits for Bader's «ارفعها» + time",
       "credits": "0",
-      "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
+      "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B).",
+      "hook": "A — تسلا نزلت 10% بيوم واحد… والسبب مو السيارات (Bader 8 Dec)",
+      "carousel": "tools/studio/episodes/tesla-spacex-2026-12-08/carousel.json",
+      "carousel_zip": "tools/studio/episodes/tesla-spacex-2026-12-08/tesla_spacex_carousel.zip",
+      "caption": "tools/studio/episodes/tesla-spacex-2026-12-08/caption.md"
     },
     {
       "number": 31,

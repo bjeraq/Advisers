@@ -1,0 +1,12 @@
+{
+  "_comment": "Episode 29 gold riddle — audio gate takes (elevenlabs_v4 via Higgsfield, Fox=Arthur 30fc8796, stability 0.6, [strong Kuwaiti accent]). Bader 8 Dec: hook C, «يلا بنتج».",
+  "data_date": "2026-12-08",
+  "lines": {
+    "01": {"speaker": "dubb", "job": "97278a28-ee56-466f-9d85-19904d9cb26c", "dur": 4.91, "text": "نفس الوزن… بس واحد منهم يرجع لك فلوس أكثر. أي واحد؟"},
+    "02": {"speaker": "dubb", "job": "9e3af326-8179-4b95-a7c8-46e141aca107", "dur": 7.97, "text": "سبيكة مية غرام، وسوار مية غرام عيار واحد وعشرين. لما تبيعهم… أي واحد يرجع لك فلوس أكثر؟"},
+    "03": {"speaker": "dubb", "job": "e6d50f9f-ede6-4ba9-a606-ddfb846f152a", "dur": 6.03, "text": "ألف: السبيكة. باء: السوار. جيم: نفس الشي."},
+    "04": {"speaker": "dubb", "job": "aae64ba5-082f-41a0-985c-d6647c4b7aae", "dur": 5.72, "text": "جاوب بالتعليقات: ألف، باء، ولا جيم؟ والجواب باجر بالستوري."}
+  },
+  "stills": {"fox_bar_bracelet": "282e5329-da0f-4c39-b5e7-df485af9ab38 (chosen, stills/b.png; flag black on right OK)", "alt": "b3ad4fc2-552e-431e-a2fc-118a0872c913 (stills/a.png)", "options": "stills/options.png (local, 0 credits)", "_board": "stills_board.jpg — awaiting Bader (rules.image_gate)"},
+  "credits_spent": "~4 (4 audio + 2 images)"
+}

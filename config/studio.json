@@ -1260,6 +1260,27 @@
       "blocked_by": "ep29 riddle format approval (plan session session_01NUHirWZT1a9qEocu8tZYo8 notifies)",
       "credits": "~45 Higgsfield (estimate)",
       "duration_target_s": 22
+    },
+    {
+      "number": 34,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for episode 29 format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-down50-up50-2026-12-08",
+      "title": "لغز السهم: نزل 50% وبعدين صعد 50%… رجعت فلوسك؟",
+      "series": "لغز الاستثمار",
+      "ticker": null,
+      "format": "لغز — ديوانية (format_rotation 2): ريل قصير بسؤال و3 خيارات وعداد 5 ثواني، والجواب باكر بستوري وتعليق مثبت",
+      "cast": [
+        "saboor",
+        "mazloum"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/34-riddle-down50-up50/script.md",
+      "dossier": "plans/2026-12-W50/34-riddle-down50-up50/dossier.md",
+      "blocked_by": "episode 29 format approval (first riddle) — apply any format change before production",
+      "credits": "~55 Higgsfield (estimate)",
+      "notes": "No market numbers (illustrative 1,000 KWD). Answer B) 750; needs +100% to recover. No stock names, no prizes, no religious rulings, no sharia badge."
     }
   ],
   "cast_retired": {

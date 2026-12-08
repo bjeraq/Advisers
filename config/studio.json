@@ -1071,10 +1071,10 @@
       "publish_target": "2026-12-10",
       "script": "plans/2026-12-W49/scripts.md (section 23)",
       "dossier": "plans/2026-12-W49/23-memory-stocks/dossier.md",
-      "cast": "السلحفاة الشايب (RAED، شفاه، +3 إلى +5 dB) • الفلامنغو (Maryam 3AH0h1 + وسم الركادة، صوت فوق الحركة)",
+      "cast": "السلحفاة الشايب (RAED، شفاه، +3 إلى +5 dB) • الفلامنغو (Maryam Essa، صوت فوق الحركة)",
       "format": "بالسيارة على شارع الخليج بالليل",
       "notes": "MU وSNDK متوافقين (universe_us.csv 2026-11-06). أسعار سانديسك بعد تجزئة 8 إلى 1. «تجربة» كيوكسيا–إنفيديا مو «صفقة». لا «طارت». قبل التسجيل نحدّث الأسعار ونسب الشهر. ميزانية ~180 كريدت.",
-      "status": "🟠 v4 approved 7 Dec (hook B); audio gate v4 sent — waiting Bader ears",
+      "status": "🟠 audio approved 8 Dec (03 retake sent) — next: stills",
       "ready": false,
       "hook": "B",
       "lines": "tools/studio/episodes/memory-2026-12-03/lines.json"
@@ -1534,11 +1534,17 @@
       "note": "الهدهد — بدر اعتمدها 29 نوفمبر (حلقة 20)، نفس صوتها بالحلقة 15. وسم [strong Kuwaiti accent]، stability افتراضي"
     },
     "suyula": {
-      "name": "Maryam - Kuwaiti Soft & Storytelling",
-      "voice_id": "3AH0h1SXwwhE8vUUWuQW",
-      "tag": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited]",
-      "note": "⚠️ بدر 8 ديسمبر: هالصوت (Maryam 3AH0h1) طالع إماراتي واضح — مرفوض. البديل قيد التجربة: Maryam Essa (صوت الغزالة). | الفلامنغو — بدر اختارها 7 ديسمبر 2026 (حلقة 23، خيار D2) بعد ما رفض Yara/Hala/Yara القديمة (إماراتية) والأصوات المصممة (شامية). الصوت بدون الوسم يطلع صغير ومتحمس، فالوسم الكامل لازم بكل سطر. ⚠️ قريب من صوت الغزالة (مريم عيسى w0uhBAmNIG5kUDeaFEsA): لا تطلع الشخصيتين بنفس الحلقة.",
-      "rejected": true
-    }
+      "name": "Maryam Essa - Kuwaiti Calm & Warm",
+      "voice_id": "w0uhBAmNIG5kUDeaFEsA",
+      "tag": "[strong Kuwaiti accent]",
+      "note": "الفلامنغو — بدر اعتمدها 8 ديسمبر 2026 (حلقة 23). نفس صوت الغزالة (macro)، فلا تطلع الشخصيتين بنفس الحلقة. المرفوض للفلامنغو: Yara/Hala/Yara القديمة (إماراتي)، الأصوات المصممة (شامي)، Maryam 3AH0h1 (إماراتي، 8 ديسمبر)."
+    },
+    "_rejected_suyula": [
+      {
+        "voice_id": "3AH0h1SXwwhE8vUUWuQW",
+        "name": "Maryam - Kuwaiti Soft & Storytelling",
+        "why": "Emirati (Bader 8 Dec)"
+      }
+    ]
   }
 }

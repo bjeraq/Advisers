@@ -1277,11 +1277,11 @@
     },
     {
       "number": 31,
-      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for ep29 riddle-format approval (no credits spent)",
+      "status": "🟠 script v2 (ep29 approved format) sent to Bader 8 Dec 21:10 — waiting «تمام» (no credits spent)",
       "ready": false,
       "slug": "riddle-gold-silver-ratio-2026-12-08",
       "series": "لغز الاستثمار",
-      "title": "لغز المعادن: كيلو ذهب واحد يسوى كم كيلو فضة؟",
+      "title": "لغز المعادن: كيلو ذهب صافي يشتري كم كيلو فضة صافية؟",
       "ticker": null,
       "format": "لغز · سوق المباركية عند محل ذهب",
       "cast": [
@@ -1291,10 +1291,10 @@
       "data_date": "2026-12-08",
       "script": "plans/2026-12-W50/31-riddle-gold-silver-ratio/script.md",
       "dossier": "plans/2026-12-W50/31-riddle-gold-silver-ratio/dossier.md",
-      "answer": "ج — حوالي 83 كيلو فضة (TradingView 82.86 / Metalcharts 82.0) — recompute on filming day",
-      "duration_s": 22,
-      "credits": "~45 Higgsfield (estimate)",
-      "blocked_on": "ep29 format approval (plan session sends it)"
+      "answer": "ب) حوالي 83 كيلو (TradingView 82.86 / Metalcharts 82.0); trap أ) 45 = Jan 2026 ratio — recompute on filming day",
+      "duration_s": 30,
+      "credits": "~65 Higgsfield (estimate, ep29 format)",
+      "tools": "tools/studio/episodes/riddle-gold-2026-12-08/ (make_options/make_overlays/assemble/make_story)"
     },
     {
       "number": 30,

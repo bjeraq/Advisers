@@ -85,12 +85,37 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700
 .box li span{color:var(--mute);font-size:13px}
 .box li b{color:var(--c);font-weight:700}
 .box .none{color:var(--mute);font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 0}
+.rf{font:inherit;font-size:15px;font-weight:700;padding:8px 18px;min-height:44px;border:0;border-radius:22px;background:var(--ink);color:var(--bg);cursor:pointer}
+.rf:disabled{opacity:.5;cursor:default}
+.bar small{color:var(--mute);font-size:14px}
+.ep{font:inherit;font-size:14px;font-weight:700;color:var(--bg);background:var(--green);border:0;border-radius:10px;padding:5px 13px;min-height:36px;cursor:pointer}
+.lnk{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:start;cursor:pointer;font-weight:inherit;line-height:inherit}
+.lnk:hover{text-decoration:underline}
+.box li .lnk{color:var(--ink);font-weight:500}
+.rf:focus-visible,.ep:focus-visible,.lnk:focus-visible,dialog button:focus-visible,#toast button:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}
+#toast{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 44px 12px 16px;font-size:15px;line-height:1.6;box-shadow:0 6px 24px rgb(0 0 0/.25);z-index:9;display:none}
+#toast.on{display:block}
+#toast a{color:inherit;font-weight:700}
+#toast .x{position:absolute;top:6px;right:6px;width:32px;height:32px;border:0;background:none;color:inherit;font-size:16px;cursor:pointer}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:18px;width:min(440px,calc(100vw - 32px))}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+dialog h3{margin:0 0 6px;font-size:18px;line-height:1.4}
+dialog p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.opts{display:grid;gap:8px}
+.opts button{font:inherit;font-size:15px;text-align:start;padding:10px 14px;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);cursor:pointer}
+.opts button:hover{border-color:var(--ink)}
+.opts button b{display:block}
+.opts button span{color:var(--mute);font-size:13px}
+.opts .no{border:0;background:none;color:var(--mute);text-align:center}
+details.old summary{cursor:pointer;color:var(--mute);font-size:14px;padding:8px 0;min-height:36px}
 </style>
 <div dir="rtl" lang="ar">
 <header class="band" style="padding-bottom:0"><div class="wrap">
 <h1>بنك المواضيع</h1>
+<div class="bar"><button class="rf" id="rf" type="button">🔄 تحديث</button><small>يشيل المواضيع اللي فات وقتها، ويدوّر على مواضيع يديدة تهم السوق والمتابعين</small></div>
 <section class="now" id="now" aria-label="وين وقفنا" style="margin-bottom:22px"></section>
-<p class="sub">كل خانة مواضيعها كلها مع بعض: اللي ما استخدمتها، والجاهزة، واللي بالمونتاج، واللي ننطر لها خبر (⏳ خلص دورك، وبعد الخبر نعدل وننزل)، واللي مجدولة بمتريكول (📅 جاهزة وما تحتاج شغل)، واللي نزلت. علامة «دورك» بس على اللي فعلاً تحتاج ملاحظتك أو موافقتك. اضغط على أي موضوع يفتح مكانه الأصلي عشان تعدل عليه. آخر تحديث: الثلاثاء 8 ديسمبر 2026.</p>
+<p class="sub">كل خانة فيها: اللي ما استخدمناها، والجاهزة، واللي بالمونتاج، واللي ننطر لها خبر ⏳، واللي مجدولة بمتريكول 📅، واللي نزلت آخر 14 يوم (الأقدم بالأرشيف). اضغط على أي موضوع ما استخدمناه: تنفتح حلقته تحت خطة الأسبوع الحالي، ومن الخميس للسبت أسألك أول: هالأسبوع ولا الجاي. «دورك» بس على اللي فعلاً ينطرك. آخر تحديث: الثلاثاء 8 ديسمبر 2026.</p>
 <div class="tools">
 <input id="q" type="search" placeholder="دوّر على موضوع أو سهم…" aria-label="بحث">
 <button data-f="all" aria-pressed="true">الكل</button>
@@ -103,6 +128,8 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700
 </div>
 </div></header>
 <main class="band" style="padding-top:0"><div class="wrap"><div id="board"></div></div></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="pick" aria-labelledby="pickh"><h3 id="pickh"></h3><p id="pickp"></p><div class="opts" id="picko"></div></dialog>
 </div>
 <script>
 {
@@ -110,8 +137,12 @@ const CAT={gulf:"الكويتي والخليجي",usg:"الأمريكي والع
 const CATS={gulf:"كويتي وخليجي",usg:"أمريكي عام",usw:"أسهم الأسبوع"};
 // [خانة، العنوان، الفكرة، الصيغة، الأسبوع، الحالة، رقم الحلقة، وين واقف]
 const T=[
-["usw","تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟","محادثات الاندماج ويا سبيس إكس وقفت، والسهم نزل حوالي 10% الاثنين 7 ديسمبر. بوست سريع: شنو صار، وليش السوق انصدم، وشنو تراقب. الخبر يتأكد من مصدرين أول.","بوست سريع","الأسبوع 5","open",0,"⭐ اقتراح 8 ديسمبر"],
+["usw","تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟","محادثات الاندماج ويا سبيس إكس وقفت، والسهم نزل حوالي 10% الاثنين 7 ديسمبر. بوست سريع: شنو صار، وليش السوق انصدم، وشنو تراقب. الخبر يتأكد من مصدرين أول.","بوست سريع","الأسبوع 5","work",0,"بدر طلبها 8 ديسمبر: جلسة الحلقة 28 تنفتح الحين تحت خطة الأسبوع 5"],
 ["gulf","النفط فوق 90 دولار والناقلات بالخليج: شنو يعني لبورصة الكويت؟","برنت حوالي 91 دولار، وأوبك+ مثبتة الإنتاج لين 2027، والهجمات على الناقلات ترفع المخاطر. شلون سعر النفط يوصل لميزانية الكويت وأرباح شركاتها.","بالسيارة على شارع الخليج","الأسبوع 5","open",0,"⭐ اقتراح 8 ديسمبر"],
+["gulf","لغز الذهب: سبيكة 100 غرام ولا سوار 100 غرام عيار 21… أي واحد يرجع لك فلوس أكثر لما تبيع؟","السؤال وتحته 3 خيارات (السبيكة، السوار، نفس الشي) وعداد 5 ثواني، و«جاوب بالتعليقات». الجواب: السبيكة، لأن السوار فيه 87.5% ذهب بس، والمصنعية ما ترجع لك. الجواب ينحط بستوري باكر وبتعليق مثبت.","لغز · محل ذهب بالمباركية","الأسبوع 5","open",0,"🆕 لغز ميزان: اقتراح 8 ديسمبر"],
+["usg","لغز الأونصة: الذهب بالأخبار بالأونصة… كم يطلع غرام عيار 21 بالدينار؟","السعر بالأخبار للأونصة (31.1 غرام) بالدولار وعيار 24. الحل: تقسم على 31.1، وتضرب بـ 0.875 لعيار 21، وتحول للدينار. الأرقام تنحسب يوم التصوير، ويبين ليش سعر المحل غير.","لغز · فصل وسبورة","الأسبوع 5","open",0,"🆕 لغز ميزان: اقتراح 8 ديسمبر"],
+["usg","لغز المعادن: كيلو ذهب واحد يسوى كم كيلو فضة؟","نسبة الذهب للفضة: 3 خيارات وعداد، والجواب ينحسب يوم التصوير من السعرين. بعدها ليش الناس تراقب هالنسبة، ونربطها بحلقة الفضة.","لغز · محل ذهب بالمباركية","الأسبوع 5","open",0,"🆕 لغز ميزان: اقتراح 8 ديسمبر"],
+["gulf","لغز السهم: نزل 50% وبعدين صعد 50%… رجعت فلوسك؟","مثال بألف دينار: نزل 50% صار 500، وصعد 50% صار 750. يعني لا، لازم يصعد 100% عشان يرجع. لغز أسهم يمشي على البورصة الكويتية والأمريكية.","لغز · الديوانية","الأسبوع 5","open",0,"🆕 لغز ميزان: اقتراح 8 ديسمبر"],
 ["usg","الأسهم الأمريكية صارت تتداول 23 ساعة… شنو يعني لك من الكويت؟","من فجر الاثنين 7 ديسمبر ناسداك وNYSE Arca فتحوا جلسة ليلية: تقريباً طول اليوم بتوقيت الكويت ما عدا ساعة. بس مو كل وسيط يدعمها، والسيولة بالليل قليلة والفرق بين سعر البيع والشرا أكبر.","كاروسيل","الأسبوع 5","ran",26,"نزل: كاروسيل 7 شرائح على إنستغرام الاثنين 7 ديسمبر 7:12 المسا (متريكول)"],
 ["usw","أسبوع الفيدرالي والتضخم: موعدين يحركون السوق","الأربعاء 9 ديسمبر 10 بالليل: قرار الفايدة (المتوقع رفع). الخميس 10 ديسمبر 4:30 العصر: التضخم الأمريكي (المتوقع حوالي 3.7%). كاروسيل سريع بس.","بوست سريع أو كاروسيل","الأسبوع 4","open",0,"⭐ مهم هالأسبوع: ينزل قبل الأربعاء"],
 ["usw","برودكوم تعلن هالأسبوع: شريك الذكاء الاصطناعي اللي محد يعرفه","الشركة اللي تصمم شرائح لقوقل وغيرها. نتايجها الأربعاء 9 ديسمبر بعد إغلاق السوق (فجر الخميس بتوقيت الكويت)، ويا أدوبي نفس الليلة. والسهم يمر على الفحص الشرعي أول.","مقهى بين صديقين","الأسبوع 4","open",0,"⭐ مهم هالأسبوع: نتايج"],
@@ -172,9 +203,11 @@ const mcBox=x=>{const m=MC[x[6]];if(!m)return"";const by={};m.forEach(e=>{const 
 // المواعيد اللي يبرد بعدها الموضوع (بتوقيت الكويت): أول كلمات العنوان → [آخر وقت، ليش]
 const DUE={"الفيدرالي يرفع الفايدة":["2026-12-09T21:00:00+03:00","قبل قرار الفيدرالي الأربعاء 10 بالليل"],"أسبوع الفيدرالي والتضخم":["2026-12-09T21:00:00+03:00","قبل قرار الفيدرالي الأربعاء 10 بالليل"],"برودكوم تعلن":["2026-12-09T23:00:00+03:00","قبل نتايجها الأربعاء بالليل"],"كوستكو":["2026-12-10T23:00:00+03:00","قبل نتايجها الخميس بالليل"],"تسلا طاحت 10%":["2026-12-08T23:00:00+03:00","اليوم وهو طازج"],"النفط فوق 90":["2026-12-11T23:00:00+03:00","هالأسبوع"]};
 const due=x=>{const k=Object.keys(DUE).find(k=>x[1].startsWith(k));return k?DUE[k]:null};
+// موضوع ما استخدمناه وفات وقته: ينشال من الصفحة على طول (وجلسة التحديث تمسحه من الملف)
+const stale=x=>x[5]==="open"&&!!due(x)&&new Date(due(x)[0])<=Date.now();
 function drawNow(){
-const now=Date.now(),L=(x,extra)=>{const h=home(x);return `<li>${h?`<a href="${h[0]}">${x[6]?x[6]+" · ":""}${esc(x[1])}</a>`:`<strong>${esc(x[1])}</strong>`}${extra?`<span>${extra}</span>`:""}</li>`};
-const live=T.filter(x=>st(x)!=="ran");
+const now=Date.now(),L=(x,extra)=>{const a=act(x),h=a?null:home(x),t=(x[6]?x[6]+" · ":"")+esc(x[1]);return `<li>${a?`<button type="button" class="lnk" data-ep="${T.indexOf(x)}">${t}</button>`:h?`<a href="${h[0]}">${t}</a>`:`<strong>${t}</strong>`}${extra?`<span>${extra}</span>`:""}</li>`};
+const live=T.filter(x=>st(x)!=="ran"&&!stale(x));
 const mineL=live.filter(x=>x[5]==="work"&&mine(x[7]));
 const soon=live.filter(x=>{const d=due(x);return d&&new Date(d[0])>now&&st(x)!=="sched"&&!mineL.includes(x)}).sort((a,b)=>new Date(due(a)[0])-new Date(due(b)[0]));
 const busy=live.filter(x=>(x[5]==="work"||x[5]==="wait")&&!mineL.includes(x)&&!soon.includes(x));
@@ -196,25 +229,70 @@ const board=document.getElementById("board"),q=document.getElementById("q");
 const SES={"12": "session_01NUHirVuPnZ9Hb96qZ3yeQb", "13": "session_01NUHirZt71brpEddnzoyvoT", "14": "session_01NUHirXFCgm1oGTZuM1UGkZ", "15": "session_01NUHirYv6J6Jm6jcsFagTXu", "16": "session_01NUHirXVcc3imtiFSN42AHw", "17": "session_01NUHirXV6MQ2piHp7T4mwDF", "19": "session_01NUHirYn855P3H7VQ1LKWwB", "20": "session_01NUHirYVRy9EmQWTpGVkpnP", "21": "session_01NUHirZkDzfdrHj5aDMvHiL", "22": "session_01NUHirZuPAUewaMWmPsdFQe", "23": "session_01NUHirZXQKUL96c7cXnXesi", "24": "session_01NUHirYRcHZgTfhr89tBEmf", "26": "session_01NUHirXFpPc4chC2z5NE5Rj", "27": "session_01NUHirYpf7T6ZESjcqDHwuE"};
 const VID={"24": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/c2134bd5-48b6-428b-aaf3-d3adf059ce14.mp4", "17": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/d93806f8-af14-4091-9c0b-3e2c193d6f9b.mp4", "1": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/5d8f85c4-8866-418f-bd09-af079c2512d4.mp4", "2": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1249c2a3-6854-400c-9006-a9c5283d71ad.mp4", "3": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/9be5b994-2086-4ffa-8a99-7125f68e35f1.mp4", "4": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a97493cd-aaa4-40d4-b1c6-c3e7b20f1b8e.mp4", "5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/0ef8de58-ace8-4e47-8c7c-a94498f13b0f.mp4", "7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/8d494601-3f42-417a-8d7d-d6b037eb5cdc.mp4", "6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/f18d1f12-bdd8-424d-a0fc-01e3ea68d55f.mp4", "8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/a0f40dd4-04bf-4719-b235-a344566437a1.mp4", "9": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ba9431bb-708a-4b7e-a445-0bdc9863a318.mp4", "10": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/e8a7c544-f271-4b31-83d0-e416504774d4.mp4", "12": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1248d441-4dca-4766-b316-ea6386353208.mp4", "11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/30a7ddac-0c97-4700-9235-a809363f84e9.mp4", "14": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/7c631c7f-2a5c-46fe-87b2-d457d76e120f.mp4", "15": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/ea930eda-2e65-436d-beac-530d78160da9.mp4"};
 const PLAN={"الأسبوع 5":"session_01NUHirWZT1a9qEocu8tZYo8","الأسبوع 4":"session_01NUHirV93oK5j6W6VPKiBTm","الأسبوع 3":"session_01NUHirYosViRMwVFCXSq4Tj","الأسبوع 2":"session_01NUHirVwqdBMUEUB9nKM7Uw"};
-const CUR="session_01NUHirWZT1a9qEocu8tZYo8"; // جلسة الخطة الحالية: كل أسبوع تتغير
+// الأسبوع من الأحد للجمعة. الأسبوع 5 بدا الأحد 6 ديسمبر، والأسبوع الحالي ينحسب بروحه من التاريخ.
+const W0=Date.parse("2026-12-06T00:00:00+03:00");
+const curWk=()=>"الأسبوع "+(5+Math.floor((Date.now()-W0)/(7*864e5)));
+const nextWk=w=>"الأسبوع "+(parseInt(w.replace(/\D/g,""),10)+1);
+const MAIN="session_01PB9nMJgVkqgevSEhjWdHF8"; // جلسة Advisers
+const RS="session_01NUHirXQpswpXmEMQboMH8g"; // جلسة تحديث البنك
+const CUR=PLAN[curWk()]||PLAN["الأسبوع 5"]; // جلسة خطة الأسبوع الحالي
 const U=id=>"https://claude.ai/code/"+id;
 const SEST={"خريطة الأسبوع 1": "session_01NUHirVzXrJrmoMvguajj54", "أرامكو": "session_01NUHirViTiAdXKjwax2Bz9D"};
 const sid=x=>SES[x[6]]||SEST[x[1].split(":")[0]];
-const home=x=>sid(x)?[U(sid(x)),"افتح الجلسة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(x[5]==="open"?CUR:PLAN[x[4]]),x[6]?"السكريبت بجلسة خطة "+x[4]:"تبيه؟ اطلب جلسته من جلسة الخطة"]:null;
+const home=x=>sid(x)?[U(sid(x)),"افتح الجلسة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(PLAN[x[4]]),"افتح خطة "+x[4]]:null;
+const act=x=>x[5]==="open"&&!sid(x); // موضوع ما له حلقة: الضغطة تفتح حلقته
 const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);
-const card=(x,showCat)=>{const h=home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${st(x)==="sched"?mcBox(x):x[7]&&x[5]!=="open"?`<div class="step"><span>${st(x)==="wait"?"⏳ ":""}${esc(x[7])}</span>${st(x)!=="wait"&&mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${h||v?`<div class="go">${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
+const card=(x,showCat)=>{const a=act(x),i=T.indexOf(x),h=a?null:home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${a?`<button type="button" class="lnk" data-ep="${i}">${esc(x[1])}</button>`:h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${st(x)==="sched"?mcBox(x):x[7]&&x[5]!=="open"?`<div class="step"><span>${st(x)==="wait"?"⏳ ":""}${esc(x[7])}</span>${st(x)!=="wait"&&mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${a||h||v?`<div class="go">${a?`<button type="button" class="ep" data-ep="${i}">سوّ حلقة ←</button>`:""}${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
 const ST=[["open","ما استخدمتها بعد","idle"],["ready","جاهزة للنشر","green"],["work","بالمونتاج","orange"],["wait","ننطر خبر","wait"],["sched","مجدولة بمتريكول","blue"],["ran","نزلت","blue"]];
+const doneLi=x=>{const l=sid(x)?U(sid(x)):VID[x[6]];return `<li><b>${x[6]||""}</b>${l?`<a href="${l}"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}${MC[x[6]]?`<em>${esc(dayTxt(MC[x[6]][0][1]))}</em>`:""}</li>`};
+// «نزلت»: آخر 14 يوم بس، والأقدم بالأرشيف
+const ranList=r=>{const f=r.filter(x=>MC[x[6]]&&Date.now()-new Date(MC[x[6]].slice(-1)[0][1])<14*864e5),o=r.filter(x=>!f.includes(x));return `${f.length?`<ul class="done">${f.map(doneLi).join("")}</ul>`:`<p class="empty">ما نزل شي آخر 14 يوم.</p>`}${o.length?`<details class="old"${F==="ran"?" open":""}><summary>الأرشيف (${o.length})</summary><ul class="done">${o.map(doneLi).join("")}</ul></details>`:""}`};
 function draw(){
 const s=q.value.trim();
 board.innerHTML=`<div class="cols">${Object.keys(CAT).map(k=>{
-const all=T.filter(x=>x[0]===k&&(!s||(x[1]+" "+x[2]).includes(s)));
+const all=T.filter(x=>x[0]===k&&!stale(x)&&(!s||(x[1]+" "+x[2]).includes(s)));
 const groups=ST.filter(g=>F==="all"||g[0]===F).map(g=>{const r=all.filter(x=>st(x)===g[0]);if(!r.length)return"";
-return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?`<ul class="done">${r.map(x=>{const l=sid(x)?U(sid(x)):VID[x[6]];return `<li><b>${x[6]}</b>${l?`<a href="${l}"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}${MC[x[6]]?`<em>${esc(dayTxt(MC[x[6]][0][1]))}</em>`:""}</li>`}).join("")}</ul>`:`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
+return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?ranList(r):`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
 return `<section class="col"><h2>${esc(CAT[k])}</h2>${groups||`<p class="empty">ما فيه شي هني بهالفلتر.</p>`}</section>`}).join("")}</div>`;
 }
 document.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",()=>{F=b.dataset.f;document.querySelectorAll(".tools button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()}));
 q.addEventListener("input",draw);
 draw();
 drawNow();
+// يوصل طلب بدر لكلود (جلسة فيها البنك) من نفس الضغطة. إذا ما ينفع، ننسخ الرسالة ونفتح الجلسة.
+let ROOM=null,CAN="off";const OKS=["available","available_if_summoned","available_if_opened"];
+const recheck=()=>{if(ROOM)ROOM.canSendToClaudeSession().then(v=>{CAN=v},()=>{CAN="off"})};
+try{if(window.claude&&window.claude.use)window.claude.use("room").then(r=>{ROOM=r;recheck()},()=>{})}catch(e){}
+const clean=v=>String(v||"").replace(/[\u00ad\u061c\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]/g,"");
+const toast=document.getElementById("toast");let tt;
+const say=(html,ms)=>{toast.innerHTML=html+`<button type="button" class="x" aria-label="سكّر">✕</button>`;toast.classList.add("on");clearTimeout(tt);if(ms)tt=setTimeout(()=>toast.classList.remove("on"),ms)};
+toast.addEventListener("click",e=>{if(e.target.closest(".x"))toast.classList.remove("on")});
+function manual(text,ses,why){const show=c=>say(`${why?esc(why)+" ":""}افتح <a href="${U(ses)}" target="_blank" rel="noopener">الجلسة</a> وارسل لها${c?" (نسختها لك)":""}: «${esc(text)}»`);
+try{navigator.clipboard.writeText(text).then(()=>show(true),()=>show(false))}catch(e){show(false)}}
+function ask(data,text,ses,okMsg){
+if(!ROOM||!OKS.includes(CAN)){manual(text,ses,"");return}
+let p;try{p=ROOM.sendToClaudeSession(data,{deliver:"send",attachPresence:false,onStatus:v=>{if(v.state==="sent")say("✅ "+okMsg,10000);else if(v.state==="failed")manual(text,ses,"ما وصل الطلب لكلود.")}})}catch(e){p=Promise.reject(e)}
+say("⏳ أرسل الطلب لكلود…");
+p.then(r=>{if(!r||!r.id)say("✅ "+okMsg+(r&&r.to==="pane"?" (إذا سألك بالمحادثة، اضغط إرسال)":""),12000)},e=>{recheck();manual(text,ses,e&&e.code==="rate_limited"?"ضغطت وايد بسرعة، انطر شوي.":"")});
+}
+const NOTE="هذا طلب بدر من بنك المواضيع (https://claude.ai/artifact/CQT75Kpgdv8CVNevacH4qM). نفّذه حسب config/studio.json → topic_bank_actions.";
+document.getElementById("rf").addEventListener("click",e=>{
+const n=T.filter(stale).length;draw();drawNow();const b=e.currentTarget;b.disabled=true;setTimeout(()=>{b.disabled=false},60000);
+ask({label:"تحديث بنك المواضيع",action:"refresh_topic_bank",refresh_session:RS,stale_hidden:n,note:NOTE},"حدّث بنك المواضيع",RS,(n?`شلت ${n} مواضيع فات وقتها. `:"")+"جلسة التحديث تدوّر الحين على مواضيع يديدة، وترجع هني بعد حوالي 10 دقايق.");
+});
+function epReq(x,wk,when){const ses=PLAN[wk]||"";
+ask({label:clean("حلقة يديدة: "+x[1]).slice(0,110),action:"new_episode",topic:clean(x[1]),idea:clean(x[2]).slice(0,600),format:clean(x[3]),drawer:CATS[x[0]],week:wk,plan_session:ses,publish:when,note:NOTE},"سوّ حلقة يديدة تحت خطة "+wk+": "+x[1],ses||MAIN,"تنفتح جلسة الحلقة تحت خطة "+wk+" خلال دقايق، وتلقاها هني بزر «افتح الجلسة».")}
+const dlg=document.getElementById("pick");let PX=null;
+document.addEventListener("click",e=>{
+const b=e.target.closest("[data-ep]");if(b){const x=T[+b.dataset.ep];if(!x)return;const w=curWk(),d=kw(new Date().toISOString()).getUTCDay();
+if(d<4){epReq(x,w,"هالأسبوع");return}
+const nw=nextWk(w);PX=x;
+document.getElementById("pickh").textContent="وين نحط هالحلقة؟";
+document.getElementById("pickp").textContent="«"+x[1]+"» · اليوم "+DAY[d]+"، و"+w+" يخلص الجمعة.";
+document.getElementById("picko").innerHTML=`<button type="button" data-pk="cur"><b>${esc(w)}</b><span>تنزل ${d===4?"اليوم الخميس أو باكر الجمعة":"اليوم "+DAY[d]}</span></button><button type="button" data-pk="next"><b>${esc(nw)}</b><span>${PLAN[nw]?"أحطها تحت خطته":"أسوي خطة "+esc(nw)+" وأحطها تحتها"}</span></button><button type="button" class="no" data-pk="no">لا، بعدين</button>`;
+if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");return}
+const k=e.target.closest("[data-pk]");if(k&&PX){const w=curWk(),x=PX;PX=null;dlg.close?dlg.close():dlg.removeAttribute("open");
+if(k.dataset.pk==="cur")epReq(x,w,"هالأسبوع: اليوم أو باكر");else if(k.dataset.pk==="next")epReq(x,nextWk(w),"الأسبوع الجاي")}
+});
 }
 </script>

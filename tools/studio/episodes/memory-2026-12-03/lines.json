@@ -165,6 +165,17 @@
         "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] يا اللي عندك سانديسك ولا مايكرون: شِنُو بتسوي قبل النتايج؟ تبيع، تزيد، ولا ما تلمسه؟ اكْتِب لنا بالكومنتات.",
         "audio": "lines/v4/09.mp3"
       }
+    },
+    "flamingo_rejected": "Bader 8 Dec: Maryam 3AH0h1 (D2) sounds clearly Emirati",
+    "flamingo_essa": {
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA (gazelle's voice), tag [strong Kuwaiti accent]",
+      "lines": {
+        "03": "Q3aKmdHImsczCLtHIEfh",
+        "05": "qLwZc270fwH0T2qmcJOU",
+        "07": "sBMgGSTgyNXyxEe8J9Kz",
+        "09": "ENfSblyW2IT0RF7Xnylg"
+      },
+      "dir": "lines/v4/essa/"
     }
   }
 }

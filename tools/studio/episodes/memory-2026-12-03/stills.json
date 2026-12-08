@@ -39,5 +39,38 @@
     "job": "2365c75a-a051-462b-b6e5-49e6f6c32c38",
     "shot": "car toward camera, both visible through windshield",
     "note": "alt opener / ending"
+  },
+  "_v1_verdict": "Bader 8 Dec: rejected — seats swapped between shots, same background behind both, flamingo seatbelt wrong side, car must drive forward → rules.car_geography",
+  "v3": {
+    "_comment": "Picks proposed to Bader 8 Dec after rules.car_geography",
+    "81": {
+      "job": "b94e294c-c0b5-41a0-9e65-0e1a237c91a0",
+      "shot": "drone from behind, car drives forward away, sea on passenger (right) side",
+      "use": "hook 01 opener"
+    },
+    "52": {
+      "job": "322e6c4d-e9c7-4e3f-becc-d94711d04676",
+      "shot": "tortoise driver, left seat, city through his left window, belt L-shoulder→R-hip",
+      "use": "intone 01/02, 04/06/08"
+    },
+    "91": {
+      "job": "fbb240de-45ac-4749-837b-4ada92cfb614",
+      "shot": "flamingo passenger talking toward driver, sea+towers through her right window, belt R-shoulder→L-hip",
+      "use": "VO 03/05/07"
+    },
+    "71f": {
+      "media": "e5a6ba2a-4e4b-425a-aefc-197df4e20b7f",
+      "source_job": "edd7b2cc-9b8a-403f-b05c-d3e0778531e1",
+      "shot": "flamingo to camera (job 71 mirrored so window+belt are on the correct side)",
+      "use": "closing 09"
+    },
+    "rejected": {
+      "51": "belt on wrong shoulder",
+      "61": "belt wrong shoulder",
+      "62": "odd pose/back seats",
+      "72": "window on wrong side",
+      "82": "sea on driver side",
+      "92": "possible third wing"
+    }
   }
 }

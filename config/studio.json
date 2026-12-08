@@ -1315,7 +1315,7 @@
     },
     {
       "number": 32,
-      "status": "🟠 script v1 sent to Bader 8 Dec — production waits for ep29 riddle-format approval (no credits spent)",
+      "status": "🟠 carousel v1 sent to Bader 8 Dec (switched from reel at his request — no video, no credits) — waits for his notes / «ارفعها» + time",
       "ready": false,
       "series": "لغز الاستثمار",
       "slug": "riddle-23h-2026-12-08",
@@ -1323,15 +1323,16 @@
       "ticker": null,
       "session_date": "2026-12-08",
       "data_date": "2026-12-08",
-      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7) — ريل لغز قصير",
-      "cast": "الجربوع (Ian، شفاه) • الهدهد (Raina، صوت فوق حركة)",
+      "format": "كاروسيل بس (طلب بدر 8 ديسمبر: «ما أبي كل شيء أسويه فيديو») — 4 شرائح، الجواب ما يطلع بالكاروسيل",
       "script": "plans/2026-12-W50/32-riddle-23h/script.md",
       "dossier": "plans/2026-12-W50/32-riddle-23h/dossier.md",
       "answer": "ج) 23 ساعة — story + pinned comment text in script.md, posted the day after the reel",
       "linked_episode": 26,
-      "blocked_by": "ep29 riddle format approval (plan session session_01NUHirWZT1a9qEocu8tZYo8 notifies)",
-      "credits": "~45 Higgsfield (estimate)",
-      "duration_target_s": 22
+      "credits": "0",
+      "carousel": "tools/studio/episodes/riddle-23h-2026-12-08/carousel.json",
+      "carousel_zip": "tools/studio/episodes/riddle-23h-2026-12-08/riddle_23h_carousel.zip",
+      "caption": "tools/studio/episodes/riddle-23h-2026-12-08/caption.md",
+      "notes": "Bader 8 Dec: carousel instead of reel. Slides: hook (كم ساعة؟) • options أ/ب/ج • hint (Kuwait 5am / NY 9pm) • answer in comments. Answer (ج 23h) goes in story + pinned comment next day (text in script.md). Video script kept in script.md as reference only."
     },
     {
       "number": 34,

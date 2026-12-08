@@ -1,0 +1,5 @@
+src/
+build/*.mp4
+build/f*.png
+build/g*.png
+build/*.txt

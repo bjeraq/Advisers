@@ -73,5 +73,15 @@
     "options": "stills/options.png (local, 0 credits)",
     "_board": "stills_board.jpg — awaiting Bader (rules.image_gate)"
   },
-  "credits_spent": "~8"
+  "credits_spent": "~65",
+  "video": {
+    "intone_A": {
+      "job": "5e6375ba-0d84-4e28-acc3-ea8c76f7fdb4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/hf_20261208_165533_5e6375ba-0d84-4e28-acc3-ea8c76f7fdb4.mp4",
+      "inputs": "character 93912ca3 (ep17 fox crop; still b failed the face check, job bb7b1e0b refused), location still b 282e5329, audio 02D + 04",
+      "cuts": "A 0–12.1 (02D), D 12.3–end (04)",
+      "cost": 57
+    },
+    "assembly": "make_options.py → make_overlays.py → assemble.py src/intone_A.mp4 12.1 12.3 → build/riddle29_draft720.mp4 (31.5s, 720x1280)"
+  }
 }

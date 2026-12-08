@@ -1237,8 +1237,8 @@
     },
     {
       "number": 28,
-      "status": "🟠 carousel v1 (7 slides, hook A) sent to Bader 8 Dec — waiting for «تمام» or notes (deadline tonight 23:00 Kuwait)",
-      "ready": false,
+      "status": "🟢 carousel approved by Bader 8 Dec («يلا نشوف له وقت وننزله») — waiting for «ارفعها» + time (suggested 19:00 Kuwait; deadline 23:00)",
+      "ready": true,
       "slug": "tesla-spacex-2026-12-08",
       "title": "تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟",
       "ticker": "TSLA (compliant)",

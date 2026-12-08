@@ -108,6 +108,13 @@ dialog p{margin:0 0 14px;color:var(--mute);font-size:15px}
 .opts button b{display:block}
 .opts button span{color:var(--mute);font-size:13px}
 .opts .no{border:0;background:none;color:var(--mute);text-align:center}
+.rid{margin-top:clamp(22px,3vw,34px)}
+.rid>h2{font-size:21px;margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink);display:flex;gap:8px;align-items:center}
+.rid>h2 small{font-size:13px;font-weight:500;color:var(--mute);background:var(--tint);border-radius:10px;padding:0 8px}
+.rid>p{color:var(--mute);margin:8px 0 14px;font-size:15px}
+.rgrid>div{display:grid}
+@media(min-width:760px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 details.old summary{cursor:pointer;color:var(--mute);font-size:14px;padding:8px 0;min-height:36px}
 </style>
 <div dir="rtl" lang="ar">
@@ -244,15 +251,19 @@ const sid=x=>SES[x[6]]||SEST[x[1].split(":")[0]];
 const home=x=>sid(x)?[U(sid(x)),"افتح الجلسة"]:x[5]!=="ran"&&PLAN[x[4]]?[U(PLAN[x[4]]),"افتح خطة "+x[4]]:null;
 const act=x=>x[5]==="open"&&!sid(x); // موضوع ما له حلقة: الضغطة تفتح حلقته
 const mine=t=>/عندك|تنطر موافقتك|ينطر موافقتك|تنطر ملاحظاتك/.test(t);
-const card=(x,showCat)=>{const a=act(x),i=T.indexOf(x),h=a?null:home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${a?`<button type="button" class="lnk" data-ep="${i}">${esc(x[1])}</button>`:h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${st(x)==="sched"?mcBox(x):x[7]&&x[5]!=="open"?`<div class="step"><span>${st(x)==="wait"?"⏳ ":""}${esc(x[7])}</span>${st(x)!=="wait"&&mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(CATS[x[0]])}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${a||h||v?`<div class="go">${a?`<button type="button" class="ep" data-ep="${i}">سوّ حلقة ←</button>`:""}${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
+const card=(x,showCat)=>{const a=act(x),i=T.indexOf(x),h=a?null:home(x),v=VID[x[6]];return `<div class="card"><div class="top">${x[6]?`<span class="num">${x[6]}</span>`:""}<h4>${a?`<button type="button" class="lnk" data-ep="${i}">${esc(x[1])}</button>`:h?`<a href="${h[0]}">${esc(x[1])}</a>`:esc(x[1])}</h4></div>${x[2]?`<p>${esc(x[2])}</p>`:""}${st(x)==="sched"?mcBox(x):x[7]&&x[5]!=="open"?`<div class="step"><span>${st(x)==="wait"?"⏳ ":""}${esc(x[7])}</span>${st(x)!=="wait"&&mine(x[7])?`<span class="you">دورك</span>`:""}</div>`:""}<div class="meta">${showCat?`<span>${esc(/^لغز (الذهب|الأونصة|المعادن|الفضة)/.test(x[1])?"ذهب ومعادن":x[0]==="gulf"?"أسهم كويتية":"أسهم أمريكية")}</span>`:""}${x[3]?`<span>${esc(x[3])}</span>`:""}<span>انطرح ${esc(x[4])}</span>${x[5]==="open"&&x[7]?`<span>${esc(x[7])}</span>`:""}</div>${a||h||v?`<div class="go">${a?`<button type="button" class="ep" data-ep="${i}">سوّ حلقة ←</button>`:""}${h?`<a class="btn" href="${h[0]}">${h[1]} ←</a>`:""}${v?`<a class="btn alt" href="${v}">الفيديو</a>`:""}</div>`:""}</div>`};
 const ST=[["open","ما استخدمتها بعد","idle"],["ready","جاهزة للنشر","green"],["work","بالمونتاج","orange"],["wait","ننطر خبر","wait"],["sched","مجدولة بمتريكول","blue"],["ran","نزلت","blue"]];
 const doneLi=x=>{const l=sid(x)?U(sid(x)):VID[x[6]];return `<li><b>${x[6]||""}</b>${l?`<a href="${l}"><s>${esc(x[1])}</s></a>`:`<s>${esc(x[1])}</s>`}${MC[x[6]]?`<em>${esc(dayTxt(MC[x[6]][0][1]))}</em>`:""}</li>`};
 // «نزلت»: آخر 14 يوم بس، والأقدم بالأرشيف
 const ranList=r=>{const f=r.filter(x=>MC[x[6]]&&Date.now()-new Date(MC[x[6]].slice(-1)[0][1])<14*864e5),o=r.filter(x=>!f.includes(x));return `${f.length?`<ul class="done">${f.map(doneLi).join("")}</ul>`:`<p class="empty">ما نزل شي آخر 14 يوم.</p>`}${o.length?`<details class="old"${F==="ran"?" open":""}><summary>الأرشيف (${o.length})</summary><ul class="done">${o.map(doneLi).join("")}</ul></details>`:""}`};
+// ألغاز «لغز الاستثمار» (الصيغة تبدأ بـ «لغز»): لها خانة لحالها فوق
+const isR=x=>/^لغز/.test(x[3]||"");
+const colr=x=>(ST.find(g=>g[0]===st(x))||ST[0])[2];
 function draw(){
-const s=q.value.trim();
-board.innerHTML=`<div class="cols">${Object.keys(CAT).map(k=>{
-const all=T.filter(x=>x[0]===k&&!stale(x)&&(!s||(x[1]+" "+x[2]).includes(s)));
+const s=q.value.trim(),hit=x=>!s||(x[1]+" "+x[2]).includes(s);
+const R=T.filter(x=>isR(x)&&!stale(x)&&hit(x)&&(F==="all"||st(x)===F));
+board.innerHTML=`${R.length?`<section class="rid"><h2>🧩 لغز الاستثمار <small>${R.length}</small></h2><p>ألغاز هالأسبوع: 3 ذهب ومعادن، و2 أسهم أمريكية، و1 أسهم كويتية. كل لغز حلقة برقمها تحت خطة الأسبوع، اضغط عليه يفتح لك جلسته.</p><div class="grid rgrid">${R.sort((a,b)=>(+a[6]||999)-(+b[6]||999)).map(x=>`<div style="--c:var(--${colr(x)})">${card(x,true)}</div>`).join("")}</div></section>`:""}<div class="cols">${Object.keys(CAT).map(k=>{
+const all=T.filter(x=>x[0]===k&&!isR(x)&&!stale(x)&&hit(x));
 const groups=ST.filter(g=>F==="all"||g[0]===F).map(g=>{const r=all.filter(x=>st(x)===g[0]);if(!r.length)return"";
 return `<div class="grp" style="--c:var(--${g[2]})"><h4 class="gh"><i></i>${g[1]} <small>${r.length}</small></h4>${g[0]==="ran"?ranList(r):`<div class="grid">${r.map(x=>card(x,false)).join("")}</div>`}</div>`}).join("");
 return `<section class="col"><h2>${esc(CAT[k])}</h2>${groups||`<p class="empty">ما فيه شي هني بهالفلتر.</p>`}</section>`}).join("")}</div>`;

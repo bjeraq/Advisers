@@ -1237,8 +1237,8 @@
     },
     {
       "number": 28,
-      "status": "🟠 carousel v1 (7 slides, hook A) sent to Bader 8 Dec — waiting for «تمام» or notes (deadline tonight 23:00 Kuwait)",
-      "ready": false,
+      "status": "🟢 carousel approved by Bader 8 Dec («يلا نشوف له وقت وننزله») — waiting for «ارفعها» + time (suggested 19:00 Kuwait; deadline 23:00)",
+      "ready": true,
       "slug": "tesla-spacex-2026-12-08",
       "title": "تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟",
       "ticker": "TSLA (compliant)",
@@ -1522,7 +1522,8 @@
       "name": "Maryam - Kuwaiti Soft & Storytelling",
       "voice_id": "3AH0h1SXwwhE8vUUWuQW",
       "tag": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited]",
-      "note": "الفلامنغو — بدر اختارها 7 ديسمبر 2026 (حلقة 23، خيار D2) بعد ما رفض Yara/Hala/Yara القديمة (إماراتية) والأصوات المصممة (شامية). الصوت بدون الوسم يطلع صغير ومتحمس، فالوسم الكامل لازم بكل سطر. ⚠️ قريب من صوت الغزالة (مريم عيسى w0uhBAmNIG5kUDeaFEsA): لا تطلع الشخصيتين بنفس الحلقة."
+      "note": "⚠️ بدر 8 ديسمبر: هالصوت (Maryam 3AH0h1) طالع إماراتي واضح — مرفوض. البديل قيد التجربة: Maryam Essa (صوت الغزالة). | الفلامنغو — بدر اختارها 7 ديسمبر 2026 (حلقة 23، خيار D2) بعد ما رفض Yara/Hala/Yara القديمة (إماراتية) والأصوات المصممة (شامية). الصوت بدون الوسم يطلع صغير ومتحمس، فالوسم الكامل لازم بكل سطر. ⚠️ قريب من صوت الغزالة (مريم عيسى w0uhBAmNIG5kUDeaFEsA): لا تطلع الشخصيتين بنفس الحلقة.",
+      "rejected": true
     }
   }
 }

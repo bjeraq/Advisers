@@ -1242,6 +1242,27 @@
       "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
     },
     {
+      "number": 31,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for ep29 riddle-format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-gold-silver-ratio-2026-12-08",
+      "series": "لغز الاستثمار",
+      "title": "لغز المعادن: كيلو ذهب واحد يسوى كم كيلو فضة؟",
+      "ticker": null,
+      "format": "لغز · سوق المباركية عند محل ذهب",
+      "cast": [
+        "fanni"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/31-riddle-gold-silver-ratio/script.md",
+      "dossier": "plans/2026-12-W50/31-riddle-gold-silver-ratio/dossier.md",
+      "answer": "ج — حوالي 83 كيلو فضة (TradingView 82.86 / Metalcharts 82.0) — recompute on filming day",
+      "duration_s": 22,
+      "credits": "~45 Higgsfield (estimate)",
+      "blocked_on": "ep29 format approval (plan session sends it)"
+    },
+    {
       "number": 30,
       "status": "🟠 script v1 sent to Bader 8 Dec — waiting his notes + ep29 format approval (no credits spent)",
       "ready": false,
@@ -1302,6 +1323,27 @@
       "blocked_by": "episode 29 format approval (first riddle) — apply any format change before production",
       "credits": "~55 Higgsfield (estimate)",
       "notes": "No market numbers (illustrative 1,000 KWD). Answer B) 750; needs +100% to recover. No stock names, no prizes, no religious rulings, no sharia badge."
+    },
+    {
+      "number": 33,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for episode 29 format approval + Costco Q1 results (Thu 10 Dec US). No credits spent",
+      "ready": false,
+      "slug": "riddle-costco-2026-12-08",
+      "series": "لغز الاستثمار",
+      "title": "لغز كوستكو: نص ربحها يجي من وين؟",
+      "ticker": "COST (compliant)",
+      "session_date": "2026-12-08",
+      "data_date": "2026-08-30 (FY2026, reported 2026-09-24)",
+      "format": "تمشية بمول قدام محل (format_rotation 1) — ريل لغز قصير ~22ث",
+      "cast": [
+        "thawr"
+      ],
+      "cast_note": "الضب (أبو صقر، voices_elevenlabs.thawr)، شفاه، يكلم الكاميرا",
+      "script": "plans/2026-12-W50/33-riddle-costco/script.md",
+      "dossier": "plans/2026-12-W50/33-riddle-costco/dossier.md",
+      "session": "https://claude.ai/code/session_01NUHirVzGEhhrp6r9pvytoC",
+      "credits": "~50 Higgsfield (estimate)",
+      "notes": "FY2026: membership fees ~5.91B$ / operating income ~11.69B$ ≈ 50.6% (Q4 48.7%) → wording «تقريباً نص» not «أغلب»; question excludes merchandise; options أ) الإعلانات ب) الاشتراكات ج) التوصيل; hooks numbered 1/2/3. Answer next day by story + pinned comment. Re-check after Q1 FY2027 results Thu 10 Dec."
     },
     {
       "number": 29,

@@ -1237,7 +1237,7 @@
     },
     {
       "number": 28,
-      "status": "🟠 script v1 sent to Bader 8 Dec — waiting for hook choice + notes (deadline tonight 23:00 Kuwait)",
+      "status": "🟠 carousel v1 (7 slides, hook A) sent to Bader 8 Dec — waiting for «تمام» or notes (deadline tonight 23:00 Kuwait)",
       "ready": false,
       "slug": "tesla-spacex-2026-12-08",
       "title": "تسلا طاحت 10% بيوم: شنو صار ويا سبيس إكس؟",
@@ -1250,7 +1250,73 @@
       "publish_deadline": "2026-12-08T23:00:00+03:00",
       "publish_suggestion": "Tonight Tue 8 Dec before 23:00 Kuwait — waits for Bader's «ارفعها» + time",
       "credits": "0",
-      "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
+      "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B).",
+      "hook": "A — تسلا نزلت 10% بيوم واحد… والسبب مو السيارات (Bader 8 Dec)",
+      "carousel": "tools/studio/episodes/tesla-spacex-2026-12-08/carousel.json",
+      "carousel_zip": "tools/studio/episodes/tesla-spacex-2026-12-08/tesla_spacex_carousel.zip",
+      "caption": "tools/studio/episodes/tesla-spacex-2026-12-08/caption.md"
+    },
+    {
+      "number": 31,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for ep29 riddle-format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-gold-silver-ratio-2026-12-08",
+      "series": "لغز الاستثمار",
+      "title": "لغز المعادن: كيلو ذهب واحد يسوى كم كيلو فضة؟",
+      "ticker": null,
+      "format": "لغز · سوق المباركية عند محل ذهب",
+      "cast": [
+        "fanni"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/31-riddle-gold-silver-ratio/script.md",
+      "dossier": "plans/2026-12-W50/31-riddle-gold-silver-ratio/dossier.md",
+      "answer": "ج — حوالي 83 كيلو فضة (TradingView 82.86 / Metalcharts 82.0) — recompute on filming day",
+      "duration_s": 22,
+      "credits": "~45 Higgsfield (estimate)",
+      "blocked_on": "ep29 format approval (plan session sends it)"
+    },
+    {
+      "number": 30,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting his notes + ep29 format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-ounce-gram-2026-12-08",
+      "title": "لغز الأونصة: الذهب بالأخبار بالأونصة… كم يطلع غرام عيار 21 بالدينار؟",
+      "series": "لغز الاستثمار",
+      "ticker": null,
+      "format": "فصل وسبورة (format_rotation 9) — ريل لغز قصير",
+      "cast": [
+        "asasi"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/30-riddle-ounce-gram/script.md",
+      "dossier": "plans/2026-12-W50/30-riddle-ounce-gram/dossier.md",
+      "credits": "~35 Higgsfield (estimate)",
+      "duration_s": 25,
+      "blocked_on": "Bader's approval of episode 29 format (first riddle) — no credits before that",
+      "notes": "Gold $3,782/oz (TradingView + Kitco), USD = 0.3094 KD (CBK + TradingView) → 21k gram ≈ 32.9 KD («حوالي 33»). Options: 38 (forgot 0.875), 33 ✅, 1,170 (whole ounce). Recompute on filming day. Answer next day in story + pinned comment."
+    },
+    {
+      "number": 32,
+      "status": "🟠 script v1 sent to Bader 8 Dec — production waits for ep29 riddle-format approval (no credits spent)",
+      "ready": false,
+      "series": "لغز الاستثمار",
+      "slug": "riddle-23h-2026-12-08",
+      "title": "لغز الـ23 ساعة: السوق الأمريكي الحين مفتوح كم ساعة باليوم؟",
+      "ticker": null,
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7) — ريل لغز قصير",
+      "cast": "الجربوع (Ian، شفاه) • الهدهد (Raina، صوت فوق حركة)",
+      "script": "plans/2026-12-W50/32-riddle-23h/script.md",
+      "dossier": "plans/2026-12-W50/32-riddle-23h/dossier.md",
+      "answer": "ج) 23 ساعة — story + pinned comment text in script.md, posted the day after the reel",
+      "linked_episode": 26,
+      "blocked_by": "ep29 riddle format approval (plan session session_01NUHirWZT1a9qEocu8tZYo8 notifies)",
+      "credits": "~45 Higgsfield (estimate)",
+      "duration_target_s": 22
     },
     {
       "number": 34,
@@ -1272,6 +1338,48 @@
       "blocked_by": "episode 29 format approval (first riddle) — apply any format change before production",
       "credits": "~55 Higgsfield (estimate)",
       "notes": "No market numbers (illustrative 1,000 KWD). Answer B) 750; needs +100% to recover. No stock names, no prizes, no religious rulings, no sharia badge."
+    },
+    {
+      "number": 33,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for episode 29 format approval + Costco Q1 results (Thu 10 Dec US). No credits spent",
+      "ready": false,
+      "slug": "riddle-costco-2026-12-08",
+      "series": "لغز الاستثمار",
+      "title": "لغز كوستكو: نص ربحها يجي من وين؟",
+      "ticker": "COST (compliant)",
+      "session_date": "2026-12-08",
+      "data_date": "2026-08-30 (FY2026, reported 2026-09-24)",
+      "format": "تمشية بمول قدام محل (format_rotation 1) — ريل لغز قصير ~22ث",
+      "cast": [
+        "thawr"
+      ],
+      "cast_note": "الضب (أبو صقر، voices_elevenlabs.thawr)، شفاه، يكلم الكاميرا",
+      "script": "plans/2026-12-W50/33-riddle-costco/script.md",
+      "dossier": "plans/2026-12-W50/33-riddle-costco/dossier.md",
+      "session": "https://claude.ai/code/session_01NUHirVzGEhhrp6r9pvytoC",
+      "credits": "~50 Higgsfield (estimate)",
+      "notes": "FY2026: membership fees ~5.91B$ / operating income ~11.69B$ ≈ 50.6% (Q4 48.7%) → wording «تقريباً نص» not «أغلب»; question excludes merchandise; options أ) الإعلانات ب) الاشتراكات ج) التوصيل; hooks numbered 1/2/3. Answer next day by story + pinned comment. Re-check after Q1 FY2027 results Thu 10 Dec."
+    },
+    {
+      "number": 29,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting for hook choice + «تمام» (no credits spent)",
+      "ready": false,
+      "slug": "riddle-gold-bar-bracelet-2026-12-08",
+      "title": "لغز الذهب: سبيكة 100 غرام ولا سوار 100 غرام عيار 21؟",
+      "series": "لغز الاستثمار #1 — sets the series format (episodes 30–34 wait for its approval)",
+      "ticker": null,
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "format": "سوق المباركية عند محل ذهب (format_rotation 4) — reuses ep17 shop still 3",
+      "cast": [
+        "dubb"
+      ],
+      "script": "plans/2026-12-W50/29-riddle-gold-bar-bracelet/script.md",
+      "dossier": "plans/2026-12-W50/29-riddle-gold-bar-bracelet/dossier.md",
+      "duration_s": "~20 (hook+question, 3 options, 5s countdown, «جاوب بالتعليقات»)",
+      "answer": "A) the bar — posted next day as story + pinned comment, not in the reel",
+      "publish_suggestion": "Waits for Bader's «ارفعها» + time; answer story/pinned comment the next day",
+      "credits": "~40 Higgsfield (estimate)"
     }
   ],
   "cast_retired": {

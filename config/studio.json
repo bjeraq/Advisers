@@ -1242,6 +1242,27 @@
       "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
     },
     {
+      "number": 31,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting notes; production waits for ep29 riddle-format approval (no credits spent)",
+      "ready": false,
+      "slug": "riddle-gold-silver-ratio-2026-12-08",
+      "series": "لغز الاستثمار",
+      "title": "لغز المعادن: كيلو ذهب واحد يسوى كم كيلو فضة؟",
+      "ticker": null,
+      "format": "لغز · سوق المباركية عند محل ذهب",
+      "cast": [
+        "fanni"
+      ],
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "script": "plans/2026-12-W50/31-riddle-gold-silver-ratio/script.md",
+      "dossier": "plans/2026-12-W50/31-riddle-gold-silver-ratio/dossier.md",
+      "answer": "ج — حوالي 83 كيلو فضة (TradingView 82.86 / Metalcharts 82.0) — recompute on filming day",
+      "duration_s": 22,
+      "credits": "~45 Higgsfield (estimate)",
+      "blocked_on": "ep29 format approval (plan session sends it)"
+    },
+    {
       "number": 30,
       "status": "🟠 script v1 sent to Bader 8 Dec — waiting his notes + ep29 format approval (no credits spent)",
       "ready": false,

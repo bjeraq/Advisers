@@ -1240,6 +1240,27 @@
       "publish_suggestion": "Tonight Tue 8 Dec before 23:00 Kuwait — waits for Bader's «ارفعها» + time",
       "credits": "0",
       "notes": "No share price on slides (close ~$368 single-source). Dropped: record-loss claim, 10–30% premium, Denholm quote, JPM/CFRA targets. Market value written as «أكثر من 150 مليار $» (sources 150–168B)."
+    },
+    {
+      "number": 29,
+      "status": "🟠 script v1 sent to Bader 8 Dec — waiting for hook choice + «تمام» (no credits spent)",
+      "ready": false,
+      "slug": "riddle-gold-bar-bracelet-2026-12-08",
+      "title": "لغز الذهب: سبيكة 100 غرام ولا سوار 100 غرام عيار 21؟",
+      "series": "لغز الاستثمار #1 — sets the series format (episodes 30–34 wait for its approval)",
+      "ticker": null,
+      "session_date": "2026-12-08",
+      "data_date": "2026-12-08",
+      "format": "سوق المباركية عند محل ذهب (format_rotation 4) — reuses ep17 shop still 3",
+      "cast": [
+        "dubb"
+      ],
+      "script": "plans/2026-12-W50/29-riddle-gold-bar-bracelet/script.md",
+      "dossier": "plans/2026-12-W50/29-riddle-gold-bar-bracelet/dossier.md",
+      "duration_s": "~20 (hook+question, 3 options, 5s countdown, «جاوب بالتعليقات»)",
+      "answer": "A) the bar — posted next day as story + pinned comment, not in the reel",
+      "publish_suggestion": "Waits for Bader's «ارفعها» + time; answer story/pinned comment the next day",
+      "credits": "~40 Higgsfield (estimate)"
     }
   ],
   "cast_retired": {

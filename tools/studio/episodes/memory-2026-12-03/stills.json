@@ -1,0 +1,43 @@
+{
+  "_comment": "Ep23 stills board v1 (gpt_image_2_6 9:16, 8 Dec 2026). Refs: tortoise elder 953f1d70 + turnaround bcfcb70f, flamingo turnaround 65d85815 + sheet a595086d, car interior from ep11 1dc5d16d. Kuwait = left-hand drive (driver on the left). Plan per cost_saving: tortoise intone on 01+02 and 04+06+08; flamingo lines voice over on two-shot / fullscreen graphics; closing 09 flamingo to camera (seedance short, voice over).",
+  "11": {
+    "job": "f8d463c3-a2b8-4947-acde-6736b22039ef",
+    "shot": "tortoise driver medium from passenger side",
+    "note": "ok"
+  },
+  "12": {
+    "job": "2f2005b6-486c-462f-9387-a49fa60b0a73",
+    "shot": "tortoise driver close, front",
+    "note": "recommended for intone"
+  },
+  "21": {
+    "job": "ccd4ab54-0385-44be-9de2-ce9af5000c53",
+    "shot": "flamingo passenger, tortoise at edge",
+    "note": "driver on the RIGHT = wrong side for Kuwait — reject"
+  },
+  "22": {
+    "job": "3a406ee7-044a-40de-8e6f-e5ec1fe9c0c7",
+    "shot": "two-shot from back seat, driver left",
+    "note": "recommended for flamingo VO lines"
+  },
+  "31": {
+    "job": "0a80c61b-f4cd-44f2-bedd-a37ea3f3c4fc",
+    "shot": "flamingo to camera, alone",
+    "note": "recommended for closing 09"
+  },
+  "32": {
+    "job": "8ab1126d-58ac-49d0-92d0-bb22775f2a4f",
+    "shot": "flamingo to camera, tortoise behind",
+    "note": "three hands/wings (extra limb) — reject"
+  },
+  "41": {
+    "job": "f7ac6948-3a02-4f3a-aef4-593642b38f6c",
+    "shot": "drone: car on Gulf Road, Kuwait Towers",
+    "note": "recommended opener under hook"
+  },
+  "42": {
+    "job": "2365c75a-a051-462b-b6e5-49e6f6c32c38",
+    "shot": "car toward camera, both visible through windshield",
+    "note": "alt opener / ending"
+  }
+}

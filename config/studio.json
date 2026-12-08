@@ -1074,10 +1074,11 @@
       "cast": "السلحفاة الشايب (RAED، شفاه، +3 إلى +5 dB) • الفلامنغو (Maryam Essa، صوت فوق الحركة)",
       "format": "بالسيارة على شارع الخليج بالليل",
       "notes": "MU وSNDK متوافقين (universe_us.csv 2026-11-06). أسعار سانديسك بعد تجزئة 8 إلى 1. «تجربة» كيوكسيا–إنفيديا مو «صفقة». لا «طارت». قبل التسجيل نحدّث الأسعار ونسب الشهر. ميزانية ~180 كريدت.",
-      "status": "🟠 audio approved 8 Dec (03 retake sent) — next: stills",
+      "status": "🟠 production: stills board v1 sent 8 Dec — waiting Bader picks",
       "ready": false,
       "hook": "B",
-      "lines": "tools/studio/episodes/memory-2026-12-03/lines.json"
+      "lines": "tools/studio/episodes/memory-2026-12-03/lines.json",
+      "stills": "tools/studio/episodes/memory-2026-12-03/stills.json"
     },
     {
       "number": 24,

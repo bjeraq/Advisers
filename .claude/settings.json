@@ -151,7 +151,10 @@
       "mcp__70ba6d62-7e98-4ef4-9073-d161d900a95f",
       "mcp__70ba6d62-7e98-4ef4-9073-d161d900a95f__*",
       "mcp__471f182c-fcb2-46f1-a3b4-6d648c03db5a",
-      "mcp__471f182c-fcb2-46f1-a3b4-6d648c03db5a__*"
+      "mcp__471f182c-fcb2-46f1-a3b4-6d648c03db5a__*",
+      "Bash(yt-dlp *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)"
     ],
     "ask": [
       "Bash(git push --force *)",

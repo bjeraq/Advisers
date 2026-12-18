@@ -64,8 +64,11 @@ def html(spec: dict) -> str:
     rise = [[days(d), amt * p / buy, int(d[:4])] for d, p in spec["rise"]]
     drop = [[days(d), amt * p / buy, int(d[:4])] for d, p in spec["drop"]]
     ms = [{"d": days(m["date"]), "text": m["text"], "tone": m.get("tone", "pos")} for m in spec["milestones"]]
+    y0, yp, y1 = int(spec["rise"][0][0][:4]), int(spec["rise"][-1][0][:4]), int(spec["drop"][-1][0][:4])
     data = json.dumps({"rise": rise, "drop": drop, "ms": ms, "T": T, "peak_text": spec["peak_text"],
-                       "today": spec["today_label"], "zoom": spec["zoom_label"]}, ensure_ascii=False)
+                       "today": spec["today_label"], "zoom": spec["zoom_label"], "y0": y0, "yp": yp, "y1": y1,
+                       "pw": spec.get("time_pow", 1), "rain": spec.get("rain", ["💵", "💰", "💰"])},
+                      ensure_ascii=False)
     hook = "".join(f'<p class="h h{i}">{gold(x)}</p>' for i, x in enumerate(spec["hook"]))
     res = "".join(f'<div class="chip neg r{i}">{esc(x)}</div>' for i, x in enumerate(spec["result"]))
     lesson = "".join(f'<p class="l{i}">{esc(x)}</p>' for i, x in enumerate(spec["lesson"]))
@@ -108,9 +111,9 @@ canvas{{position:absolute;left:0;top:700px}}
 </style></head><body><div id="stage">
 <div id="bg"></div><div id="brand">ميزان الاستثمار ⚖️</div>
 <div id="hook">{hook}</div>
-<div id="rw"><svg width="{W}" height="{H}"></svg><div class="yr">2026</div></div>
+<div id="rw"><svg width="{W}" height="{H}"></svg><div class="yr">{y1}</div></div>
 <div id="main">
- <div id="year"><span>2019</span></div>
+ <div id="year"><span>{y0}</span></div>
  <div id="money"><span class="n">1,000</span><span class="c">{esc(spec['currency'])}</span></div>
  <div id="mult">×1.0</div>
  <canvas id="cv" width="{W}" height="760"></canvas><div id="zoom"></div>
@@ -140,11 +143,11 @@ const hk=[...document.querySelectorAll('#hook .h')];
 const ms=document.getElementById('ms'),money=document.querySelector('#money .n'),mult=document.getElementById('mult');
 const yr=document.querySelector('#year span'),main=document.getElementById('main');
 const rs=[...document.querySelectorAll('.r0,.r1')],ls=[...document.querySelectorAll('#lesson p')];
-const tOf=d=>T.run0+(T.run1-T.run0)*(d-d0)/(dPk-d0);
-const yearT=[];for(let y=2020;y<=2026;y++)yearT.push([y,tOf(Math.floor(new Date(y,0,1)/864e5)+719163)]);
+const tOf=d=>T.run0+(T.run1-T.run0)*Math.pow((d-d0)/(dPk-d0),D.pw);
+const yearT=[];for(let y=D.y0+1;y<=D.yp;y++)yearT.push([y,tOf(Math.floor(new Date(y,0,1)/864e5)+719163)]);
 // coins
 const coins=[];let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
-for(let i=0;i<18;i++){{const e=document.createElement('div');e.className='coin';e.textContent=i%3?'💰':'💵';document.getElementById('stage').appendChild(e);
+for(let i=0;i<18;i++){{const e=document.createElement('div');e.className='coin';e.textContent=D.rain[i%D.rain.length];document.getElementById('stage').appendChild(e);
  coins.push({{e,x:40+rnd()*940,sp:900+rnd()*700,dl:rnd()*0.5,rot:(rnd()-.5)*80}})}}
 // rewind rays
 const svg=document.querySelector('#rw svg');let rays='';for(let i=0;i<36;i++){{const a=i*10*Math.PI/180;rays+=`<line x1="540" y1="960" x2="${{540+1400*Math.cos(a)}}" y2="${{960+1400*Math.sin(a)}}" stroke="#3cc2b0" stroke-opacity="${{i%2?0.10:0.22}}" stroke-width="${{i%2?6:14}}"/>`}}
@@ -164,7 +167,7 @@ function draw(dTip,red){{cx.clearRect(0,0,{W},760);
  if(dTip>dPk){{cx.beginPath();cx.moveTo(X(dPk),Y(vPk));pts.filter(p=>p[0]>X(dPk)).forEach(p=>cx.lineTo(p[0],p[1]));cx.strokeStyle='#e06a45';cx.stroke();
   cx.setLineDash([10,12]);cx.lineWidth=3;cx.strokeStyle='#9fb0ad';cx.beginPath();cx.moveTo(XS,TOP-20);cx.lineTo(XS,BOT);cx.stroke();cx.setLineDash([])}}
  const tp=pts[pts.length-1];cx.shadowColor=red?'#e06a45':'#3cc2b0';cx.shadowBlur=30;cx.fillStyle='#fff';cx.beginPath();cx.arc(tp[0],tp[1],16,0,7);cx.fill();cx.shadowBlur=0;
- cx.fillStyle='#9fb0ad';cx.font='500 34px Plex';cx.textAlign='left';cx.fillText('2019',L,BOT+52);
+ cx.fillStyle='#9fb0ad';cx.font='500 34px Plex';cx.textAlign='left';cx.fillText(String(D.y0),L,BOT+52);
  return iv}}
 window.setT=function(t){{
  // hook
@@ -172,12 +175,12 @@ window.setT=function(t){{
  const hx=lin(t,T.rewind,T.rewind+0.5);document.getElementById('hook').style.cssText=`display:${{hx>=1?'none':'block'}};opacity:${{1-hx}};transform:scale(${{1+hx*0.8}}) rotate(${{-hx*25}}deg);filter:blur(${{hx*14}}px)`;
  // rewind years 2026→2019
  const rw=document.getElementById('rw');const rp=lin(t,T.rewind,T.slam);rw.style.opacity=t>=T.rewind&&t<T.slam+0.05?1:0;
- rw.querySelector('.yr').textContent=2026-Math.min(7,Math.floor(rp*8));rg.setAttribute('transform',`rotate(${{-rp*540}} 540 960)`);
+ rw.querySelector('.yr').textContent=D.y1-Math.min(D.y1-D.y0,Math.floor(rp*(D.y1-D.y0+1)));rg.setAttribute('transform',`rotate(${{-rp*540}} 540 960)`);
  // main
  main.style.opacity=t>=T.slam?1:0;
  let v=1000,red=false,dTip=d0;
  if(t>=T.slam){{
-  if(t<T.drop0){{dTip=d0+(dPk-d0)*lin(t,T.run0,T.run1);[v]=interp(R,dTip)}}
+  if(t<T.drop0){{dTip=d0+(dPk-d0)*Math.pow(lin(t,T.run0,T.run1),1/D.pw);[v]=interp(R,dTip)}}
   else{{const p=Math.pow(lin(t,T.drop0,T.drop1),1.5);dTip=dPk+(dEnd-dPk)*p;v=interp([R[R.length-1],...P],dTip)[0];red=true}}
   draw(dTip,red);
   money.textContent=fmt(v);mult.textContent='×'+(v<10000?(v/1000).toFixed(1):Math.round(v/1000));
@@ -220,7 +223,8 @@ window.setT=function(t){{
 def cues(spec: dict) -> list[dict]:
     d0 = days(spec["rise"][0][0])
     dpk = days(spec["rise"][-1][0])
-    tof = lambda d: T["run0"] + (T["run1"] - T["run0"]) * (d - d0) / (dpk - d0)  # noqa: E731
+    pw = spec.get("time_pow", 1)
+    tof = lambda d: T["run0"] + (T["run1"] - T["run0"]) * ((d - d0) / (dpk - d0)) ** pw  # noqa: E731
     c = [
         {"f": "musicA.mp3", "at": 0.0, "until": T["scratch"] + 0.03, "db": -6, "fade_in": 0.05, "fade_out": 0.05},
         {"f": "musicB.mp3", "at": T["musicB"], "until": T["total"], "db": -5, "fade_in": 0.8, "fade_out": 1.6},
@@ -244,7 +248,9 @@ def cues(spec: dict) -> list[dict]:
     ]
     for t in T["hook"] + T["res"] + T["lesson"] + [T["question"]]:
         c.append({"f": "pop.mp3", "at": t, "db": -4})
-    for y in range(int(spec["rise"][0][0][:4]) + 1, int(spec["rise"][-1][0][:4]) + 1):
+    y0, yp = int(spec["rise"][0][0][:4]), int(spec["rise"][-1][0][:4])
+    step = 1 if yp - y0 <= 10 else 5
+    for y in range(y0 + step, yp + 1, step):
         c.append({"f": "swipe.mp3", "at": tof(datetime.date(y, 1, 1).toordinal()), "db": -13})
     for m in spec["milestones"]:
         t = tof(days(m["date"]))

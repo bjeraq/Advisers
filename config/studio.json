@@ -1361,14 +1361,14 @@
     },
     {
       "number": 29,
-      "status": "🟢 approved by Bader 8 Dec ~9pm («يلا تمام اوكي») — reel + cover + answer story ready; waiting «ارفعها» + time for Metricool",
+      "status": "🔵 scheduled on Metricool (Bader 18 Dec «ارفعها»): reel Fri 18 Dec 21:00, answer story Sat 19 Dec 21:00 Kuwait; pinned comment by Bader",
       "ready": true,
       "slug": "riddle-gold-bar-bracelet-2026-12-08",
       "title": "لغز الذهب: سبيكة وسوار، نفس الوزن ونفس العيار… المحل يعطيك أكثر على أي واحد؟",
       "series": "لغز الاستثمار #1 — sets the series format (episodes 30–34 wait for its approval)",
       "ticker": null,
       "session_date": "2026-12-08",
-      "data_date": "2026-12-08",
+      "data_date": "2026-12-18",
       "format": "سوق المباركية عند محل ذهب (format_rotation 4) — reuses ep17 shop still 3",
       "cast": [
         "dubb"
@@ -1381,7 +1381,14 @@
       "credits": "~65 Higgsfield (actual)",
       "episode_dir": "tools/studio/episodes/riddle-gold-2026-12-08",
       "cover": "tools/studio/episodes/riddle-gold-2026-12-08/cover/cover_reel.png",
-      "story": "tools/studio/episodes/riddle-gold-2026-12-08/story_answer.png (make_story.py; re-check 21k price before posting)"
+      "story": "tools/studio/episodes/riddle-gold-2026-12-08/story_answer.png (make_story.py; re-check 21k price before posting)",
+      "published": true,
+      "published_at": "2026-12-18T21:00:00+03:00 (Instagram reel, Metricool 473981895); story 2026-12-19T21:00:00+03:00 (473981949)",
+      "metricool": {
+        "brand": 8280226,
+        "reel_post_id": 473981895,
+        "story_post_id": 473981949
+      }
     },
     {
       "number": 35,

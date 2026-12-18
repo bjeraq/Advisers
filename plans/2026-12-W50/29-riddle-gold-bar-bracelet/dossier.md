@@ -55,3 +55,7 @@ Researched Tuesday 8 Dec 2026, 2:30 PM Kuwait. This is information, not advice. 
 - 100g 21k at sale, 8 Dec: Youm7 33.250 → 3,325 KD; Cairo Mubasher 32.51 → 3,251 KD → "about 3,300 KD".
 - Workmanship paid on the bracelet is not refunded (2 sources, dossier 17). Shop deduction varies; no number on air (single source).
 - 21k bars in Kuwait: one guide (2025) says 21k bars are not commonly offered; Bader says they exist. https://invest.albanknote.com/best-types-gold-bars-kuwait — the answer does not depend on it.
+
+## Refresh 18 Dec 2026 (before scheduling)
+- 21k Kuwait, 18 Dec: i-Sagha buy 32.678 / sell 32.803 KD (https://market.isagha.com/prices/kw); kuwait-gold-rate 32.470 KD, dated Fri 18 Dec (https://kuwait-gold-rate.com/). Check: El Balad 17 Dec evening 32.45 (https://www.elbalad.news/7221260).
+- 100g 21k ≈ 3,247–3,268 KD → "about 3,250 KD" on the answer story and pinned comment.

@@ -1424,6 +1424,24 @@
       ],
       "status": "🟠 script v1 sent to Bader 18 Dec 9:15 Kuwait — waiting hook choice + notes (no credits spent)",
       "slug": "mu-2026-12-17"
+    },
+    {
+      "number": 37,
+      "title": "نايكي بعد النتايج: المبيعات نزلت مرة ثانية… والسهم نزل",
+      "ticker": "NKE (compliant)",
+      "slug": "nike-2026-12-17",
+      "format": "تمشية بمول الأفنيوز قدام محل نايكي (format_rotation 1) — نفس مكان وثنائي حلقة 10",
+      "cast": [
+        "haris",
+        "asasi"
+      ],
+      "session_date": "2026-12-18",
+      "data_date": "2026-12-17",
+      "script": "plans/2026-12-W52/37-nike-earnings/script.md",
+      "dossier": "plans/2026-12-W52/37-nike-earnings/dossier.md",
+      "links_to": 10,
+      "status": "🟠 script v1 ready 18 Dec — waiting hook choice + notes + «تمام» (no credits spent); Friday 18 Dec session price to refresh Sat morning",
+      "ready": false
     }
   ],
   "cast_retired": {

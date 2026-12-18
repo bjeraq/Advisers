@@ -1434,10 +1434,8 @@
       ],
       "session_date": "2026-12-18",
       "data_date": "2026-12-17",
-      "script": "plans/2026-12-W52/37-nike-earnings/script.md",
-      "dossier": "plans/2026-12-W52/37-nike-earnings/dossier.md",
       "links_to": 10,
-      "status": "🟠 script v1 ready 18 Dec — waiting hook choice + notes + «تمام» (no credits spent); Friday 18 Dec session price to refresh Sat morning",
+      "status": "❌ cancelled by Bader 18 Dec («شيل الحلقة… ما فيها معلومات حلوة») — script v1 removed, no credits spent; number 37 not reused",
       "ready": false
     }
   ],

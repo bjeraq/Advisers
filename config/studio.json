@@ -1405,6 +1405,18 @@
       "duration_s": "~60",
       "credits": "~90–100 Higgsfield (estimate)",
       "notes": "No stock/company named; no manipulation accusation. Study: Ahern & Sosyura 501 merger rumors 2000–2011, +~7% accurate / +~3% inaccurate, average reversal. Confirm Boursa site menu name «الإفصاحات» by hand before shoot (site blocked from session)."
+    },
+    {
+      "number": 36,
+      "title": "مايكرون بعد النتايج: النتايج ممتازة… والسهم نزل",
+      "format": "مكالمة فيديو الكويت–نيويورك (format_rotation 7)",
+      "guest": null,
+      "cast": [
+        "dubb",
+        "suyula"
+      ],
+      "status": "🟠 script v1 sent to Bader 18 Dec 9:15 Kuwait — waiting hook choice + notes (no credits spent)",
+      "slug": "mu-2026-12-17"
     }
   ],
   "cast_retired": {

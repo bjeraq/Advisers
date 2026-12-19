@@ -1,0 +1,158 @@
+{
+ "_sources": "18k = 18/24 = 75% (hallmark 750): The Assay Office UK, Bullion By Post, StoneX Bullion, BullionStar. 21k = 87.5%: BullionStar, L'azurde (dossier 29). No prices used. Bader 19 Dec: no voices, slides + music/SFX.",
+ "total": 19.5,
+ "brand": "لغز الاستثمار • ميزان الاستثمار",
+ "badges": [],
+ "disclaimer": "تحليل لا توصية",
+ "shakes": [
+  [
+   0.6,
+   0.3,
+   16
+  ]
+ ],
+ "scenes": [
+  {
+   "t": 0.0,
+   "kind": "hook",
+   "lines": [
+    "خاتم ذهب عيار ((18))",
+    "وزنه ((10)) غرام"
+   ],
+   "steps_at": [
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "t": 3.0,
+   "kind": "info",
+   "tag": "🧩 لغز الذهب",
+   "lines": [
+    "بدون أحجار…",
+    "كم غرام ذهب صافي فيه؟"
+   ],
+   "steps_at": [
+    3.2,
+    3.8,
+    4.6
+   ]
+  },
+  {
+   "t": 6.6,
+   "kind": "options",
+   "title": "كم غرام ذهب صافي؟",
+   "options": [
+    {
+     "k": "أ",
+     "text": "10 غرام"
+    },
+    {
+     "k": "ب",
+     "text": "7.5 غرام"
+    },
+    {
+     "k": "ج",
+     "text": "8.75 غرام"
+    }
+   ],
+   "count_from": 9.6,
+   "count_n": 5,
+   "steps_at": [
+    6.8,
+    7.4,
+    8.0,
+    8.6
+   ]
+  },
+  {
+   "t": 14.6,
+   "kind": "ask",
+   "q": "أ، ب، ولا ج؟",
+   "cta": "جاوب بالتعليقات 👇",
+   "brand": "الجواب باجر بالستوري ⚖️",
+   "steps_at": [
+    14.8,
+    15.6,
+    16.4
+   ]
+  }
+ ],
+ "sound": [
+  {
+   "f": "music.mp3",
+   "at": 0.0,
+   "until": 19.5,
+   "db": -9,
+   "fade_in": 0.05,
+   "fade_out": 1.6
+  },
+  {
+   "f": "pop.mp3",
+   "at": 0.0,
+   "db": -4
+  },
+  {
+   "f": "boom.mp3",
+   "at": 0.6,
+   "db": -2
+  },
+  {
+   "f": "whoosh.mp3",
+   "at": 2.9,
+   "db": -5
+  },
+  {
+   "f": "pop.mp3",
+   "at": 3.8,
+   "db": -5
+  },
+  {
+   "f": "pop.mp3",
+   "at": 4.6,
+   "db": -3
+  },
+  {
+   "f": "whoosh.mp3",
+   "at": 6.5,
+   "db": -5
+  },
+  {
+   "f": "pop.mp3",
+   "at": 7.4,
+   "db": -5
+  },
+  {
+   "f": "pop.mp3",
+   "at": 8.0,
+   "db": -5
+  },
+  {
+   "f": "pop.mp3",
+   "at": 8.6,
+   "db": -5
+  },
+  {
+   "f": "tick.mp3",
+   "at": 9.6,
+   "until": 14.6,
+   "db": -12,
+   "db_end": -6
+  },
+  {
+   "f": "bell.mp3",
+   "at": 14.6,
+   "db": -4
+  },
+  {
+   "f": "whoosh.mp3",
+   "at": 14.5,
+   "db": -6
+  },
+  {
+   "f": "pop.mp3",
+   "at": 15.6,
+   "db": -4
+  }
+ ]
+}

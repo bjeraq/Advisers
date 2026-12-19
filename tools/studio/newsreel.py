@@ -64,8 +64,8 @@ def scene_html(i: int, s: dict) -> str:
                         f'<b>{esc(x["value"])}</b></div>' for x in s["steps"])
         return f'<div {a}><p class="it ttl">{esc(s["title"])}</p>{steps}</div>'
     if k == "chips":
-        chips = "".join(f'<div class="it chip"><span>{esc(x["name"])}</span><b class="dn">{esc(x["value"])}</b></div>'
-                        for x in s["items"])
+        chips = "".join(f'<div class="it chip {x.get("tone","dn")}"><span>{esc(x["name"])}</span>'
+                        f'<b class="{x.get("tone","dn")}">{esc(x["value"])}</b></div>' for x in s["items"])
         return f'<div {a}><p class="it ttl">{esc(s["title"])}</p>{chips}</div>'
     if k == "lesson":
         return (f'<div {a}><div class="it tag">{esc(s["tag"])}</div>'
@@ -113,7 +113,7 @@ b.up,b.dn,b.gd{{direction:ltr;unicode-bidi:isolate}}
 .step span{{font-size:50px}} .step b{{font-size:96px;direction:ltr}}
 .step.dn{{border-color:#ff7a57}} .step.up b{{color:#3cc2b0}} .step.dn b{{color:#ff7a57}}
 .chip{{display:flex;justify-content:space-between;align-items:center;width:880px;font-weight:700;background:#182a2c;border-radius:34px;padding:22px 44px;margin:12px 0;border:4px solid #ff7a57}}
-.chip span{{font-size:58px}} .chip b{{font-size:84px;direction:ltr}}
+.chip.up{{border-color:#3cc2b0}} .chip span{{font-size:58px}} .chip b{{font-size:84px;direction:ltr}}
 .lesson{{background:#d8b25e;color:#0f1a1c;border-radius:44px;padding:60px 40px;height:auto;top:620px}}
 .lesson .tag{{background:#0f1a1c;color:#d8b25e}}
 .lesson .no{{font-weight:700;font-size:54px;line-height:1.45;text-decoration:line-through;text-decoration-thickness:4px;opacity:.55}}

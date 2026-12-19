@@ -1,0 +1,16 @@
+{
+  "_comment": "Ep38 deposit riddle. Gazelle=macro. Audio gate blocked 19 Dec: ElevenLabs workspace out of credits (no generation started, 0 chars spent). Planned: take A = Maryam Essa w0uhBAmNIG5kUDeaFEsA, take B = Maryam Kuwaiti Soft 3AH0h1SXwwhE8vUUWuQW (ep27 flagged Maryam Essa as Emirati-sounding). ElevenLabs flow fTboClmd9vsPFLAfknno.",
+  "lines": {
+    "01": {"speaker": "macro", "text": "المركزي رفع سعر الخصم لأربعة بالمية… لو حطيت ألف دينار وديعة بفايدة أربعة بالمية، كم تربح بالسنة؟", "tts": "[strong Kuwaiti accent] … بالمِيّة …", "use": "question, lip-sync to camera"},
+    "02": {"speaker": "macro", "text": "ألف: أربعة دنانير، نفس رقم الفايدة. باء: أربعين دينار. جيم: أربعمية دينار.", "use": "options, voice over full-screen options"},
+    "03": {"speaker": "macro", "text": "جاوب بالتعليقات: ألف، باء، ولا جيم؟ والجواب باجر بالستوري.", "use": "closing, lip-sync to camera"}
+  },
+  "stills": {
+    "a": "7dabe981-8ddc-4258-9c82-a1d19f732c33 (stills/a.png, default: 3 Kuwait Towers, sunset)",
+    "b": "fbb67e93-fa8e-4d32-b428-347d9a1d1fc9 (stills/b.png, alt: night)",
+    "refs": "turnaround 361ebe62 + ep27 gazelle keyframe 7a300356",
+    "options": "stills/options.png (local, 0 credits)",
+    "_board": "image_board.jpg — sent to Bader 19 Dec (rules.image_gate)"
+  },
+  "credits_spent": "Higgsfield ~4 (2 images)"
+}

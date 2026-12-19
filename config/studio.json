@@ -1442,7 +1442,7 @@
     },
     {
       "number": 38,
-      "status": "🟠 script v1 (ep29 riddle format, gazelle alone at the diwaniya) sent to Bader 19 Dec — waiting «تمام»; no credits spent",
+      "status": "🟠 production: Bader «تمام ابدأ الإنتاج» 19 Dec. Image board sent (gate). Voices blocked: ElevenLabs out of credits",
       "ready": false,
       "slug": "riddle-deposit-2026-12-19",
       "series": "لغز الاستثمار",
@@ -1450,7 +1450,13 @@
       "script": "plans/2026-12-W52/38-riddle-deposit/script.md",
       "dossier": "plans/2026-12-W52/38-riddle-deposit/dossier.md",
       "plan_session": "session_01NUHirZvmk5QU6VtpmqUqbn",
-      "session": "session_01NUHirY4xoj7u5Ldp5DdsPn"
+      "session": "session_01NUHirY4xoj7u5Ldp5DdsPn",
+      "lines": "tools/studio/episodes/riddle-deposit-2026-12-19/lines.json",
+      "image_board": "tools/studio/episodes/riddle-deposit-2026-12-19/image_board.jpg",
+      "keyframes": {
+        "gazelle_a": "7dabe981-8ddc-4258-9c82-a1d19f732c33",
+        "gazelle_b": "fbb67e93-fa8e-4d32-b428-347d9a1d1fc9"
+      }
     }
   ],
   "cast_retired": {

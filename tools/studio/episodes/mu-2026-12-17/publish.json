@@ -1,0 +1,18 @@
+{
+ "format": "ريل سريع (newsreel)",
+ "status": "scheduled (Bader 19 Dec: Sunday 1pm Kuwait)",
+ "publish_at": "2026-12-20T13:00:00 Asia/Kuwait",
+ "metricool": {
+  "brand": 8280226,
+  "post_id": 476232783,
+  "uuid": "2281039808870762208",
+  "network": "instagram",
+  "type": "REEL",
+  "isAiGenerated": true
+ },
+ "media": {
+  "video": "4d17470e-3491-4be4-b1de-53bacc8bdd62",
+  "cover": "f5ceb922-f019-46e2-9f0f-11a63c0ed9f8"
+ },
+ "music": "Higgsfield job 2e30c258-9e88-4566-a58a-db4a66f984aa"
+}

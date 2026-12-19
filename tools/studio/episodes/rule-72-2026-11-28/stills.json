@@ -1,0 +1,72 @@
+{
+  "_comment": "Ep16 stills board v1 (gpt_image_2_6 medium 9:16, 30 Nov 2026). Refs: chalet keyframe a29dd145, gazelle turnaround 361ebe62, camel turnaround 39d7d94a. Graphics drawn locally by src/gfx.py (segment-by-segment RTL so numbers keep their side). Plan per cost_saving: lipsync only on short/key lines (01, 02, 04, 06, 09 = ~26.5 s of intone 480p ~80 credits); long explanations 03/05/07/08 = voice over inserts and full-screen infographics (free). Estimate ~100 credits total.",
+  "1": {
+    "job": "b0b5b465-37b9-4f26-8903-5302c6f31ec7",
+    "shot": "gazelle medium holding ONE piggy bank, camel listening at left",
+    "use": "intone line 01 (hook) + card"
+  },
+  "2": {
+    "job": "5e81766a-4a6c-422a-b05f-ba0686e08fd1",
+    "shot": "camel medium laughing, notebook, gazelle shoulder foreground",
+    "use": "intone line 02"
+  },
+  "3": {
+    "job": "d80afe09-337b-488c-aa9c-39e3c50fca09",
+    "shot": "insert: camel hand writing 72 ÷ in notebook",
+    "use": "still_vo line 03 + card"
+  },
+  "4": {
+    "job": "87a72dd9-b73d-4fe9-afa6-ccd2f7ffe944",
+    "shot": "gazelle close, curious",
+    "use": "intone line 04 and line 06 (shocked)"
+  },
+  "5a": {
+    "file": "graphics/calculator_72.png",
+    "use": "full screen, line 05 start"
+  },
+  "5b": {
+    "file": "graphics/doubling_1..4.png",
+    "use": "full screen, line 05, one step per spoken number"
+  },
+  "7": {
+    "file": "graphics/compare_4_8.png",
+    "use": "full screen, line 07"
+  },
+  "8": {
+    "job": "b9a47850-7c84-47e6-b478-e76fb96d4455",
+    "shot": "insert: piggy bank + coins on side table",
+    "use": "still_vo line 08 + graphics/inflation_card.png"
+  },
+  "9": {
+    "job": "4b8965c5-b636-4b16-ad9f-31f57216d17f",
+    "shot": "gazelle to camera, juice, camel blurred behind",
+    "use": "intone line 09 (closing) + question card"
+  },
+  "_video_v1": {
+    "note": "Bader 30 Nov: stills all fine -> video. intone 480p 9:16. Quote: clip A 7.2 s = 24 cr (~3.3 cr/s). Est total ~120 cr.",
+    "A_hook01": {
+      "job": "aab9f6ac-4164-4a77-81e6-d8652adda8f9",
+      "char": "s4 87a72dd9",
+      "loc": "s1 b0b5b465",
+      "audio": "01 f9d4c16b"
+    },
+    "B_camel02": {
+      "job": "850a1e2f-0675-4a66-bf6d-e0a9d2d3d4ee",
+      "char": "s2 5e81766a",
+      "loc": "s2 5e81766a",
+      "audio": "02J media 1c2ba22a"
+    },
+    "C_gz04_06": {
+      "job": "ff3e98a5-a9c6-4161-9858-b073fe460236",
+      "char": "s4",
+      "loc": "s4",
+      "audio": "04 8896db5b + 06 9eadfcb6"
+    },
+    "D_close09": {
+      "job": "1e97095a-5207-4a4c-8135-09e696e910b5",
+      "char": "s4",
+      "loc": "s6 4b8965c5",
+      "audio": "09 e46fdae9"
+    }
+  }
+}

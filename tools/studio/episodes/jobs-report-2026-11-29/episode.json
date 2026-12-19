@@ -1,0 +1,301 @@
+{
+ "_comment": "Episode 21 (W49): US jobs report Fri 4 Dec 2026. News bulletin: falcon anchor (seedance 480 omni, audio-ref synced, VO) + gazelle guest (intone 480, one clip 03C|09B cut in two). Lines 05 and 07 = full-screen boards (still_vo). Hook A. No stock price: pill only.",
+ "slug": "jobs-report-2026-11-29",
+ "number": 21,
+ "title": "تقرير الوظائف يوم الجمعة: ليش السوق كله ينطره؟",
+ "data_date": "2026-11-28",
+ "fonts": "fonts",
+ "lines": {
+  "l01": {
+   "audio": "src/e21/01.mp3",
+   "text": "رقم واحد يوم الجمعة… يحرك أسهمك كلها!"
+  },
+  "l02": {
+   "audio": "src/e21/02.mp3",
+   "text": "يوم الجمعة، الساعة أربع ونص العصر بتوقيت الكويت، يطلع تقرير الوظايف الأمريكي. يا غزالة، إنتي اللي تتابعين الصورة الكبيرة… شنو هالتقرير؟"
+  },
+  "l03": {
+   "audio": "src/e21/03C.mp3",
+   "text": "كل شهر، أمريكا تحسب كم وظيفة يديدة انفتحت. رقم كبير يعني الاقتصاد ماشي، ورقم صغير يعني الشركات قاعدة تبطئ بالتوظيف."
+  },
+  "l04": {
+   "audio": "src/e21/04.mp3",
+   "text": "وهالشهر شنو المتوقع؟"
+  },
+  "l05": {
+   "audio": "src/e21/05.mp3",
+   "text": "حوالي تسعين ألف وظيفة. الشهر اللي طاف كان مية وخمسة وستين ألف، وكان مفاجأة للكل."
+  },
+  "l06": {
+   "audio": "src/e21/06.mp3",
+   "text": "زين، وظايف أكثر يعني خبر حلو. ليش السوق يخاف منه؟"
+  },
+  "l07": {
+   "audio": "src/e21/07.mp3",
+   "text": "لأن بعده بأيام، البنك المركزي الأمريكي، الفيدرالي، يجتمع ويقرر الفايدة. إذا الوظايف وايد، الناس تصرف والأسعار تزيد، فالفيدرالي يرفع الفايدة أكثر… والأسهم ما تحب الفايدة العالية. وإذا الرقم ضعيف، ممكن الفيدرالي يهدي، والأسهم ترتاح."
+  },
+  "l08": {
+   "audio": "src/e21/08.mp3",
+   "text": "والسوق شنو متوقع من الفيدرالي؟"
+  },
+  "l09": {
+   "audio": "src/e21/09B.mp3",
+   "text": "الفايدة الحين حوالي أربعة بالمية، والسوق شبه متأكد إن الفيدرالي بيرفعها ربع نقطة. فالسؤال مو بيرفع ولا لا… السؤال: بيرفع مرة ثانية بيناير؟ وهذا اللي تقرير يوم الجمعة يجاوب عليه."
+  },
+  "l10": {
+   "audio": "src/e21/10.mp3",
+   "text": "وإنت، قبل تقرير الجمعة: تخلي أسهمك مثل ما هي، ولا تخفف؟ اكتب لنا بالكومنتات."
+  }
+ },
+ "graphics": {},
+ "cards": {
+  "hook": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.7,
+   "lines": [
+    [
+     "الجمعة 4:30 العصر",
+     36,
+     "bold",
+     "white"
+    ],
+    [
+     "رقم واحد يحرك السوق",
+     30,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "what": {
+   "kind": "card",
+   "accent": "teal",
+   "y": 0.72,
+   "lines": [
+    [
+     "تقرير الوظائف الأمريكي",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "الجمعة 4 ديسمبر • 4:30 العصر بتوقيت الكويت",
+     22,
+     "med",
+     "light_teal"
+    ]
+   ]
+  },
+  "fed": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.72,
+   "lines": [
+    [
+     "الفايدة الأمريكية: حوالي ⁦4%⁩",
+     32,
+     "bold",
+     "white"
+    ],
+    [
+     "المتوقع بديسمبر: ⁦+0.25⁩",
+     28,
+     "bold",
+     "light_teal"
+    ]
+   ]
+  },
+  "cta": {
+   "kind": "card",
+   "accent": "gold",
+   "y": 0.7,
+   "lines": [
+    [
+     "قبل تقرير الجمعة:",
+     28,
+     "med",
+     "light_teal"
+    ],
+    [
+     "تخلي أسهمك ولا تخفف؟",
+     32,
+     "bold",
+     "white"
+    ]
+   ]
+  },
+  "disc": {
+   "kind": "disclaimer",
+   "text": "معلومة عامة مو توصية"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "vo_clip",
+   "line": "l01",
+   "video": {
+    "draft": "src/e21/s01.mp4",
+    "final": "src/e21/s01.mp4"
+   },
+   "duration": 4.3,
+   "delay": 0.0,
+   "card": {
+    "name": "hook",
+    "at": 0.0,
+    "fade": 0.15
+   }
+  },
+  {
+   "id": "intro",
+   "type": "vo_clip",
+   "line": "l02",
+   "video": {
+    "draft": "src/e21/s02.mp4",
+    "final": "src/e21/s02.mp4"
+   },
+   "duration": 10.2,
+   "delay": 0.0
+  },
+  {
+   "id": "what",
+   "type": "lipsync",
+   "line": "l03",
+   "video": {
+    "draft": "src/e21/g03.mp4",
+    "final": "src/e21/g03.mp4"
+   },
+   "card": {
+    "name": "what",
+    "at": "cue",
+    "cue": "أمريكا"
+   }
+  },
+  {
+   "id": "q04",
+   "type": "vo_clip",
+   "line": "l04",
+   "video": {
+    "draft": "src/e21/s03a.mp4",
+    "final": "src/e21/s03a.mp4"
+   },
+   "duration": 2.5,
+   "delay": 0.0
+  },
+  {
+   "id": "nums",
+   "type": "still_vo",
+   "line": "l05",
+   "image": "src/e21/board_05.png",
+   "duration": 7.9,
+   "delay": 0.2
+  },
+  {
+   "id": "q06",
+   "type": "vo_clip",
+   "line": "l06",
+   "video": {
+    "draft": "src/e21/s03b.mp4",
+    "final": "src/e21/s03b.mp4"
+   },
+   "duration": 4.9,
+   "delay": 0.0
+  },
+  {
+   "id": "why",
+   "type": "still_vo",
+   "line": "l07",
+   "image": "src/e21/infographic_07.png",
+   "duration": 19.9,
+   "delay": 0.2
+  },
+  {
+   "id": "q08",
+   "type": "vo_clip",
+   "line": "l08",
+   "video": {
+    "draft": "src/e21/s03c.mp4",
+    "final": "src/e21/s03c.mp4"
+   },
+   "duration": 2.6,
+   "delay": 0.0
+  },
+  {
+   "id": "fed",
+   "type": "lipsync",
+   "line": "l09",
+   "video": {
+    "draft": "src/e21/g09.mp4",
+    "final": "src/e21/g09.mp4"
+   },
+   "card": {
+    "name": "fed",
+    "at": "cue",
+    "cue": "حوالي"
+   }
+  },
+  {
+   "id": "cta",
+   "type": "vo_clip",
+   "line": "l10",
+   "video": {
+    "draft": "src/e21/s04.mp4",
+    "final": "src/e21/s04.mp4"
+   },
+   "duration": 6.7,
+   "delay": 0.0,
+   "card": {
+    "name": "cta",
+    "at": "cue",
+    "cue": "قبل"
+   },
+   "captions_until_cue": "قبل"
+  }
+ ],
+ "generation": {
+  "seedance_01_hook": {
+   "job": "a9b26b38-9ffa-4ad3-9d8d-6cc5bd770ce9",
+   "model": "seedance_2_5 omni 480p 5s",
+   "start": "still 2",
+   "audio_ref": "ceb72373"
+  },
+  "seedance_02_intro": {
+   "job": "2e9d3966-3ca7-4742-a63e-67d00e87129b",
+   "model": "seedance_2_5 omni 480p 10s",
+   "start": "still 1",
+   "audio_ref": "5c66eaea"
+  },
+  "seedance_qs_04_06_08": {
+   "job": "7f29b782-f9e3-4b01-9ebc-4efcab3df068",
+   "model": "seedance_2_5 omni 480p 11s",
+   "start": "still 3",
+   "audio_ref": "87cd0dc1 (04|0.8s|06|0.8s|08)",
+   "cuts": "s03a 0-2.6, s03b 2.85-7.95, s03c 8.25-end"
+  },
+  "seedance_10_cta": {
+   "job": "b4b0e149-4e64-4b59-9fb2-36200798e524",
+   "model": "seedance_2_5 omni 480p 7s",
+   "start": "still 2",
+   "audio_ref": "97e319b2"
+  },
+  "intone_gazelle": {
+   "job": "7caa2955-1759-4282-9d96-284bf7e23249",
+   "lines": [
+    "03C",
+    "09B"
+   ],
+   "audio": "4ff0b930 + 053979e1",
+   "character_location": "still 4 361bb2b6",
+   "cuts": "g03 0.3-11.6, g09 12.0-end"
+  },
+  "boards": "infographic.py -> ov/board_05.png, ov/infographic_07.png",
+  "draft720_v1": {
+   "media_id": "67e6a3bd-5455-4007-a74f-6028c686fa48",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/67e6a3bd-5455-4007-a74f-6028c686fa48.mp4",
+   "duration_s": 84.0,
+   "verify_min": 0.9
+  },
+  "credits": "~219 Higgsfield (images 32, video ~187)"
+ }
+}

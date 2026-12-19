@@ -1,0 +1,124 @@
+{
+  "_comment": "Aramco IPO (gulf, standby topic) - audio gate take 1. Camel=saboor (designed voice I, forties, wise), Gazelle=macro (Maryam Essa). ElevenLabs direct eleven_v4, one take per line, audio_lexicon applied. Hook B. Line 09 uses «تشوف» instead of «تطالع» (تطالع was misread in ep20). No whisper in container; Bader's ear decides. Total ~61 s.",
+  "data_date": "2026-11-29",
+  "flow": "YXyo6EoUZ4PNChCo1HAx",
+  "lines": {
+    "01": {
+      "speaker": "saboor",
+      "voice": "Camel eAiJZP0UobVgg9DJ03rc",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "fkdB23ms5bYMLeXg9DUV",
+      "dur": 4.28,
+      "text": "[strong Kuwaiti accent] أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟",
+      "audio": "lines/01.mp3"
+    },
+    "02": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "9zKFTS6jm1IvKs3UBNII",
+      "dur": 6.27,
+      "text": "[strong Kuwaiti accent] أرامكو؟ اكتتبوا باثنين وثلاثين ريال، والحين السهم ستة وعشرين. يعني خِسَروا؟",
+      "audio": "lines/02.mp3"
+    },
+    "03": {
+      "speaker": "saboor",
+      "voice": "Camel eAiJZP0UobVgg9DJ03rc",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "obtB7Jz62IZ4TMWBhqsS",
+      "dur": 4.36,
+      "text": "[strong Kuwaiti accent] على الشاشة نعم، السعر نازل. بس هذي مو القصة كلها.",
+      "audio": "lines/03.mp3"
+    },
+    "04": {
+      "speaker": "saboor",
+      "voice": "Camel eAiJZP0UobVgg9DJ03rc",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "tHmRc5QeRkAuIfyrSPiL",
+      "dur": 9.8,
+      "text": "[strong Kuwaiti accent] أرامكو عطت مساهمينها أسهم مجانية مرتين. كل عشر أسهم، سهم هدية. فاللي كان عِنْدَه مية سهم… صار عِنْدَه مية وواحد وعشرين.",
+      "audio": "lines/04.mp3"
+    },
+    "05": {
+      "speaker": "saboor",
+      "voice": "Camel eAiJZP0UobVgg9DJ03rc",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "7yZlQzw8pYeBq9WCll2p",
+      "dur": 7.08,
+      "text": "[strong Kuwaiti accent] يعني صار عِنْدَه أسهم أكثر، كل سهم بسعر أقل. والمجموع؟ الألف ريال للحين ألف ريال.",
+      "audio": "lines/05.mp3"
+    },
+    "06": {
+      "speaker": "saboor",
+      "voice": "Camel eAiJZP0UobVgg9DJ03rc",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "Yfl5osI12NzZ8d18BJBa",
+      "dur": 7.97,
+      "text": "[strong Kuwaiti accent] وفوقها، كل ثلاث شهور أرامكو توزّع أرباح. سبع سنين… وصله فلوس نقد حوالي ثلاثمية وستين ريال.",
+      "audio": "lines/06.mp3"
+    },
+    "07": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "eQuzT2fLmoAIb74hXVtm",
+      "dur": 5.41,
+      "text": "[strong Kuwaiti accent] يعني الألف صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!",
+      "audio": "lines/07.mp3",
+      "bader": "29 Nov: «الألف» انقالت بطريقة عراقية، نبيها خليجية"
+    },
+    "08": {
+      "speaker": "saboor",
+      "voice": "Camel eAiJZP0UobVgg9DJ03rc",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "sQqvA8xGuXP8o4nTan6t",
+      "dur": 8.91,
+      "text": "[strong Kuwaiti accent] بالضبط. بس انتبهي: التوزيعات مو ثابتة. بألفين وخمسة وعشرين نِزِلَت حوالي الثلث. تنحسب… بس ما تنضمن.",
+      "audio": "lines/08.mp3"
+    },
+    "09": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "va07RpwFxuhtCr7iKaVW",
+      "dur": 6.61,
+      "text": "[strong Kuwaiti accent] يا اللي عندك سهم أرامكو: تشوف السعر بس، ولا تحسب التوزيعات بعد؟ اكْتِب لنا بالكومنتات.",
+      "audio": "lines/09.mp3"
+    },
+    "07B": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "soesO9PGQj5XmR9cwnFB",
+      "dur": 5.44,
+      "text": "[strong Kuwaiti accent] يعني الأَلْف صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!",
+      "audio": "lines/07B.mp3",
+      "fix": "تشكيل: الأَلْف (فتحة على الهمزة وسكون على اللام)"
+    },
+    "07C": {
+      "speaker": "macro",
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA",
+      "engine": "elevenlabs direct eleven_v4",
+      "generation": "6FNBYfyRDS34pioNvW1W",
+      "dur": 5.6,
+      "text": "[strong Kuwaiti accent] يعني الألف ريال صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!",
+      "audio": "lines/07C.mp3",
+      "fix": "كلمة: «الألف ريال» بدل «الألف»",
+      "bader": "approved 29 Nov"
+    }
+  },
+  "approved": {
+    "date": "2026-11-29",
+    "use": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07C",
+      "08",
+      "09"
+    ]
+  }
+}

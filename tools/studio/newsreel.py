@@ -70,6 +70,12 @@ def scene_html(i: int, s: dict) -> str:
     if k == "lesson":
         return (f'<div {a}><div class="it tag">{esc(s["tag"])}</div>'
                 f'<p class="it no">{esc(s["no"])}</p><p class="it yes">{esc(s["yes"])}</p></div>')
+    if k == "options":
+        opts = "".join(f'<div class="it opt"><span class="k">{esc(o["k"])})</span><span>{esc(o["text"])}</span></div>'
+                       for o in s["options"])
+        cd = (f'<div class="cd" data-from="{s["count_from"]}" data-n="{s.get("count_n", 5)}"></div>'
+              if "count_from" in s else "")
+        return f'<div {a}><p class="it ttl">{esc(s["title"])}</p>{opts}{cd}</div>'
     if k == "ask":
         return (f'<div {a}><p class="it q">{esc(s["q"])}</p><div class="it cta">{esc(s["cta"])}</div>'
                 f'<div class="it brand2">{esc(s["brand"])}</div></div>')
@@ -80,7 +86,8 @@ def html(spec: dict) -> str:
     scenes = spec["scenes"]
     body = "".join(scene_html(i, s) for i, s in enumerate(scenes))
     data = json.dumps({"starts": [s["t"] for s in scenes], "total": spec["total"],
-                       "steps": [s.get("steps_at", []) for s in scenes]})
+                       "steps": [s.get("steps_at", []) for s in scenes],
+                       "shakes": spec.get("shakes")})
     return f"""<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
 @font-face{{font-family:Plex;src:url('file://{FONTS}/PlexArabic-Medium.ttf');font-weight:500}}
 @font-face{{font-family:Plex;src:url('file://{FONTS}/PlexArabic-Bold.ttf');font-weight:700}}
@@ -121,6 +128,9 @@ b.up,b.dn,b.gd{{direction:ltr;unicode-bidi:isolate}}
 .ask .q{{font-weight:700;font-size:72px;line-height:1.4}}
 .ask .cta{{margin-top:40px;font-weight:700;font-size:56px;background:#3cc2b0;color:#0f1a1c;border-radius:34px;padding:18px 50px}}
 .ask .brand2{{margin-top:50px;font-size:44px;color:#d8b25e;font-weight:700}}
+.opt{{display:flex;gap:30px;align-items:center;width:900px;font-weight:700;font-size:66px;background:#182a2c;border-radius:34px;padding:24px 44px;margin:14px 0;border:4px solid #d8b25e}}
+.opt .k{{color:#d8b25e}}
+.cd{{width:230px;height:230px;border-radius:50%;border:10px solid #d8b25e;background:#182a2c;margin-top:40px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:140px;opacity:0}}
 #flash{{position:absolute;inset:0;opacity:0;pointer-events:none}}
 </style></head><body><div id="stage"><div id="bg"></div>
 <div id="brand">{esc(spec['brand'])}</div>
@@ -145,7 +155,10 @@ window.setT=function(t){{
   el.querySelectorAll('.col').forEach((c,j)=>{{const st=at[Math.min(j+1,at.length-1)];
    c.style.height=(470-150)*parseFloat(c.dataset.h)*Math.pow(lin(t,st,st+0.7),0.6)+'px'}});
  }});
- [[0,0.35,26],[D.starts[3]+2.4,0.35,22],[D.starts[4],0.3,14]].forEach(([s,d,m])=>{{if(t>=s&&t<s+d){{shake=Math.max(shake,m*(1-(t-s)/d));flash=0.35*(1-(t-s)/d);fc='#ff7a57'}}}});
+ document.querySelectorAll('.cd').forEach(c=>{{const f=+c.dataset.from,n=+c.dataset.n,k=Math.floor(t-f);
+  if(t<f||k>=n){{c.style.opacity=t<f?0:1;c.textContent=t<f?'':'⏱️';return}}
+  c.style.opacity=1;c.textContent=String(n-k);c.style.scale=1+0.18*Math.max(0,1-(t-f-k)/0.25)}});
+ (D.shakes||[[0,0.35,26],[D.starts[3]+2.4,0.35,22],[D.starts[4],0.3,14]]).forEach(([s,d,m])=>{{if(t>=s&&t<s+d){{shake=Math.max(shake,m*(1-(t-s)/d));flash=0.35*(1-(t-s)/d);fc='#ff7a57'}}}});
  document.getElementById('flash').style.cssText=`opacity:${{flash}};background:${{fc}}`;
  document.getElementById('stage').style.transform=shake?`translate(${{Math.sin(t*93)*shake}}px,${{Math.cos(t*71)*shake}}px)`:'';
 }};

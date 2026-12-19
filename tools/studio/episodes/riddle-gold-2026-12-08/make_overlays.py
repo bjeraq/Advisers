@@ -9,7 +9,7 @@ def T(d,xy,t,ft,fill=WH,anchor='mm'): d.text(xy,t,font=ft,fill=fill,anchor=ancho
 def pill(d,cy,t,ft,pad=22,fill=(10,22,26,215),out=G):
     w=d.textlength(t,font=ft,direction='rtl',language='ar'); h=ft.size+24
     d.rounded_rectangle((W/2-w/2-pad,cy-h/2,W/2+w/2+pad,cy+h/2),18,fill=fill,outline=out,width=3); T(d,(W/2,cy),t,ft)
-def disc(d): pill(d,950,'تحليل لا توصية • معلومات بتاريخ 8 ديسمبر 2026',f(22,False),pad=16,fill=(0,0,0,170),out=None)
+def disc(d): pill(d,950,'تحليل لا توصية • معلومات بتاريخ 18 ديسمبر 2026',f(22,False),pad=16,fill=(0,0,0,170),out=None)
 def label(d): pill(d,190,'لغز الاستثمار',f(30),fill=(10,22,26,200))
 B=os.path.join(D,'build'); os.makedirs(B,exist_ok=True)
 # scene A overlay (question)

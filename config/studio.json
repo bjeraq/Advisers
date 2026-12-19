@@ -1405,6 +1405,18 @@
       "duration_s": "~60",
       "credits": "~90–100 Higgsfield (estimate)",
       "notes": "No stock/company named; no manipulation accusation. Study: Ahern & Sosyura 501 merger rumors 2000–2011, +~7% accurate / +~3% inaccurate, average reversal. Confirm Boursa site menu name «الإفصاحات» by hand before shoot (site blocked from session)."
+    },
+    {
+      "number": 38,
+      "status": "🟠 script v1 (ep29 riddle format, gazelle alone at the diwaniya) sent to Bader 19 Dec — waiting «تمام»; no credits spent",
+      "ready": false,
+      "slug": "riddle-deposit-2026-12-19",
+      "series": "لغز الاستثمار",
+      "title": "لغز الوديعة: سعر الخصم صار 4%… وديعة ألف دينار بفايدة 4% كم تربح بالسنة؟",
+      "script": "plans/2026-12-W52/38-riddle-deposit/script.md",
+      "dossier": "plans/2026-12-W52/38-riddle-deposit/dossier.md",
+      "plan_session": "session_01NUHirZvmk5QU6VtpmqUqbn",
+      "session": "session_01NUHirY4xoj7u5Ldp5DdsPn"
     }
   ],
   "cast_retired": {

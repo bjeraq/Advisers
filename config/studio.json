@@ -1442,8 +1442,8 @@
     },
     {
       "number": 38,
-      "status": "🟠 production: Bader «تمام ابدأ الإنتاج» 19 Dec. Image board sent (gate). Voices blocked: ElevenLabs out of credits",
-      "ready": false,
+      "status": "🟢 ready 19 Dec: reel (30.6s, music+SFX) + cover + 3-slide answer story; waiting «ارفعها» + time. ~70 Higgsfield credits",
+      "ready": true,
       "slug": "riddle-deposit-2026-12-19",
       "series": "لغز الاستثمار",
       "title": "لغز الوديعة: سعر الخصم صار 4%… وديعة ألف دينار بفايدة 4% كم تربح بالسنة؟",
@@ -1456,7 +1456,9 @@
       "keyframes": {
         "gazelle_a": "7dabe981-8ddc-4258-9c82-a1d19f732c33",
         "gazelle_b": "fbb67e93-fa8e-4d32-b428-347d9a1d1fc9"
-      }
+      },
+      "publish": "tools/studio/episodes/riddle-deposit-2026-12-19/publish.json",
+      "voice_note": "gazelle = Hana (Higgsfield elevenlabs_v4) this episode; ElevenLabs direct was out of credits"
     }
   ],
   "cast_retired": {

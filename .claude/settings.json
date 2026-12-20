@@ -154,7 +154,16 @@
       "mcp__471f182c-fcb2-46f1-a3b4-6d648c03db5a__*",
       "Bash(yt-dlp *)",
       "Bash(ffmpeg *)",
-      "Bash(ffprobe *)"
+      "Bash(ffprobe *)",
+      "mcp__Windsor_ai__get_connectors",
+      "mcp__Windsor_ai__list_actions",
+      "mcp__Windsor_ai__execute_action",
+      "mcp__claude_ai_Windsor_ai__get_connectors",
+      "mcp__claude_ai_Windsor_ai__list_actions",
+      "mcp__claude_ai_Windsor_ai__execute_action",
+      "mcp__7e8f116b-ca1f-4579-beb2-a1f6d92a4b9a__get_connectors",
+      "mcp__7e8f116b-ca1f-4579-beb2-a1f6d92a4b9a__list_actions",
+      "mcp__7e8f116b-ca1f-4579-beb2-a1f6d92a4b9a__execute_action"
     ],
     "ask": [
       "Bash(git push --force *)",

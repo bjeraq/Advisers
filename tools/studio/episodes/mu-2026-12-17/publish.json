@@ -1,6 +1,6 @@
 {
  "format": "ريل سريع (newsreel)",
- "status": "Metricool failed 20 Dec 13:00: account limit reached; manual publish via Meta Business Suite",
+ "status": "published 2026-12-20 15:00 Asia/Kuwait via Windsor.ai instagram create_video_post (is_ai_generated true); Bader confirmed",
  "publish_at": "2026-12-20T13:00:00 Asia/Kuwait",
  "metricool": {
   "brand": 8280226,
@@ -15,5 +15,6 @@
   "cover": "f5ceb922-f019-46e2-9f0f-11a63c0ed9f8"
  },
  "music": "Higgsfield job 2e30c258-9e88-4566-a58a-db4a66f984aa",
- "google_drive": "https://drive.google.com/file/d/1oNe-PLUuFuGTZCZcb0iZ3T3zKGpUlXBl/view"
+ "google_drive": "https://drive.google.com/file/d/1oNe-PLUuFuGTZCZcb0iZ3T3zKGpUlXBl/view",
+ "published_at": "2026-12-20T15:00:00 Asia/Kuwait"
 }

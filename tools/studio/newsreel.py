@@ -75,7 +75,8 @@ def scene_html(i: int, s: dict) -> str:
                        for o in s["options"])
         cd = (f'<div class="cd" data-from="{s["count_from"]}" data-n="{s.get("count_n", 5)}"></div>'
               if "count_from" in s else "")
-        return f'<div {a}><p class="it ttl">{esc(s["title"])}</p>{opts}{cd}</div>'
+        ttl = "<br>".join(esc(x) for x in s["title"].split("\n"))
+        return f'<div {a}><p class="it ttl qn">{ttl}</p>{opts}{cd}</div>'
     if k == "ask":
         return (f'<div {a}><p class="it q">{esc(s["q"])}</p><div class="it cta">{esc(s["cta"])}</div>'
                 f'<div class="it brand2">{esc(s["brand"])}</div></div>')
@@ -130,6 +131,7 @@ b.up,b.dn,b.gd{{direction:ltr;unicode-bidi:isolate}}
 .ask .brand2{{margin-top:50px;font-size:44px;color:#d8b25e;font-weight:700}}
 .opt{{display:flex;gap:30px;align-items:center;width:900px;font-weight:700;font-size:66px;background:#182a2c;border-radius:34px;padding:24px 44px;margin:14px 0;border:4px solid #d8b25e}}
 .opt .k{{color:#d8b25e}}
+.qn{{font-size:58px;margin-bottom:24px}} .options .opt{{margin:11px 0}} .options .cd{{margin-top:26px;width:200px;height:200px;font-size:120px}}
 .cd{{width:230px;height:230px;border-radius:50%;border:10px solid #d8b25e;background:#182a2c;margin-top:40px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:140px;opacity:0}}
 #flash{{position:absolute;inset:0;opacity:0;pointer-events:none}}
 </style></head><body><div id="stage"><div id="bg"></div>

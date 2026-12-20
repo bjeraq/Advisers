@@ -1,6 +1,6 @@
 {
  "_sources": "18k = 18/24 = 75% (hallmark 750): The Assay Office UK, Bullion By Post, StoneX Bullion, BullionStar. 21k = 87.5%: BullionStar, L'azurde (dossier 29). No prices used. Bader 19 Dec: no voices, slides + music/SFX.",
- "total": 19.5,
+ "total": 22.5,
  "brand": "لغز الاستثمار • ميزان الاستثمار",
  "badges": [],
  "disclaimer": "تحليل لا توصية",
@@ -41,7 +41,7 @@
   {
    "t": 6.6,
    "kind": "options",
-   "title": "كم غرام ذهب صافي؟",
+   "title": "خاتم عيار ((18)) وزنه ((10)) غرام\nكم غرام ذهب صافي فيه؟",
    "options": [
     {
      "k": "أ",
@@ -57,7 +57,7 @@
     }
    ],
    "count_from": 9.6,
-   "count_n": 5,
+   "count_n": 8,
    "steps_at": [
     6.8,
     7.4,
@@ -66,15 +66,15 @@
    ]
   },
   {
-   "t": 14.6,
+   "t": 17.6,
    "kind": "ask",
    "q": "أ، ب، ولا ج؟",
    "cta": "جاوب بالتعليقات 👇",
    "brand": "الجواب باجر بالستوري ⚖️",
    "steps_at": [
-    14.8,
-    15.6,
-    16.4
+    17.8,
+    18.6,
+    19.4
    ]
   }
  ],
@@ -82,7 +82,7 @@
   {
    "f": "music.mp3",
    "at": 0.0,
-   "until": 19.5,
+   "until": 22.5,
    "db": -9,
    "fade_in": 0.05,
    "fade_out": 1.6
@@ -135,23 +135,23 @@
   {
    "f": "tick.mp3",
    "at": 9.6,
-   "until": 14.6,
+   "until": 17.6,
    "db": -12,
    "db_end": -6
   },
   {
    "f": "bell.mp3",
-   "at": 14.6,
+   "at": 17.6,
    "db": -4
   },
   {
    "f": "whoosh.mp3",
-   "at": 14.5,
+   "at": 17.5,
    "db": -6
   },
   {
    "f": "pop.mp3",
-   "at": 15.6,
+   "at": 18.6,
    "db": -4
   }
  ]

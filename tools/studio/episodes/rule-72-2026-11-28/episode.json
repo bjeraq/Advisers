@@ -1,0 +1,265 @@
+{
+ "_comment": "Episode 16 (W48): rule of 72 — weekend chalet in Al-Khiran. Camel (saboor) = ElevenLabs Jassim (Bader 30 Nov, Fraser kept mispronouncing numbers); gazelle (macro) = Hana. Lipsync intone 480 only on short/key lines (01, 02, 04+06, 09); long explanations 03/05/07/08 = still_vo over insert stills / full-screen graphics with step overlays (src/gfx.py -> graphics/ov720|ov1080 copied into build/<stage>/ov). No price -> pill only, no sharia badge, no date badge.",
+ "slug": "rule-72-2026-11-28",
+ "number": 16,
+ "title": "قاعدة 72: متى فلوسك تتضاعف؟",
+ "ticker": "Rule of 72 (lesson, no stock call)",
+ "data_date": "2026-11-28",
+ "compliance": "General info, not advice; 8% is an illustrative example, returns not guaranteed; Kuwait inflation ~2.2% (Jul 2026) in dossier.",
+ "dossier": "plans/2026-11-W48/17-rule-of-72/dossier.md",
+ "fonts": "fonts",
+ "location": "chalet terrace, Al-Khiran (keyframe a29dd145)",
+ "lines": {
+  "l01": {
+   "speaker": "macro",
+   "voice": "Hana c25f78a0 (Higgsfield elevenlabs_v4)",
+   "audio": "src/ep16/lines/01.mp3",
+   "text": "فلوسك بالحصالة… كل 24 سنة تخسر نص قيمتها!"
+  },
+  "l02": {
+   "speaker": "saboor",
+   "voice": "Jassim lB6K69u17Gb2FSiT9pVV (ElevenLabs)",
+   "audio": "src/ep16/lines/02J.mp3",
+   "text": "صح كلامج. بس خليني أعلمج حسبة وحدة… تغير شلون تشوفين فلوسج. اسمها قاعدة 72."
+  },
+  "l03": {
+   "speaker": "saboor",
+   "voice": "Jassim",
+   "audio": "src/ep16/lines/03K.mp3",
+   "text": "تقسمين 72 على نسبة الربح بالسنة… مو على المبلغ. والجواب: كم سنة فلوسج تصير ضعفها."
+  },
+  "l04": {
+   "speaker": "macro",
+   "voice": "Hana",
+   "audio": "src/ep16/lines/04.mp3",
+   "text": "يعني لو ربحي 8%؟"
+  },
+  "l05": {
+   "speaker": "saboor",
+   "voice": "Jassim",
+   "audio": "src/ep16/lines/05F.mp3",
+   "text": "72 على 8… تسع سنين. يعني الألف دينار تصير ألفين بعد تسع سنين. وبعد 18 سنة… أربعة آلاف. وبعد 27 سنة… ثمان آلاف!"
+  },
+  "l06": {
+   "speaker": "macro",
+   "voice": "Hana",
+   "audio": "src/ep16/lines/06.mp3",
+   "text": "ثمان أضعاف… بدون ما أزيد ولا فلس؟!"
+  },
+  "l07": {
+   "speaker": "saboor",
+   "voice": "Jassim",
+   "audio": "src/ep16/lines/07K.mp3",
+   "text": "إي. بس شوفي الفرق: لو ربحج 4%، تحتاجين 18 سنة عشان تتضاعف. ولو 8%… تسع سنين بس. يعني ضاعفتي الربح، واختصرتي نص المدة! والسر؟ تبدين مبكر."
+  },
+  "l08": {
+   "speaker": "saboor",
+   "voice": "Jassim",
+   "audio": "src/ep16/lines/08J.mp3",
+   "text": "ونفس الحسبة تشتغل ضدج. الأسعار كل سنة تزيد. لو زادت 3% بالسنة، الفلوس اللي بالحصالة تخسر نص قيمتها بحوالي 24 سنة."
+  },
+  "l09": {
+   "speaker": "macro",
+   "voice": "Hana",
+   "audio": "src/ep16/lines/09.mp3",
+   "text": "خلونا نشوف منو فهم القاعدة: لو الربح 6% بالسنة… بعد كم سنة تتضاعف الفلوس؟ اكتبوا الجواب بالكومنتات."
+  }
+ },
+ "graphics": {},
+ "cards": {
+  "disc": {
+   "kind": "disclaimer",
+   "text": "معلومة عامة مو توصية • الأرباح مو مضمونة"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l01",
+   "video": {
+    "draft": "src/ep16/r_l01.mp4",
+    "final": "src/ep16/r_l01.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "g_hook",
+     "at": 0.0,
+     "until": 2.9,
+     "fade": 0.15
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l02",
+   "video": {
+    "draft": "src/ep16/r_l02.mp4",
+    "final": "src/ep16/r_l02.mp4"
+   }
+  },
+  {
+   "id": "how",
+   "type": "still_vo",
+   "line": "l03",
+   "image": "src/ep16/s3.png",
+   "duration": 7.9,
+   "delay": 0.25,
+   "extra_cards": [
+    {
+     "name": "g_rule",
+     "at": 0.3,
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l04",
+   "video": {
+    "draft": "src/ep16/r_l04.mp4",
+    "final": "src/ep16/r_l04.mp4"
+   }
+  },
+  {
+   "id": "chain",
+   "type": "still_vo",
+   "line": "l05",
+   "image": "src/ep16/gfx/calculator_72.png",
+   "duration": 11.7,
+   "delay": 0.3,
+   "extra_cards": [
+    {
+     "name": "g_dbl1",
+     "cue": "يعني",
+     "fade": 0.25
+    },
+    {
+     "name": "g_dbl2",
+     "cue": "ألفين",
+     "fade": 0.25
+    },
+    {
+     "name": "g_dbl3",
+     "cue": "18",
+     "fade": 0.25
+    },
+    {
+     "name": "g_dbl4",
+     "cue": "27",
+     "fade": 0.25
+    }
+   ],
+   "captions_until_cue": "72"
+  },
+  {
+   "id": "wow",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l06",
+   "video": {
+    "draft": "src/ep16/r_l06.mp4",
+    "final": "src/ep16/r_l06.mp4"
+   }
+  },
+  {
+   "id": "compare",
+   "type": "still_vo",
+   "line": "l07",
+   "image": "src/ep16/gfx/compare_1.png",
+   "duration": 14.5,
+   "delay": 0.3,
+   "extra_cards": [
+    {
+     "name": "g_cmp2",
+     "cue": "ولو",
+     "fade": 0.25
+    },
+    {
+     "name": "g_cmp3",
+     "cue": "ضاعفتي",
+     "fade": 0.25
+    },
+    {
+     "name": "g_cmp4",
+     "cue": "والسر",
+     "fade": 0.25
+    }
+   ],
+   "captions_until_cue": "إي"
+  },
+  {
+   "id": "inflation",
+   "type": "still_vo",
+   "line": "l08",
+   "image": "src/ep16/s5b.png",
+   "duration": 10.8,
+   "delay": 0.3,
+   "extra_cards": [
+    {
+     "name": "g_infl",
+     "cue": "زادت",
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "lipsync",
+   "retimed": true,
+   "line": "l09",
+   "video": {
+    "draft": "src/ep16/r_l09.mp4",
+    "final": "src/ep16/r_l09.mp4"
+   },
+   "extra_cards": [
+    {
+     "name": "g_q",
+     "cue": "الربح",
+     "fade": 0.3
+    }
+   ],
+   "captions_until_cue": "الربح"
+  }
+ ],
+ "generation": {
+  "note": "Bader 30 Nov: stills all fine -> video. intone 480p 9:16. Quote: clip A 7.2 s = 24 cr (~3.3 cr/s). Est total ~120 cr.",
+  "A_hook01": {
+   "job": "aab9f6ac-4164-4a77-81e6-d8652adda8f9",
+   "char": "s4 87a72dd9",
+   "loc": "s1 b0b5b465",
+   "audio": "01 f9d4c16b"
+  },
+  "B_camel02": {
+   "job": "850a1e2f-0675-4a66-bf6d-e0a9d2d3d4ee",
+   "char": "s2 5e81766a",
+   "loc": "s2 5e81766a",
+   "audio": "02J media 1c2ba22a"
+  },
+  "C_gz04_06": {
+   "job": "ff3e98a5-a9c6-4161-9858-b073fe460236",
+   "char": "s4",
+   "loc": "s4",
+   "audio": "04 8896db5b + 06 9eadfcb6"
+  },
+  "D_close09": {
+   "job": "1e97095a-5207-4a4c-8135-09e696e910b5",
+   "char": "s4",
+   "loc": "s6 4b8965c5",
+   "audio": "09 e46fdae9"
+  },
+  "A_hook01_v2": {
+   "job": "80315228-f97d-45c4-b682-4f09a9b66d65",
+   "loc": "s1b 2d908e28 (NBK camel money box, Bader's photo media 8b5e68a0)",
+   "char": "s4 87a72dd9"
+  },
+  "s5b": "00472148-7054-44ac-8f57-201559042dce (NBK camel money box on table)"
+ },
+ "_review_draft1": "Self-check 30 Nov: captions collided with full-screen graphics -> no captions on chain/compare (graphic carries the text); closing question card covered the gazelle's horns -> card lowered to chest (y~1150/1920) and captions stop at «الربح». Pending Bader's photo of the old NBK camel money box to replace the piggy bank in shot 1 (hook clip) and shot 8.",
+ "_review_draft2": "Bader 30 Nov: «السر: تبدأ مبكّر» was under the pill -> compare graphic moved up. Otherwise «تمام وايد حلو» + make a carousel. Final 1080 built locally; cover (old hook slide in carousel per rules.carousel, bold cover for the reel) + 7-slide carousel."
+}

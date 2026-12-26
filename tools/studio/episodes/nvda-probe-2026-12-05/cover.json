@@ -1,0 +1,14 @@
+{
+ "bg": {"image": "cover_bg.png", "_note": "local: top half dhub chair (100cdf87) + fox (0808e107), bottom clash table blurred"},
+ "tag": "ميزان الاستثمار • إنفيديا",
+ "lines": [
+  {"text": "الرئيس طلع ورجع", "size": 64, "box": "red"},
+  {"text": "إنفيديا", "size": 150},
+  {"text": "تحت القمة {{42%}}", "size": 128},
+  {"text": "والتقرير الرسمي تأجّل", "size": 92},
+  {"text": "شنو تغيّر؟", "size": 124, "box": "yellow"}
+ ],
+ "footer": "المجلس يتناظر • القرار عندك",
+ "date": "أسعار إغلاق الجمعة 4 ديسمبر 2026",
+ "disclaimer": "تحليل لا توصية"
+}

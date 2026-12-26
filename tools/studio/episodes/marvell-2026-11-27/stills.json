@@ -1,0 +1,52 @@
+{
+  "_comment": "Ep20 stills board v1 (29 Nov 2026). Jerboa home Kuwait night (Liberation Tower in window, not Kuwait Towers / not Jaber causeway used in ep15). Hoopoe = ep15 NY apartment stills reused (same place as ep15, per script). Infographics rendered locally (render_gfx.py, Plex Arabic; logos from npm @iconify-json/logos + fa6-brands; Marvell as text wordmark).",
+  "1": {
+    "file": "stills/split.png",
+    "shot": "split-screen call, jerboa top (Kuwait night) / hoopoe bottom (NY midday)",
+    "use": "transition still, zoom",
+    "cost": 0
+  },
+  "2": {
+    "file": "stills/j1.png",
+    "job": "bea13f2a-0388-4062-9e99-fc62469d6f6e",
+    "shot": "jerboa medium on sofa, phone video call, dallah",
+    "use": "intone lines 01B + 05"
+  },
+  "3": {
+    "file": "stills/h1.png",
+    "job": "81bd434b-5ce2-4f96-b929-86ece1e35017",
+    "shot": "hoopoe medium close, coffee (ep15 still 4)",
+    "use": "hoopoe synced lines 02, 04B, 06"
+  },
+  "4": {
+    "file": "stills/g1_chips.png",
+    "shot": "fullscreen infographic: Nvidia ready-made vs Marvell custom + Amazon/Microsoft logos",
+    "use": "still_vo line 03_short"
+  },
+  "5": {
+    "file": "stills/g2_q1.png",
+    "shot": "question 1 card fullscreen",
+    "use": "still_vo line 07"
+  },
+  "6": {
+    "file": "stills/g3_q2.png",
+    "shot": "question 2 card fullscreen (Aug -10%, from peak 56%)",
+    "use": "still_vo line 08_short"
+  },
+  "7": {
+    "file": "stills/g4_q3.png",
+    "shot": "question 3 card fullscreen (Q4 ~3.74B)",
+    "use": "still_vo line 09B"
+  },
+  "8": {
+    "file": "stills/j2.png",
+    "job": "58a29bbe-0a62-493c-949e-767f267d5dfb",
+    "shot": "jerboa close-up to camera, phone in lap",
+    "use": "intone lines 10 + 11"
+  },
+  "spare": {
+    "file": "stills/h2.png",
+    "job": "4b7a00a3-0e64-475e-b4f7-c7dd0e88ed94",
+    "shot": "hoopoe with tablet chart (ep15 still 5)"
+  }
+}

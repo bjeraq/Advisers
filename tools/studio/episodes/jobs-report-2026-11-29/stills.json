@@ -1,0 +1,29 @@
+{
+  "_comment": "Ep21 stills board v1 (gpt_image_2_6 medium, 29 Nov 2026). Kuwaiti TV news studio at dusk, Liberation Tower skyline, blank display wall. Refs: falcon turnaround 1b4f7293, gazelle turnaround 361ebe62. Plan: falcon = seedance motion + VO (no lipsync); gazelle = intone lipsync 480; line 07 = local full-screen infographic (still_vo).",
+  "1": {
+    "job": "68a04a21-69df-4b4c-9a9a-a4d98ec34047",
+    "shot": "wide studio, falcon at anchor desk, gazelle guest chair",
+    "use": "line 02 (falcon VO over slow push-in)"
+  },
+  "2": {
+    "job": "86a85978-78e8-4f93-82da-4e137f3e7023",
+    "shot": "falcon medium close to camera",
+    "use": "lines 01 hook + 10 closing (seedance motion, VO)"
+  },
+  "3": {
+    "job": "e7162f5b-2809-44bb-a9a9-06e81504246c",
+    "shot": "falcon turned to gazelle, gazelle shoulder foreground",
+    "use": "lines 04, 06, 08 (seedance motion, VO)"
+  },
+  "4": {
+    "job": "361bb2b6-d88c-47a9-99df-da476e0bbb5c",
+    "shot": "gazelle medium, falcon shoulder foreground, no props",
+    "use": "lines 03C, 05, 09B (intone lipsync)",
+    "replaces": "4acd5c3c (gazelle held a scroll)"
+  },
+  "5": {
+    "file": "ov/infographic_07.png",
+    "script": "infographic.py",
+    "use": "line 07 full-screen, gazelle VO, nothing moving"
+  }
+}

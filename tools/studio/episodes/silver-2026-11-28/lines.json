@@ -1,0 +1,160 @@
+{
+  "_comment": "Episode 19 silver - audio gate takes. Owl=Caspian (Higgsfield elevenlabs_v4), Horse=ElevenLabs Mohamed (latest horse voice, ep14 27 Nov). Script approved by Bader 28 Nov (hook C, SLV/SIVR names kept on screen only). Whisper medium matches with a Kuwaiti initial prompt; Bader's ear decides.",
+  "data_date": "2026-11-27",
+  "keyframe": {
+    "job": "3face8fc-a58f-4941-854e-b58cba1843ed",
+    "model": "gpt_image_2_6 low",
+    "file": "keyframe_classroom.png",
+    "note": "Bader 29 Nov: skyline = Al Hamra (tallest) + Al Raya + NBK, no Kuwait Towers; horse faces the board",
+    "rejected": [
+      "98273457-224c-4007-8037-1798b1352736",
+      "50d67df3-0943-443c-96d5-1cabe863d256",
+      "f3d71902-57a0-4278-8237-b1f8904215f0",
+      "26d16dd4-9c14-432d-ac86-833e98bf9b81"
+    ]
+  },
+  "lines": {
+    "01": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "539ce4a6-9b5e-4ad5-95b7-dccf236d4fbc",
+      "dur": 4.05,
+      "audio": "lines/01.mp3"
+    },
+    "02": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "51608759-5369-49c8-8b5b-74d0896100f3",
+      "dur": 15.57,
+      "audio": "lines/02.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: 'مو بس زينة' -> 'مو بس مجوهرات'"
+    },
+    "03": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "flow": "wkheisMQxYgIPy0uz0Eb",
+      "generation": "F8qTHU0S9Ph0ihJFoFP9",
+      "dur": 3.4,
+      "audio": "lines/03.mp3",
+      "take": 3,
+      "note": "Bader 29 Nov (2nd): صَعِدَتْ (ص fatha, ع kasra, د fatha, ت sukun) in TTS text"
+    },
+    "04": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "d1eef047-6922-463d-9391-628013e8eedf",
+      "dur": 15.39,
+      "audio": "lines/04.mp3"
+    },
+    "05": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "flow": "wkheisMQxYgIPy0uz0Eb",
+      "generation": "usu6QnYnbT2JXBJAESkc",
+      "dur": 3.55,
+      "audio": "lines/05.mp3"
+    },
+    "06": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "2ffbb602-225d-43fa-92b2-e1d2541d0fae",
+      "dur": 14.99,
+      "audio": "lines/06.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: نعم instead of إيه"
+    },
+    "07": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "flow": "wkheisMQxYgIPy0uz0Eb",
+      "generation": "Rp8x3oMr9BRWBysyK8kN",
+      "dur": 3.4,
+      "audio": "lines/07.mp3"
+    },
+    "08": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "0f0147b2-5719-4c2e-93f7-6a5e611e547b",
+      "dur": 17.24,
+      "audio": "lines/08.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: وأيضاً instead of برضو"
+    },
+    "09": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "flow": "wkheisMQxYgIPy0uz0Eb",
+      "generation": "ebwcrdCLgy4TATMRFuL3",
+      "dur": 1.72,
+      "audio": "lines/09.mp3"
+    },
+    "10": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "d6db97e5-cd0c-4025-95c1-31deeed98cb3",
+      "dur": 19.07,
+      "audio": "lines/10.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: سبايِك (kasra on ya) in TTS text"
+    },
+    "11": {
+      "speaker": "fanni",
+      "voice": "Caspian",
+      "engine": "elevenlabs_v4 via Higgsfield",
+      "job": "a45550f2-5997-40f7-965d-8d503e35201f",
+      "dur": 12.75,
+      "audio": "lines/11.mp3"
+    },
+    "12": {
+      "speaker": "haris",
+      "voice": "Mohamed KJe6YIQ4MHI94EGaDZC7",
+      "engine": "elevenlabs direct eleven_v4",
+      "flow": "wkheisMQxYgIPy0uz0Eb",
+      "generation": "XD7ID7SLn39LIhKa8sxZ",
+      "dur": 6.27,
+      "audio": "lines/12.mp3",
+      "take": 2,
+      "note": "Bader 29 Nov: نِزِلَت in TTS text"
+    }
+  },
+  "stills": {
+    "1": {
+      "job": "3face8fc-a58f-4941-854e-b58cba1843ed",
+      "use": "wide, hook 01"
+    },
+    "2": {
+      "job": "df846294-b88b-4991-9f62-e18103a3d603",
+      "use": "owl at board, 02/06/10 (motion + VO)"
+    },
+    "3": {
+      "job": "3e7bac8b-a5d0-43a9-b31f-fde289296306",
+      "use": "horse lipsync 03/05/07/09"
+    },
+    "4": {
+      "job": "513fc18f-d446-4724-b00f-8f82b4fd9adf",
+      "use": "board insert + graphics 04/08"
+    },
+    "5": {
+      "job": "aafef5c0-b392-4588-bea7-91cb64009be6",
+      "use": "owl explains (hands only, no wings), horse listens, 11",
+      "rejected": "05a79095 (owl had wings + hands)"
+    },
+    "6": {
+      "job": "3fc0cf02-6bd2-49f8-ab6b-4c73a6964b76",
+      "use": "closing 12: both in place, owl turns to horse, horse speaks (lipsync)",
+      "rejected": "91165cf9 (horse facing camera - Bader: not nice)"
+    },
+    "board": "stills_board.jpg"
+  }
+}

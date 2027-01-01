@@ -1,0 +1,281 @@
+{
+  "_comment": "Aramco IPO (gulf standby topic, number assigned when it airs). Script v2: hook B, graphics-led, 2 intone scenes. Audio approved 29 Nov (07C).",
+  "slug": "aramco-ipo-2026-11-29",
+  "number": null,
+  "title": "أرامكو: أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟",
+  "data_date": "2026-11-29",
+  "fonts": "fonts",
+  "lines": {
+    "l01": {
+      "audio": "src/ar/01.mp3",
+      "text": "أكبر اكتتاب بالتاريخ… شصار باللي حط فيه ألف ريال؟"
+    },
+    "l02": {
+      "audio": "src/ar/02.mp3",
+      "text": "أرامكو؟ اكتتبوا باثنين وثلاثين ريال، والحين السهم ستة وعشرين. يعني خسروا؟"
+    },
+    "l03": {
+      "audio": "src/ar/03.mp3",
+      "text": "على الشاشة نعم، السعر نازل. بس هذي مو القصة كلها."
+    },
+    "l04": {
+      "audio": "src/ar/04.mp3",
+      "text": "أرامكو عطت مساهمينها أسهم مجانية مرتين. كل عشر أسهم، سهم هدية. فاللي كان عنده مية سهم… صار عنده مية وواحد وعشرين."
+    },
+    "l05": {
+      "audio": "src/ar/05.mp3",
+      "text": "يعني صار عنده أسهم أكثر، كل سهم بسعر أقل. والمجموع؟ الألف ريال للحين ألف ريال."
+    },
+    "l06": {
+      "audio": "src/ar/06.mp3",
+      "text": "وفوقها، كل ثلاث شهور أرامكو توزع أرباح. سبع سنين… وصله فلوس نقد حوالي ثلاثمية وستين ريال."
+    },
+    "l07": {
+      "audio": "src/ar/07C.mp3",
+      "text": "يعني الألف ريال صارت حوالي ألف وثلاثمية وستين! الربح مو بس بالسعر!"
+    },
+    "l08": {
+      "audio": "src/ar/08.mp3",
+      "text": "بالضبط. بس انتبهي: التوزيعات مو ثابتة. بألفين وخمسة وعشرين نزلت حوالي الثلث. تنحسب… بس ما تنضمن."
+    },
+    "l09": {
+      "audio": "src/ar/09.mp3",
+      "text": "يا اللي عندك سهم أرامكو: تشوف السعر بس، ولا تحسب التوزيعات بعد؟ اكتب لنا بالكومنتات."
+    }
+  },
+  "graphics": {},
+  "cards": {
+    "hook": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.7,
+      "lines": [
+        [
+          "أرامكو ⁦2019⁩",
+          36,
+          "bold",
+          "white"
+        ],
+        [
+          "ألف ريال… كم صارت؟",
+          30,
+          "bold",
+          "light_teal"
+        ]
+      ]
+    },
+    "cta": {
+      "kind": "card",
+      "accent": "gold",
+      "y": 0.7,
+      "lines": [
+        [
+          "عندك أرامكو؟",
+          28,
+          "med",
+          "light_teal"
+        ],
+        [
+          "تحسب التوزيعات ولا السعر بس؟",
+          30,
+          "bold",
+          "white"
+        ]
+      ]
+    },
+    "disc": {
+      "kind": "disclaimer",
+      "text": "معلومة عامة لا توصية • سعر أرامكو ⁦29⁩ نوفمبر ⁦2026⁩ ويتغير"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "vo_clip",
+      "line": "l01",
+      "video": {
+        "draft": "src/ar/c01.mp4",
+        "final": "src/ar/c01.mp4"
+      },
+      "card": {
+        "name": "hook",
+        "at": 0.0,
+        "fade": 0.15
+      },
+      "duration": 4.6,
+      "delay": 0.0
+    },
+    {
+      "id": "ext",
+      "type": "vo_clip",
+      "line": "l02",
+      "video": {
+        "draft": "src/ar/ext.mp4",
+        "final": "src/ar/ext.mp4"
+      },
+      "duration": 6.5,
+      "delay": 0.1
+    },
+    {
+      "id": "price",
+      "type": "vo_clip",
+      "line": "l03",
+      "duration": 4.76,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m03.mp4",
+        "final": "src/ar/m03.mp4"
+      }
+    },
+    {
+      "id": "bonus",
+      "type": "vo_clip",
+      "line": "l04",
+      "duration": 10.2,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m04.mp4",
+        "final": "src/ar/m04.mp4"
+      }
+    },
+    {
+      "id": "same",
+      "type": "vo_clip",
+      "line": "l05",
+      "duration": 7.48,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m05.mp4",
+        "final": "src/ar/m05.mp4"
+      }
+    },
+    {
+      "id": "divs",
+      "type": "vo_clip",
+      "line": "l06",
+      "duration": 8.37,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m06.mp4",
+        "final": "src/ar/m06.mp4"
+      }
+    },
+    {
+      "id": "sum",
+      "type": "vo_clip",
+      "line": "l07",
+      "duration": 6.0,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m07.mp4",
+        "final": "src/ar/m07.mp4"
+      }
+    },
+    {
+      "id": "notfixed",
+      "type": "vo_clip",
+      "line": "l08",
+      "duration": 9.31,
+      "delay": 0.0,
+      "video": {
+        "draft": "src/ar/m08.mp4",
+        "final": "src/ar/m08.mp4"
+      }
+    },
+    {
+      "id": "cta",
+      "type": "vo_clip",
+      "line": "l09",
+      "video": {
+        "draft": "src/ar/g09.mp4",
+        "final": "src/ar/g09.mp4"
+      },
+      "card": {
+        "name": "cta",
+        "at": "cue",
+        "cue": "اكتب"
+      },
+      "duration": 6.9,
+      "delay": 0.0,
+      "captions_until_cue": "اكتب"
+    }
+  ],
+  "generation": {
+    "keyframes": {
+      "camel_riyadh_frontal_noglasses": "d0d7f748-5e0a-48f4-b6ee-85a684b763eb",
+      "gazelle_riyadh": "5feb1897-5bd0-4923-a9d5-f43437ea9378",
+      "broll_kingdom": "9ecd4fab-fbfd-44cb-967d-710bf633d1e1",
+      "broll_faisaliah": "cf67fb44-a0dd-4fae-b38a-59cfa133205c",
+      "broll_metro_kafd": "87fc6172-3bd2-4e7b-94ea-9c94530569c1",
+      "superseded_kuwait": [
+        "816d695f-8912-4d8b-bd7a-325b31979dd0",
+        "a62e388f-9057-4aa9-b7fb-25f905d68699",
+        "685c8363-dcee-474e-a1ad-c28b3fe2e517",
+        "e82e6356-454f-407d-9f12-a9b429224349"
+      ]
+    },
+    "audio_media": {
+      "01": "48f79473-b6e1-42ad-8b9c-ead59b758bad",
+      "09": "42097bf1-acf1-467c-8a06-c90e97eabd69"
+    },
+    "intone_camel_01": {
+      "resolution": "480p",
+      "note": "3 earlier attempts refused (character photo: side face, glasses): fa8d3454, 3427ead6, 964430e5 — refunded. Fix: frontal dashboard frame without glasses.",
+      "job_failed": "1a65d115-66cf-4393-8393-eef621ef63d1"
+    },
+    "intone_gazelle_09": {
+      "job": "56dffe67-1bb7-410c-b99c-02b48dde7130",
+      "resolution": "480p",
+      "superseded_kuwait_job": "f00c260c-e30b-4331-8715-84e6417be5c4",
+      "note": "came out 16:9 landscape (854x480) with her small in frame -> not used"
+    },
+    "exterior": {
+      "jobs": [
+        "ea4f5ee5-d849-4106-a434-6750eb8e8902",
+        "77182242-97ce-44d1-b3b3-ab4004103405",
+        "5cad438d-30bf-4f79-a284-9c53fd3a6653"
+      ],
+      "model": "grok_video_v15_lite 480p 4s each",
+      "montage": "3 x 2.5s with 0.25s fades = 7.0s (ext.mp4)",
+      "superseded_kuwait_job": "099e442e-7d15-4bdf-878e-69248ffd0ab9",
+      "direction_fix": "Bader 29 Nov: car+metro moved backwards in Kingdom and metro clips -> both reversed (ffmpeg reverse); Faisaliah was correct"
+    },
+    "boards": "infographic.py -> ov/board_03..08.png",
+    "setting": "Riyadh at night (Bader 29 Nov): Kingdom Centre, Al Faisaliah, metro, KAFD",
+    "seedance_camel_01": {
+      "job": "79f88131-d69c-4b9d-b54d-14ba62229e36",
+      "model": "seedance_2_5 omni 480p 5s, start=camel frame, audio_ref=01",
+      "cost": 15,
+      "why": "intone refused the camel face 4 times (refunded)"
+    },
+    "seedance_gazelle_09": {
+      "job": "f5c13dd0-9003-4d79-8e96-895dc1b99c60",
+      "model": "seedance_2_5 omni 480p 7s, start=gazelle Riyadh frame, audio_ref=09"
+    },
+    "draft720_v1": {
+      "media_id": "fcbb52be-fd66-4832-96f7-89f7bc524515",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/fcbb52be-fd66-4832-96f7-89f7bc524515.mp4",
+      "duration_s": 64.2,
+      "verify_min": 0.72
+    },
+    "credits": "~150 Higgsfield (images ~13 x ~1-8, seedance 15+15, grok 6x4, intone gazelle Kuwait 21 + Riyadh 30 not used; refused intone jobs refunded)",
+    "mixed_talk_board": {
+      "note": "Bader 29 Nov: characters on screen, then board (compose_mixed.py). Talk clips seedance 4s 480p ~12 each, audio = first sentence of the line (07: last sentence, board first).",
+      "jobs": {
+        "03": "2605832c-6018-4b6a-90fb-998906262700",
+        "04": "bc7b5b03-9c34-4511-8c27-6ba458ce504f",
+        "05": "50058fc8-ea8d-41cb-b985-688dfd748fa8",
+        "06": "2fd28b16-404b-43b4-af6b-9957fbaa1819",
+        "07": "bce48d44-8602-4ee5-b7aa-90136dc1fb23",
+        "08": "cb5b7286-d554-4147-b342-494abd3d0a9d"
+      }
+    },
+    "draft720_v2": {
+      "media_id": "1f23302c-b2c0-4ce2-a335-cad7239f181f",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/1f23302c-b2c0-4ce2-a335-cad7239f181f.mp4",
+      "duration_s": 64.2,
+      "verify_min": 0.72,
+      "changes": "b-roll reversed where backwards, static boards (no zoom), characters talk before boards"
+    }
+  }
+}

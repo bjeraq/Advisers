@@ -1,0 +1,6 @@
+# Intermediate media: final video and source clips live on Higgsfield (ids in publish.json)
+build/*.mp4
+build/*.wav
+build/*.txt
+src/
+chk/

@@ -1,0 +1,87 @@
+{
+  "_comment": "Episode 29 gold riddle — audio gate takes (elevenlabs_v4 via Higgsfield, Fox=Arthur 30fc8796, stability 0.6, [strong Kuwaiti accent]). Bader 8 Dec: hook C, «يلا بنتج». | v2 (Bader 8 Dec 5:05pm): riddle changed to option 1 — both 21k, 100g; shop pays the same. Retakes 01B-03B; 04 kept. | v3 (Bader 8 Dec ~5:20pm): spoken text must match the approved chat script exactly; hook line 01B dropped («تتوقع نفس الفلوس» unclear); سبيكة pronunciation fixed → «سْبِيكَه» in TTS text. Lines: 02C, 03C, 04.",
+  "data_date": "2026-12-08",
+  "lines": {
+    "01": {
+      "speaker": "dubb",
+      "job": "97278a28-ee56-466f-9d85-19904d9cb26c",
+      "dur": 4.91,
+      "text": "نفس الوزن… بس واحد منهم يرجع لك فلوس أكثر. أي واحد؟"
+    },
+    "02": {
+      "speaker": "dubb",
+      "job": "9e3af326-8179-4b95-a7c8-46e141aca107",
+      "dur": 7.97,
+      "text": "سبيكة مية غرام، وسوار مية غرام عيار واحد وعشرين. لما تبيعهم… أي واحد يرجع لك فلوس أكثر؟"
+    },
+    "03": {
+      "speaker": "dubb",
+      "job": "e6d50f9f-ede6-4ba9-a606-ddfb846f152a",
+      "dur": 6.03,
+      "text": "ألف: السبيكة. باء: السوار. جيم: نفس الشي."
+    },
+    "04": {
+      "speaker": "dubb",
+      "job": "aae64ba5-082f-41a0-985c-d6647c4b7aae",
+      "dur": 5.72,
+      "text": "جاوب بالتعليقات: ألف، باء، ولا جيم؟ والجواب باجر بالستوري."
+    },
+    "01B": {
+      "speaker": "dubb",
+      "job": "2ab61a3d-20af-413b-b56a-e6168de18595",
+      "text": "نفس الوزن، ونفس العيار… تتوقع نفس الفلوس؟",
+      "note": "dropped by Bader: unclear"
+    },
+    "02B": {
+      "speaker": "dubb",
+      "job": "f447df27-111a-4cef-96c0-a6707ea4df52",
+      "text": "سبيكة مية غرام، وسوار مية غرام، الاثنين عيار واحد وعشرين. لما تبيعهم بنفس اليوم… المحل يعطيك فلوس أكثر على أي واحد؟"
+    },
+    "03B": {
+      "speaker": "dubb",
+      "job": "d06ba9f6-ebb8-450c-9732-f4051418f5d5",
+      "text": "ألف: السوار. باء: السبيكة. جيم: نفس الشي."
+    },
+    "02C": {
+      "speaker": "dubb",
+      "job": "461b6eeb-ff00-42a1-931a-bf1d13edfff9",
+      "text": "سبيكة مية غرام عيار واحد وعشرين، وسوار مية غرام عيار واحد وعشرين… لما تبيعهم بنفس اليوم، المحل يعطيك فلوس أكثر على أي واحد؟",
+      "tts": "سْبِيكَه …"
+    },
+    "03C": {
+      "speaker": "dubb",
+      "job": "acb4044c-7414-44c1-8f67-3bb8883fce80",
+      "text": "ألف: السوار، لأن شغله أحلى. باء: السبيكة. جيم: نفس الشي.",
+      "tts": "…السّْبِيكَه…"
+    },
+    "02D": {
+      "speaker": "dubb",
+      "job": "3bf4c7a1-2ce2-4fde-bd62-e7934c9c7d29",
+      "text": "(same as 02C)",
+      "tts": "سَبِيكَه — fatha on seen (Bader 8 Dec)"
+    },
+    "03D": {
+      "speaker": "dubb",
+      "job": "f0997fa0-4a50-462a-8333-937dfecd8c80",
+      "text": "(same as 03C)",
+      "tts": "السَّبِيكَه"
+    }
+  },
+  "stills": {
+    "fox_bar_bracelet": "282e5329-da0f-4c39-b5e7-df485af9ab38 (chosen, stills/b.png; flag black on right OK)",
+    "alt": "b3ad4fc2-552e-431e-a2fc-118a0872c913 (stills/a.png)",
+    "options": "stills/options.png (local, 0 credits)",
+    "_board": "stills_board.jpg — awaiting Bader (rules.image_gate)"
+  },
+  "credits_spent": "~65",
+  "video": {
+    "intone_A": {
+      "job": "5e6375ba-0d84-4e28-acc3-ea8c76f7fdb4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KJGwRtEbfJGNmiXOrf7RVSlYxf/hf_20261208_165533_5e6375ba-0d84-4e28-acc3-ea8c76f7fdb4.mp4",
+      "inputs": "character 93912ca3 (ep17 fox crop; still b failed the face check, job bb7b1e0b refused), location still b 282e5329, audio 02D + 04",
+      "cuts": "A 0–12.1 (02D), D 12.3–end (04)",
+      "cost": 57
+    },
+    "assembly": "make_options.py → make_overlays.py → assemble.py src/intone_A.mp4 12.1 12.3 → build/riddle29_draft720.mp4 (31.5s, 720x1280)"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "_comment": "Episode 23 memory stocks - audio gate take 1 (1 Dec 2026). Tortoise=asasi RAED IK7YYZcSpmlkjKrQxbSn, ElevenLabs direct eleven_v4, needs +3..+5 dB in mix. Flamingo voice pending Bader: optA Yara Soft&Calm (EL JpgAFkHByDkdB64SHJSU), optB Hala (EL 2aVe3IK7dgUBaUTdfarw), optC old Yara (Higgsfield preset fd25dc29, text2speech_v2 elevenlabs). Designed voices from voice_design_2026-11-25 (suyula a/b/c) no longer resolve in the workspace. Line 08 recorded with the proposed price-update wording (كم يوم). ElevenLabs flow BBY8LRjONwyzNtqSpxaf. | 7 Dec: episode renewed (v4 angle); 02 and 08 must be re-recorded, 04 and 06 reusable.",
+  "hook": "C",
+  "data_date": "2026-11-30",
+  "lines": {
+    "02": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "vOeCzlVwaqoQD5L13cxe",
+      "dur": 5.96,
+      "text": "[strong Kuwaiti accent] يا فلامنغو، إنتي اللي تراقبين وين تروح الفلوس. شِنُو صار يوم الجمعة بأسهم الذاكرة؟",
+      "audio": "lines/02.mp3"
+    },
+    "04": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "j1GiuL3djvPydXVnsjCX",
+      "dur": 1.15,
+      "text": "[strong Kuwaiti accent] ليش؟",
+      "audio": "lines/04.mp3"
+    },
+    "06": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "A2nUEaB5f94hhaGQCxRd",
+      "dur": 1.8,
+      "text": "[strong Kuwaiti accent] وشكثر نِزِلَت قبلها؟",
+      "audio": "lines/06.mp3"
+    },
+    "08": {
+      "speaker": "asasi",
+      "voice": "RAED",
+      "generation": "fZej4Z1BOJ9SboDXcSI2",
+      "dur": 12.28,
+      "text": "[strong Kuwaiti accent] يعني شهر كله أحمر، وبعدها كم يوم أخضر. أنا شايب وشفت وايد: كم يوم ما يكفون. ننطر نتايج مايكرون يوم سبعتعش ديسمبر، وهناك نعرف الصج.",
+      "audio": "lines/08.mp3"
+    },
+    "03_options": {
+      "speaker": "suyula",
+      "text": "[strong Kuwaiti accent] الفلوس دخلت بقوة على أسهم الذاكرة. سانديسك صِعَد ستعش بالمِيّة بيوم واحد، ومايكرون قريب ثمانية بالمِيّة. وهذيل يصنعون الذاكرة اللي تحتاجها أجهزة الذكاء الاصطناعي.",
+      "A": {
+        "voice": "Yara - Soft & Calm (EL)",
+        "voice_id": "JpgAFkHByDkdB64SHJSU",
+        "generation": "NPltMKeYv6HanVkyXBDJ",
+        "dur": 12.67,
+        "audio": "lines/03_optA_Yara-EL.mp3"
+      },
+      "B": {
+        "voice": "Hala (EL)",
+        "voice_id": "2aVe3IK7dgUBaUTdfarw",
+        "generation": "x8PbCrIyy5D2OrG2x9V7",
+        "dur": 12.28,
+        "audio": "lines/03_optB_Hala.mp3"
+      },
+      "C": {
+        "voice": "Yara (Higgsfield preset, flamingo's voice since ep 4)",
+        "voice_id": "fd25dc29-6495-5df3-9332-26bb58fdd575",
+        "job": "23e89f0c-c35f-4f49-bee2-889163abb996",
+        "dur": 17.08,
+        "audio": "lines/03_optC_Yara-old.mp3"
+      },
+      "rejected_ABC": "Bader 1 Dec: A/B/C all sound Emirati — wants Kuwaiti",
+      "design_round1": {
+        "desc": "Kuwaiti woman ~40, warm confident lively (eleven_ttv_v3, guidance 30)",
+        "1": "jN8FbekfXpbtHm2WOM7i",
+        "2": "sjxDVArr7tWbJXOXnWr5",
+        "3": "7qFUWyWW8ZBU4PT8gVW2",
+        "files": [
+          "lines/03_design1.mp3",
+          "lines/03_design2.mp3",
+          "lines/03_design3.mp3"
+        ],
+        "verdict": "Bader 1 Dec: designs sound Levantine, worse than A/B/C"
+      },
+      "D": {
+        "voice": "Maryam - Kuwaiti Soft & Storytelling (EL)",
+        "voice_id": "3AH0h1SXwwhE8vUUWuQW",
+        "generation": "Pej7wnvDsBlnxNXEBqwo",
+        "dur": 12.4,
+        "audio": "lines/03_optD_Maryam.mp3",
+        "note": "only Kuwaiti female in EL library; near-identical to gazelle's Maryam Essa (w0uhBAmNIG5kUDeaFEsA)",
+        "verdict": "Bader 1 Dec: possible, but sounds ~15-16 and too excited; wants older and calmer"
+      },
+      "D2": {
+        "voice_id": "3AH0h1SXwwhE8vUUWuQW",
+        "tag": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited]",
+        "generation": "IX0caNxRWHb3j4SPVwKI",
+        "dur": 12.8,
+        "audio": "lines/03_optD2_Maryam-calm.mp3"
+      },
+      "E": {
+        "voice": "Maryam Essa (gazelle's voice)",
+        "voice_id": "w0uhBAmNIG5kUDeaFEsA",
+        "generation": "L9G61ZcGSs7Ih29yz5vo",
+        "dur": 12.72,
+        "audio": "lines/03_optE_MaryamEssa-gazelle.mp3"
+      }
+    }
+  },
+  "v4": {
+    "_comment": "7 Dec: v4 script (hook B, tortoise). Flamingo voice = D2 (Bader: «Miriam Khan» read as Maryam-calm). 04 and 06 reused from take 1. ElevenLabs direct eleven_v4, one take per line, audio_lexicon applied.",
+    "hook": "B",
+    "data_date": "2026-12-04",
+    "lines": {
+      "01": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "WSHkGL3D7Gjx1i4NAq6w",
+        "text": "[strong Kuwaiti accent] شهر كله نزول… وبعده أسبوع كله صعود. منو نصدّق؟",
+        "audio": "lines/v4/01.mp3"
+      },
+      "02": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "n3d8OMW5oYvslfBJzBVJ",
+        "text": "[strong Kuwaiti accent] يا فلامنغو، إنتي اللي تراقبين وين تروح الفلوس. شِنُو صار الأسبوع اللي طاف بأسهم الذاكرة؟",
+        "audio": "lines/v4/02.mp3"
+      },
+      "03": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "aPuvi8RPsDMyYuztOGRg",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] الفلوس رجعت لها بقوة. الأسبوع اللي طاف، سانديسك صِعَد عشرين بالمِيّة، ومايكرون اثنعش بالمِيّة. وهذيل يصنعون الذاكرة اللي تحتاجها أجهزة الذكاء الاصطناعي.",
+        "audio": "lines/v4/03.mp3"
+      },
+      "04": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "j1GiuL3djvPydXVnsjCX",
+        "text": "[strong Kuwaiti accent] ليش؟",
+        "audio": "lines/v4/04.mp3"
+      },
+      "05": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "uJSNvrx510DMI6t27T1O",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] ثلاث أسباب: الأول، بنك كبير، غولدمان ساكس، رفع تقييمه لسهم مايكرون. الثاني، رئيس سانديسك قال إن مراكز البيانات تطلب ذاكرة وايد. والثالث، هالسهم نِزَل وايد بنوفمبر، فناس شافت السعر نازل ودخلت تشتري، وبشرايهم صِعَد السعر.",
+        "audio": "lines/v4/05.mp3"
+      },
+      "06": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "A2nUEaB5f94hhaGQCxRd",
+        "text": "[strong Kuwaiti accent] وشكثر نِزِلَت قبلها؟",
+        "audio": "lines/v4/06.mp3"
+      },
+      "07": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "GiDnjbGCyCJ5V2Pd5raM",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] قبل الارتداد، بنوفمبر، مايكرون نِزَل حوالي الثلث، وسانديسك قريب النص! ليش؟ لأن الشركات اللي تتابع أسعار الذاكرة قالت: سعرها السنة الياية ما راح يزيد مثل قبل. يعني أرباح هالشركات ممكن تطلع أقل من اللي الناس كانت تنطره.",
+        "audio": "lines/v4/07.mp3"
+      },
+      "08": {
+        "speaker": "asasi",
+        "voice": "RAED IK7YYZcSpmlkjKrQxbSn",
+        "generation": "OIqatax1yA8QkINLqUZ4",
+        "text": "[strong Kuwaiti accent] يعني شهر كله أحمر، وبعده أسبوع أخضر. أنا شايب وشفت وايد: هالصعود مبني على توقعات. يوم سبعتعش ديسمبر مايكرون تطلّع نتايجها، وهناك نعرف إذا الصعود له سند ولا لا.",
+        "audio": "lines/v4/08.mp3"
+      },
+      "09": {
+        "speaker": "suyula",
+        "voice": "Maryam 3AH0h1SXwwhE8vUUWuQW + calm tag (D2)",
+        "generation": "xcYKHNhG681eUUQphpxO",
+        "text": "[strong Kuwaiti accent, calm and mature woman in her forties, relaxed slow pace, low warm tone, not excited] يا اللي عندك سانديسك ولا مايكرون: شِنُو بتسوي قبل النتايج؟ تبيع، تزيد، ولا ما تلمسه؟ اكْتِب لنا بالكومنتات.",
+        "audio": "lines/v4/09.mp3"
+      }
+    },
+    "flamingo_rejected": "Bader 8 Dec: Maryam 3AH0h1 (D2) sounds clearly Emirati",
+    "flamingo_essa": {
+      "voice": "Maryam Essa w0uhBAmNIG5kUDeaFEsA (gazelle's voice), tag [strong Kuwaiti accent]",
+      "lines": {
+        "03": "Q3aKmdHImsczCLtHIEfh",
+        "05": "qLwZc270fwH0T2qmcJOU",
+        "07": "sBMgGSTgyNXyxEe8J9Kz",
+        "09": "ENfSblyW2IT0RF7Xnylg",
+        "03B": "Q3bJXLGHuZivmsyXBRum",
+        "03C": "C3MHSvrXqUBTPsTep1Lh",
+        "03D": "qpwOB36waDyNi8zLy1sV"
+      },
+      "dir": "lines/v4/essa/",
+      "approved": "Bader 8 Dec: «كذي زين»",
+      "note_03B": "Bader: «رجعت لها بقوة» unclear → «الفلوس رجعت بقوة لأسهم الذاكرة»",
+      "note_03C": "Bader 8 Dec: «الفلوس رجعت (لها)» is not how Kuwaitis talk → «الناس رجعوا يشترون أسهم الذاكرة وايد»",
+      "note_03D": "Bader 8 Dec: «وايد» → «بكثرة»"
+    }
+  }
+}
